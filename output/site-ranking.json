@@ -1,238 +1,227 @@
 {
-  "probed_at": "2026-12-12 15:28:06",
+  "probed_at": "2026-12-12 23:25:47",
   "probed": 35,
-  "reachable": 25,
+  "reachable": 23,
   "ranking": [
     {
-      "latest_ts": 1797118025,
-      "latest": "2026-12-12 23:27:05",
+      "latest_ts": 1797089042,
+      "latest": "2026-12-12 23:24:02",
       "key": "新浪资源",
       "name": "新浪资源(切)",
       "ok": true,
-      "ms": 215,
+      "ms": 2343,
       "videos": 120834,
       "classes": 48,
-      "score": 90.2
+      "score": 68.9
     },
     {
-      "latest_ts": 1797118024,
-      "latest": "2026-12-12 23:27:04",
-      "key": "极速资源",
-      "name": "影视 | 极速[直连]",
-      "ok": true,
-      "ms": 317,
-      "videos": 119133,
-      "classes": 48,
-      "score": 89.1
-    },
-    {
-      "latest_ts": 1797117964,
-      "latest": "2026-12-12 23:26:04",
-      "key": "gszy",
-      "name": "🎥┃光速┃资源",
-      "ok": true,
-      "ms": 104,
-      "videos": 120802,
-      "classes": 44,
-      "score": 91.3
-    },
-    {
-      "latest_ts": 1797117841,
-      "latest": "2026-12-12 23:24:01",
-      "key": "虎牙",
-      "name": "🐯虎牙采集",
-      "ok": true,
-      "ms": 155,
-      "videos": 119726,
-      "classes": 44,
-      "score": 90.8
-    },
-    {
-      "latest_ts": 1797117841,
+      "latest_ts": 1797089041,
       "latest": "2026-12-12 23:24:01",
       "key": "火狐",
       "name": "🦊火狐采集",
       "ok": true,
-      "ms": 215,
+      "ms": 2151,
       "videos": 119892,
       "classes": 48,
-      "score": 90.2
+      "score": 70.8
     },
     {
-      "latest_ts": 1797117841,
+      "latest_ts": 1797089041,
+      "latest": "2026-12-12 23:24:01",
+      "key": "虎牙",
+      "name": "🐯虎牙采集",
+      "ok": true,
+      "ms": 3136,
+      "videos": 119726,
+      "classes": 44,
+      "score": 62.3
+    },
+    {
+      "latest_ts": 1797089041,
       "latest": "2026-12-12 23:24:01",
       "key": "豪华资源",
       "name": "🎥┃豪华┃资源",
       "ok": true,
-      "ms": 221,
+      "ms": 3236,
       "videos": 119892,
       "classes": 48,
-      "score": 90.1
+      "score": 62.3
     },
     {
-      "latest_ts": 1797117839,
+      "latest_ts": 1797089039,
       "latest": "2026-12-12 23:23:59",
       "key": "暴风采集",
       "name": "🌪️暴风影音",
       "ok": true,
-      "ms": 423,
+      "ms": 2315,
       "videos": 175146,
       "classes": 48,
-      "score": 89.5
+      "score": 70.5
     },
     {
-      "latest_ts": 1797117839,
+      "latest_ts": 1797089039,
       "latest": "2026-12-12 23:23:59",
       "key": "暴風",
       "name": "影视 | 暴風[直连]",
       "ok": true,
-      "ms": 618,
+      "ms": 3324,
       "videos": 175146,
       "classes": 48,
-      "score": 87.5
+      "score": 63.7
     },
     {
-      "latest_ts": 1797117817,
+      "latest_ts": 1797089017,
       "latest": "2026-12-12 23:23:37",
       "key": "量子资源",
       "name": "🥑┃量子┃资源",
       "ok": true,
-      "ms": 403,
+      "ms": 2056,
       "videos": 168268,
       "classes": 40,
-      "score": 89.5
+      "score": 73.0
     },
     {
-      "latest_ts": 1797117817,
+      "latest_ts": 1797089017,
       "latest": "2026-12-12 23:23:37",
       "key": "xiaoma_量子资源",
       "name": "量子资源(切)",
       "ok": true,
-      "ms": 1112,
+      "ms": 2435,
       "videos": 168268,
       "classes": 40,
-      "score": 82.4
+      "score": 69.2
     },
     {
-      "latest_ts": 1797117817,
+      "latest_ts": 1797089017,
       "latest": "2026-12-12 23:23:37",
       "key": "lzzy",
       "name": "🎥┃量子┃资源",
       "ok": true,
-      "ms": 1407,
+      "ms": 2981,
       "videos": 168268,
       "classes": 40,
-      "score": 79.5
+      "score": 63.7
     },
     {
-      "latest_ts": 1797117641,
-      "latest": "2026-12-12 23:20:41",
-      "key": "snzy",
-      "name": "🎥┃索尼┃资源",
+      "latest_ts": 1797088949,
+      "latest": "2026-12-12 23:22:29",
+      "key": "电影天堂",
+      "name": "影视 | 电影天堂",
       "ok": true,
-      "ms": 141,
-      "videos": 150981,
-      "classes": 61,
-      "score": 91.7
+      "ms": 1814,
+      "videos": 85564,
+      "classes": 32,
+      "score": 69.0
     },
     {
-      "latest_ts": 1797117641,
+      "latest_ts": 1797088841,
       "latest": "2026-12-12 23:20:41",
       "key": "csp_SNzy",
       "name": "🐉┃索尼┃高清",
       "ok": true,
-      "ms": 227,
+      "ms": 1143,
       "videos": 150981,
       "classes": 61,
-      "score": 90.9
+      "score": 81.7
     },
     {
-      "latest_ts": 1797117444,
-      "latest": "2026-12-12 23:17:24",
-      "key": "电影天堂",
-      "name": "影视 | 电影天堂",
+      "latest_ts": 1797088803,
+      "latest": "2026-12-12 23:20:03",
+      "key": "gszy",
+      "name": "🎥┃光速┃资源",
       "ok": true,
-      "ms": 69,
-      "videos": 85564,
-      "classes": 32,
-      "score": 86.4
+      "ms": 756,
+      "videos": 120802,
+      "classes": 44,
+      "score": 84.8
     },
     {
-      "latest_ts": 1797117444,
+      "latest_ts": 1797088644,
       "latest": "2026-12-12 23:17:24",
       "key": "xiaoma_电影天堂",
       "name": "️天堂┃采集",
       "ok": true,
-      "ms": 154,
+      "ms": 774,
       "videos": 85564,
       "classes": 32,
-      "score": 85.6
+      "score": 79.4
     },
     {
-      "latest_ts": 1797116643,
+      "latest_ts": 1797087843,
       "latest": "2026-12-12 23:04:03",
       "key": "hnzy",
       "name": "🎥┃红牛┃资源",
       "ok": true,
-      "ms": 101,
+      "ms": 929,
       "videos": 120208,
       "classes": 44,
-      "score": 91.3
+      "score": 83.0
     },
     {
-      "latest_ts": 1797116561,
+      "latest_ts": 1797087761,
       "latest": "2026-12-12 23:02:41",
       "key": "百度",
       "name": "🎏百度┃采集",
       "ok": true,
-      "ms": 144,
+      "ms": 1564,
       "videos": 50035,
       "classes": 54,
-      "score": 87.7
+      "score": 73.5
     },
     {
-      "latest_ts": 1797116561,
+      "latest_ts": 1797087761,
       "latest": "2026-12-12 23:02:41",
       "key": "xiaoma_百度",
       "name": "百度",
       "ok": true,
-      "ms": 227,
+      "ms": 1779,
       "videos": 50035,
       "classes": 54,
-      "score": 86.9
+      "score": 71.4
     },
     {
-      "latest_ts": 1797116162,
+      "latest_ts": 1797087362,
       "latest": "2026-12-12 22:56:02",
       "key": "天涯采集",
       "name": "影视 | 天涯",
       "ok": true,
-      "ms": 225,
+      "ms": 1329,
       "videos": 78241,
       "classes": 39,
-      "score": 88.0
+      "score": 77.0
     },
     {
-      "latest_ts": 1797112129,
+      "latest_ts": 1797085459,
+      "latest": "2026-12-12 22:24:19",
+      "key": "snzy",
+      "name": "🎥┃索尼┃资源",
+      "ok": true,
+      "ms": 926,
+      "videos": 150950,
+      "classes": 61,
+      "score": 83.9
+    },
+    {
+      "latest_ts": 1797083329,
       "latest": "2026-12-12 21:48:49",
       "key": "ikunzy",
       "name": "🐓┃爱坤┃资源",
       "ok": true,
-      "ms": 206,
+      "ms": 929,
       "videos": 68031,
       "classes": 53,
-      "score": 88.2
+      "score": 81.0
     },
     {
-      "latest_ts": 1796342400,
+      "latest_ts": 1796313600,
       "latest": "2026-12-04 00:00:00",
       "key": "taopian",
       "name": "🕹️淘片┃采集",
       "ok": true,
-      "ms": 319,
+      "ms": 3150,
       "videos": 0,
       "classes": 30,
-      "score": 44.3
+      "score": 17.5
     },
     {
       "latest_ts": 0,
@@ -240,10 +229,10 @@
       "key": "闪电资源",
       "name": "闪电资源(切)",
       "ok": true,
-      "ms": 248,
+      "ms": 1100,
       "videos": 126792,
       "classes": 59,
-      "score": 90.0
+      "score": 81.5
     },
     {
       "latest_ts": 0,
@@ -251,10 +240,10 @@
       "key": "非凡",
       "name": "影视 | 非凡[直连]",
       "ok": true,
-      "ms": 97,
+      "ms": 1822,
       "videos": 99555,
       "classes": 31,
-      "score": 86.2
+      "score": 68.9
     },
     {
       "latest_ts": 0,
@@ -262,21 +251,10 @@
       "key": "csp_非凡资源",
       "name": "🥗┃非凡┃资源",
       "ok": true,
-      "ms": 128,
+      "ms": 2991,
       "videos": 99555,
       "classes": 31,
-      "score": 85.9
-    },
-    {
-      "latest_ts": 0,
-      "latest": "",
-      "key": "建安采集",
-      "name": "影视 | 建安",
-      "ok": true,
-      "ms": 367,
-      "videos": 65992,
-      "classes": 21,
-      "score": 77.0
+      "score": 57.2
     }
   ],
   "failed": [
@@ -284,7 +262,7 @@
       "key": "49zy",
       "name": "🦁┃四九┃资源",
       "ok": false,
-      "ms": 27,
+      "ms": 694,
       "videos": 0,
       "classes": 0,
       "error": "URLError",
@@ -304,7 +282,7 @@
       "key": "feisu",
       "name": "🛰️飞速┃采集",
       "ok": false,
-      "ms": 163,
+      "ms": 930,
       "videos": 0,
       "classes": 0,
       "error": "URLError",
@@ -314,17 +292,17 @@
       "key": "ysc-aggregate_MV_vod",
       "name": "🎶明星┃MV",
       "ok": false,
-      "ms": 413,
+      "ms": 2835,
       "videos": 0,
       "classes": 0,
-      "error": "HTTPError",
+      "error": "JSONDecodeError",
       "score": -1.0
     },
     {
       "key": "初恋资源",
       "name": "🧡┃初恋┃官源",
       "ok": false,
-      "ms": 1234,
+      "ms": 7731,
       "videos": 0,
       "classes": 0,
       "error": "JSONDecodeError",
@@ -334,7 +312,7 @@
       "key": "可可资源",
       "name": "⛱┃可可┃采集",
       "ok": false,
-      "ms": 33,
+      "ms": 192,
       "videos": 0,
       "classes": 0,
       "error": "URLError",
@@ -344,7 +322,7 @@
       "key": "奇虎资源",
       "name": "🐯┃奇虎┃采集",
       "ok": false,
-      "ms": 28,
+      "ms": 580,
       "videos": 0,
       "classes": 0,
       "error": "URLError",
@@ -354,7 +332,27 @@
       "key": "小胡",
       "name": "🔥┃小胡┃4K",
       "ok": false,
-      "ms": 26,
+      "ms": 175,
+      "videos": 0,
+      "classes": 0,
+      "error": "HTTPError",
+      "score": -1.0
+    },
+    {
+      "key": "建安采集",
+      "name": "影视 | 建安",
+      "ok": false,
+      "ms": 5182,
+      "videos": 0,
+      "classes": 0,
+      "error": "HTTPError",
+      "score": -1.0
+    },
+    {
+      "key": "极速资源",
+      "name": "影视 | 极速[直连]",
+      "ok": false,
+      "ms": 185,
       "videos": 0,
       "classes": 0,
       "error": "URLError",
@@ -364,7 +362,7 @@
       "key": "熊掌",
       "name": "🐻┃熊掌┃高清",
       "ok": false,
-      "ms": 104,
+      "ms": 253,
       "videos": 0,
       "classes": 0,
       "error": "URLError",
@@ -374,7 +372,7 @@
       "key": "索尼",
       "name": "影视 | 索尼[直连]",
       "ok": false,
-      "ms": 211,
+      "ms": 2636,
       "videos": 0,
       "classes": 0,
       "error": "JSONDecodeError",
