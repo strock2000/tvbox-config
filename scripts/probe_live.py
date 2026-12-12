@@ -20,7 +20,7 @@ from pathlib import Path
 from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 
-from update import to_ascii_url
+from update import to_ascii_url, to_m3u
 
 ROOT = Path(__file__).resolve().parent.parent
 UA = "VLC/3.0.20 LibVLC/3.0.20"
@@ -128,6 +128,11 @@ def main() -> int:
             for d in dead[:50]
         ],
     }
+    # 同时导出一份只含存活频道的 M3U，方便 iPad/Kodi/VLC 直接用
+    m3u_path = Path(args.output).with_suffix(".m3u")
+    m3u_path.write_text(to_m3u(clean_alive), encoding="utf-8")
+    print(f"M3U 已导出：{m3u_path.name}")
+
     Path(args.report).write_text(
         json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
     )

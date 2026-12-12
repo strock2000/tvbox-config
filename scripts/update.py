@@ -517,6 +517,24 @@ def dump_json(obj) -> str:
     return json.dumps(obj, ensure_ascii=False, indent=2) + "\n"
 
 
+def to_m3u(lives: list[dict]) -> str:
+    """把 lives 频道列表导成标准 M3U，供 iPad/Kodi/VLC 等通用播放器使用。"""
+    lines = ["#EXTM3U"]
+    for channel in lives:
+        url = str(channel.get("url") or "").strip()
+        if not url:
+            continue
+        name = str(channel.get("name") or "").strip() or "未命名"
+        group = str(channel.get("group") or "未分组")
+        logo = str(channel.get("logo") or channel.get("tvg-logo") or "").strip()
+        attrs = f'tvg-name="{name}" group-title="{group}"'
+        if logo:
+            attrs += f' tvg-logo="{logo}"'
+        lines.append(f"#EXTINF:-1 {attrs},{name}")
+        lines.append(url)
+    return "\n".join(lines) + "\n"
+
+
 def existing_status() -> dict | None:
     path = OUT_DIR / "status.json"
     if not path.exists():
@@ -783,6 +801,10 @@ def main() -> int:
     if merged.get("flags"):
         win_cfg["flags"] = merged["flags"]
     outputs[OUT_DIR / "windows.json"] = dump_json(win_cfg)
+
+    # 通用播放器（iPad / Kodi / VLC）用的直播列表
+    if merged.get("lives"):
+        outputs[OUT_DIR / "live.m3u"] = to_m3u(merged["lives"])
     log(
         f"Windows 兼容站点 {len(win_sites)}/{len(merged.get('sites', []))}，"
         f"已写入 output/windows.json"

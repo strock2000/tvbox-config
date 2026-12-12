@@ -38,6 +38,8 @@
 │   ├── aggregate.json             # 所有源 sites/lives 合并成一个
 │   ├── subscription.json          # 多仓订阅，App 内可切换各源
 │   ├── windows.json               # Windows 客户端专用（剔除 JAR/Python 爬虫）
+│   ├── live.m3u                   # 通用播放器用（iPad / Kodi / VLC）
+│   ├── live-alive.m3u             # 只含存活频道的 m3u
 │   ├── live-alive.json            # 存活检测后的配置（probe_live.py 生成）
 │   ├── live-alive-report.json     # 存活检测报告
 │   ├── status.json                # 机器可读状态
@@ -108,7 +110,7 @@ TVBox / 影视仓 一般每次启动都会重新拉取配置地址，所以仓�
   - 探测步骤失败不影响聚合结果发布（`continue-on-error`）
 
 <!-- STATUS_START -->
-> 🔄 最近更新：2026-12-12 21:08:21（北京时间） · 成功 **13/13** 个源
+> 🔄 最近更新：2026-12-12 21:15:29（北京时间） · 成功 **13/13** 个源
 
 | 配置源 | 状态 | 数量 | 说明 |
 | --- | --- | --- | --- |
@@ -252,6 +254,35 @@ python scripts/probe_live.py --workers 32 --timeout 6
 > 脚本会放弃写盘、保留上一版 `live-alive.json`，不会把好文件覆盖成坏文件。
 
 **关于内容**：本仓库不提供频道地址。直播源请使用你有权使用的来源——运营商 IPTV 机顶盒导出的 m3u、电视台官网/官方的公开直播地址、自己搭建的转码服务等。第三方公开源清单的版权状态各不相同，请自行判断并遵守当地法规。
+
+---
+
+## 在 iPad / 手机 / Kodi 上看直播
+
+iOS 上没有能装 TVBox 点播配置的 App（App Store 不允许，侧载需要签名），
+但**直播可以**：本项目同时导出标准 M3U，任何 IPTV 播放器都能直接用。
+
+| 文件 | 内容 | 用途 |
+| --- | --- | --- |
+| `output/live.m3u` | 全部频道 | 想自己验源 |
+| `output/live-alive.m3u` | 只含存活频道 | 推荐给播放器 |
+
+地址：
+
+```
+https://raw.githubusercontent.com/strock2000/tvbox-config/main/output/live-alive.m3u
+```
+
+iPad 上 App Store 搜这些（免费，都支持「添加 M3U 链接」）：
+
+- **XPlayer**（iPhone / iPad / Mac，支持分组、EPG、收藏）
+- **IPTV Player: xtream & M3U live**（支持 URL 或文件导入）
+- **Zenith: IPTV Player & Live TV**（支持多画面，同时看 4 个台）
+
+Kodi 用「PVR IPTV Simple Client」插件填同一个地址。
+
+> 点播（影视站点）在 iOS 上需要 TVBox 客户端，只能走签名侧载（如 tBox、TVBox-Swift），
+> 且多数 JAR 爬虫在 iOS 上仍不可用。想看点播，Windows / Android 仍是更现实的选择。
 
 ---
 
