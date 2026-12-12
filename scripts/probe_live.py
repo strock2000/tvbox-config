@@ -20,12 +20,14 @@ from pathlib import Path
 from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 
+from update import to_ascii_url
+
 ROOT = Path(__file__).resolve().parent.parent
 UA = "VLC/3.0.20 LibVLC/3.0.20"
 
 
 def probe(item: dict, timeout: int) -> dict:
-    url = str(item.get("url") or "").strip()
+    url = to_ascii_url(str(item.get("url") or "").strip())
     if not url.startswith(("http://", "https://", "rtmp://", "rtsp://", "udp://", "rtp://")):
         item = dict(item)
         item["_probe"] = {"status": 0, "ok": False, "error": "地址为空或协议不支持"}
@@ -55,6 +57,10 @@ def main() -> int:
     parser.add_argument("--timeout", type=int, default=6)
     parser.add_argument("--workers", type=int, default=24)
     parser.add_argument("--max", type=int, default=0, help="最多检测多少条（0 = 全部）")
+    parser.add_argument("--guard", action="store_true",
+                        help="安全阀：存活数远低于上一版时放弃写盘，保留旧文件")
+    parser.add_argument("--guard-ratio", type=float, default=0.6,
+                        help="配合 --guard，低于上次存活数的这个比例就不覆盖（默认 0.6）")
     args = parser.parse_args()
 
     src = Path(args.input)
@@ -89,6 +95,21 @@ def main() -> int:
     for item in alive:
         item.pop("_probe", None)
         clean_alive.append(item)
+
+    # 安全阀：CI 的出口 IP 与国内不同，可能被源站判定为境外而大面积失败。
+    # 若存活数明显低于上一版，说明多半是环境问题，保留旧文件更安全。
+    if args.guard and Path(args.output).exists():
+        try:
+            previous = json.loads(Path(args.output).read_text(encoding="utf-8"))
+            prev_count = len(previous.get("lives") or [])
+        except (OSError, json.JSONDecodeError):
+            prev_count = 0
+        if prev_count and len(alive) < prev_count * args.guard_ratio:
+            print(
+                f"[guard] 本次存活 {len(alive)}，低于上次 {prev_count} 的 "
+                f"{args.guard_ratio:.0%}，判定为探测环境异常，保留旧文件不覆盖"
+            )
+            return 3
 
     out_config = dict(config)
     out_config["lives"] = clean_alive

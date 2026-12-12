@@ -1,8 +1,8 @@
 {
-  "input": "output\\单仓聚合.json",
-  "total": 2295,
-  "alive": 1003,
-  "dead": 1292,
+  "input": "output\\aggregate.json",
+  "total": 3596,
+  "alive": 1162,
+  "dead": 2434,
   "groups": {
     "广东": {
       "total": 58,
@@ -10,23 +10,183 @@
     },
     "国内": {
       "total": 1353,
-      "alive": 676
+      "alive": 671
     },
     "国外": {
       "total": 702,
-      "alive": 292
+      "alive": 274
     },
     "港澳台": {
       "total": 145,
-      "alive": 35
+      "alive": 68
     },
     "移动": {
       "total": 36,
       "alive": 0
     },
     "无分组": {
+      "total": 19,
+      "alive": 5
+    },
+    "凤凰": {
+      "total": 3,
+      "alive": 3
+    },
+    "🕘️更新时间": {
       "total": 1,
       "alive": 0
+    },
+    "📺央视频道": {
+      "total": 107,
+      "alive": 3
+    },
+    "💰央视付费频道": {
+      "total": 43,
+      "alive": 0
+    },
+    "📡卫视频道": {
+      "total": 162,
+      "alive": 21
+    },
+    "☘️广东频道": {
+      "total": 52,
+      "alive": 0
+    },
+    "☘️浙江频道": {
+      "total": 110,
+      "alive": 25
+    },
+    "☘️北京频道": {
+      "total": 18,
+      "alive": 1
+    },
+    "☘️上海频道": {
+      "total": 47,
+      "alive": 3
+    },
+    "☘️重庆频道": {
+      "total": 3,
+      "alive": 0
+    },
+    "☘️江苏频道": {
+      "total": 71,
+      "alive": 1
+    },
+    "☘️辽宁频道": {
+      "total": 4,
+      "alive": 3
+    },
+    "☘️湖南频道": {
+      "total": 33,
+      "alive": 0
+    },
+    "☘️湖北频道": {
+      "total": 40,
+      "alive": 1
+    },
+    "☘️广西频道": {
+      "total": 22,
+      "alive": 0
+    },
+    "☘️天津频道": {
+      "total": 5,
+      "alive": 0
+    },
+    "☘️四川频道": {
+      "total": 28,
+      "alive": 4
+    },
+    "☘️陕西频道": {
+      "total": 12,
+      "alive": 0
+    },
+    "☘️福建频道": {
+      "total": 36,
+      "alive": 5
+    },
+    "☘️海南频道": {
+      "total": 24,
+      "alive": 0
+    },
+    "☘️河南频道": {
+      "total": 64,
+      "alive": 2
+    },
+    "☘️河北频道": {
+      "total": 48,
+      "alive": 11
+    },
+    "☘️贵州频道": {
+      "total": 1,
+      "alive": 1
+    },
+    "☘️甘肃频道": {
+      "total": 5,
+      "alive": 1
+    },
+    "☘️新疆频道": {
+      "total": 6,
+      "alive": 0
+    },
+    "☘️山东频道": {
+      "total": 19,
+      "alive": 0
+    },
+    "☘️山西频道": {
+      "total": 3,
+      "alive": 0
+    },
+    "☘️安徽频道": {
+      "total": 26,
+      "alive": 5
+    },
+    "☘️吉林频道": {
+      "total": 2,
+      "alive": 1
+    },
+    "☘️内蒙古频道": {
+      "total": 2,
+      "alive": 0
+    },
+    "☘️云南频道": {
+      "total": 2,
+      "alive": 2
+    },
+    "☘️青海频道": {
+      "total": 9,
+      "alive": 0
+    },
+    "☘️黑龙江频道": {
+      "total": 34,
+      "alive": 1
+    },
+    "🌊港·澳·台": {
+      "total": 41,
+      "alive": 14
+    },
+    "🎬电影频道": {
+      "total": 61,
+      "alive": 4
+    },
+    "🏀体育频道": {
+      "total": 51,
+      "alive": 7
+    },
+    "🪁动画频道": {
+      "total": 41,
+      "alive": 6
+    },
+    "🎮游戏频道": {
+      "total": 3,
+      "alive": 0
+    },
+    "🎵音乐频道": {
+      "total": 14,
+      "alive": 1
+    },
+    "🏛经典剧场": {
+      "total": 30,
+      "alive": 18
     }
   },
   "dead_sample": [

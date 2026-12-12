@@ -102,9 +102,13 @@ TVBox / 影视仓 一般每次启动都会重新拉取配置地址，所以仓�
 - 提交只涉及 `output/` 与 `README.md`，不会自触发死循环
 - 使用内置 `GITHUB_TOKEN`，**无需配置任何密钥**
 - 内容没变化时不会产生空提交；`scripts/check_status.py` 会在所有源都失败时让这次运行变红
+- 每次还会做一次**全量直播存活探测**（约 5–10 分钟），结果写入 `live-alive.json`
+  - GitHub 出口 IP 与国内不同，可能把某些国内源误判为失败
+  - 因此加了安全阀：存活数跌破上一版 60% 时判定为探测环境异常，**保留旧文件不覆盖**
+  - 探测步骤失败不影响聚合结果发布（`continue-on-error`）
 
 <!-- STATUS_START -->
-> 🔄 最近更新：2026-12-12 20:51:50（北京时间） · 成功 **8/8** 个源
+> 🔄 最近更新：2026-12-12 21:02:24（北京时间） · 成功 **13/13** 个源
 
 | 配置源 | 状态 | 数量 | 说明 |
 | --- | --- | --- | --- |
@@ -116,10 +120,64 @@ TVBox / 影视仓 一般每次启动都会重新拉取配置地址，所以仓�
 | 影视多仓(ysc) | ✅ ok | — |  |
 | 4K小盒子 | ✅ ok | 53 |  |
 | 凤凰卫视 | ✅ ok | 6 频道 |  |
+| 肥猫单仓 | ✅ ok | 40 |  |
+| 聚合552站点 | ✅ ok | 537 |  |
+| 小马 | ✅ ok | 46 |  |
+| 老刘备 | ✅ ok | 219 |  |
+| Guovin直播日更 | ✅ ok | 1618 频道 |  |
 
-<details><summary>警告 (1)</summary>
+<details><summary>警告 (358)</summary>
 
 - xhztv-4k: 跳过没有地址的频道 None
+- spider 冲突：facat 使用 'https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png;md5;3f9b9cac793a3e9b818131c8a7208800'，已保留 'https://fs-im-kefu.7moor-fs1.com/29397395/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1707044072121/fan.txt;md5;c3e8c08b4cd6f7fd0f868ea48dd42cb2'
+- facat: key '豆瓣' 重复，已重命名为 'facat_豆瓣'
+- facat: key '荐片' 重复，已重命名为 'facat_荐片'
+- facat: key 'push_agent' 重复，已重命名为 'facat_push_agent'
+- spider 冲突：ysc-aggregate 使用 'https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png;md5;3f9b9cac793a3e9b818131c8a7208800'，已保留 'https://fs-im-kefu.7moor-fs1.com/29397395/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1707044072121/fan.txt;md5;c3e8c08b4cd6f7fd0f868ea48dd42cb2'
+- ysc-aggregate: key '豆瓣' 重复，已重命名为 'ysc-aggregate_豆瓣'
+- ysc-aggregate: key '豆瓣预告' 重复，已重命名为 'ysc-aggregate_豆瓣预告'
+- ysc-aggregate: key 'config' 重复，已重命名为 'ysc-aggregate_config'
+- ysc-aggregate: key 'PanMarket' 重复，已重命名为 'ysc-aggregate_PanMarket'
+- ysc-aggregate: key 'alllive' 重复，已重命名为 'ysc-aggregate_alllive'
+- ysc-aggregate: key 'csp_FeiMaoUC' 重复，已重命名为 'ysc-aggregate_csp_FeiMaoUC'
+- ysc-aggregate: key 'csp_Duopan' 重复，已重命名为 'ysc-aggregate_csp_Duopan'
+- ysc-aggregate: key '潮流' 重复，已重命名为 'ysc-aggregate_潮流'
+- ysc-aggregate: key '肥猫' 重复，已重命名为 'ysc-aggregate_肥猫'
+- ysc-aggregate: key '干饭' 重复，已重命名为 'ysc-aggregate_干饭'
+- ysc-aggregate: key '光盘' 重复，已重命名为 'ysc-aggregate_光盘'
+- ysc-aggregate: key '行动' 重复，已重命名为 'ysc-aggregate_行动'
+- ysc-aggregate: key '再来' 重复，已重命名为 'ysc-aggregate_再来'
+- ysc-aggregate: key '一碗' 重复，已重命名为 'ysc-aggregate_一碗'
+- ysc-aggregate: key '韩圈' 重复，已重命名为 'ysc-aggregate_韩圈'
+- ysc-aggregate: key '一起' 重复，已重命名为 'ysc-aggregate_一起'
+- ysc-aggregate: key '咕噜' 重复，已重命名为 'ysc-aggregate_咕噜'
+- ysc-aggregate: key '蔬菜' 重复，已重命名为 'ysc-aggregate_蔬菜'
+- ysc-aggregate: key 'csp_Jpys' 重复，已重命名为 'ysc-aggregate_csp_Jpys'
+- ysc-aggregate: key '荐片' 重复，已重命名为 'ysc-aggregate_荐片'
+- ysc-aggregate: key 'csp_SaoHuo' 重复，已重命名为 'ysc-aggregate_csp_SaoHuo'
+- ysc-aggregate: key 'csp_Gz360' 重复，已重命名为 'ysc-aggregate_csp_Gz360'
+- ysc-aggregate: key 'csp_SP360' 重复，已重命名为 'ysc-aggregate_csp_SP360'
+- ysc-aggregate: key 'csp_Bili' 重复，已重命名为 'ysc-aggregate_csp_Bili'
+- ysc-aggregate: key 'csp_Dm84' 重复，已重命名为 'ysc-aggregate_csp_Dm84'
+- ysc-aggregate: key '方舟' 重复，已重命名为 'ysc-aggregate_方舟'
+- ysc-aggregate: key '番薯' 重复，已重命名为 'ysc-aggregate_番薯'
+- ysc-aggregate: key 'csp_FirstAid' 重复，已重命名为 'ysc-aggregate_csp_FirstAid'
+- ysc-aggregate: key '酷狗' 重复，已重命名为 'ysc-aggregate_酷狗'
+- ysc-aggregate: key 'MTV' 重复，已重命名为 'ysc-aggregate_MTV'
+- ysc-aggregate: key '看球' 重复，已重命名为 'ysc-aggregate_看球'
+- ysc-aggregate: key '瓜子' 重复，已重命名为 'ysc-aggregate_瓜子'
+- ysc-aggregate: key '米搜' 重复，已重命名为 'ysc-aggregate_米搜'
+- ysc-aggregate: key 'csp_PanSearch' 重复，已重命名为 'ysc-aggregate_csp_PanSearch'
+- ysc-aggregate: key '儿童' 重复，已重命名为 'ysc-aggregate_儿童'
+- ysc-aggregate: key 'csp_少儿' 重复，已重命名为 'ysc-aggregate_csp_少儿'
+- ysc-aggregate: key 'csp_小学' 重复，已重命名为 'ysc-aggregate_csp_小学'
+- ysc-aggregate: key 'csp_初中' 重复，已重命名为 'ysc-aggregate_csp_初中'
+- ysc-aggregate: key 'csp_高中' 重复，已重命名为 'ysc-aggregate_csp_高中'
+- ysc-aggregate: key 'push_agent' 重复，已重命名为 'ysc-aggregate_push_agent'
+- ysc-aggregate: key '萌米' 重复，已重命名为 'ysc-aggregate_萌米'
+- ysc-aggregate: key '南瓜' 重复，已重命名为 'ysc-aggregate_南瓜'
+- ysc-aggregate: key 'PanSou' 重复，已重命名为 'ysc-aggregate_PanSou'
+- ysc-aggregate: key 'UpYun' 重复，已重命名为 'ysc-aggregate_UpYun'
 
 </details>
 <!-- STATUS_END -->
@@ -189,6 +247,9 @@ python scripts/probe_live.py --workers 32 --timeout 6
 
 > 建议在**本机**跑而不是 Actions 里跑：探测出口和电视一致，结果更准（很多源限制来源 IP）。
 > 探测只发 `Range: bytes=0-2047` 的小请求，不会拉完整流，对源站压力很小。
+>
+> 工作流里也会跑一次（带 `--guard` 安全阀）：如果 GitHub 出口 IP 被源站判为境外导致存活数暴跌，
+> 脚本会放弃写盘、保留上一版 `live-alive.json`，不会把好文件覆盖成坏文件。
 
 **关于内容**：本仓库不提供频道地址。直播源请使用你有权使用的来源——运营商 IPTV 机顶盒导出的 m3u、电视台官网/官方的公开直播地址、自己搭建的转码服务等。第三方公开源清单的版权状态各不相同，请自行判断并遵守当地法规。
 

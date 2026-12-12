@@ -368,6 +368,9 @@ def apply_live_options(channels: list[dict], source: dict) -> list[dict]:
     for channel in channels:
         if not allow_ipv6 and is_ipv6_url(channel["url"]):
             continue
+        # 部分直播清单会插入「更新时间」这类占位条目，不是真频道
+        if "更新时间" in str(channel.get("name") or "") or "更新时间" in str(channel.get("group") or ""):
+            continue
         if group and not channel.get("group"):
             channel = {**channel, "group": group}
         result.append(channel)
@@ -387,6 +390,7 @@ class Merger:
         self.spider: str | None = None
         self.warnings: list[str] = []
         self._site_keys: set[str] = set()
+        self._site_apis: set[str] = set()
         self._lives_seen: set[str] = set()
         self._parses_seen: set[str] = set()
         self._flags_seen: set[str] = set()
@@ -413,6 +417,16 @@ class Merger:
             if not key:
                 self.warnings.append(f"{src_id}: 跳过缺少 key 的站点 {site.get('name', '')!r}")
                 continue
+
+            # CMS 站点按接口地址去重：不同仓库收录同一接口时只保留第一个，
+            # 避免出现「光速资源」×4 这种重复项
+            api = str(site.get("api") or "").strip()
+            if site.get("type") in (0, 1) and api.lower().startswith(("http://", "https://")):
+                api_key = "api:" + api.rstrip("/").lower()
+                if api_key in self._site_apis:
+                    continue
+                self._site_apis.add(api_key)
+
             low = key.lower()
             if low in self._site_keys:
                 new_key = f"{src_id}_{key}"

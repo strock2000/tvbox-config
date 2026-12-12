@@ -24,7 +24,8 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    # 抓源 + 全量直播探测，留足时间
+    timeout-minutes: 40
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -41,6 +42,15 @@ jobs:
           python scripts/update.py \
             --repo "${{ github.repository }}" \
             --branch "${{ github.ref_name }}"
+
+      # 存活探测：只保留能拉的频道。
+      # GitHub 出口 IP 与国内不同，某些源可能误判为失败，因此：
+      #   --guard 让存活数跌破上一版 60% 时放弃写盘，保留旧文件
+      #   continue-on-error 保证探测失败也不影响聚合结果发布
+      - name: Probe live channels
+        continue-on-error: true
+        run: |
+          python scripts/probe_live.py --timeout 6 --workers 48 --guard
 
       - name: Commit & push
         run: |

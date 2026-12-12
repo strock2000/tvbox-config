@@ -45,5 +45,34 @@
     "name": "凤凰卫视",
     "group": "凤凰",
     "urls": ["assets/live/phoenixtv.m3u"]
+  },
+  {
+    "id": "facat",
+    "name": "肥猫单仓",
+    "urls": ["https://6296.kstore.vip/facat.json"]
+  },
+  {
+    "id": "ysc-aggregate",
+    "name": "聚合552站点",
+    "urls": [
+      "https://cdn.jsdelivr.net/gh/Lightconer/tvbox-ysc-config@main/output/%E5%8D%95%E4%BB%93%E8%81%9A%E5%90%88.json",
+      "https://gh-proxy.org/https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/%E5%8D%95%E4%BB%93%E8%81%9A%E5%90%88.json"
+    ]
+  },
+  {
+    "id": "xiaoma",
+    "name": "小马",
+    "urls": ["https://szyyds.cn/tv/x.json"]
+  },
+  {
+    "id": "laoliubei",
+    "name": "老刘备",
+    "urls": ["https://raw.liucn.cc/box/m.json"]
+  },
+  {
+    "id": "guovin-live",
+    "name": "Guovin直播日更",
+    "group": "直播",
+    "urls": ["https://cdn.jsdelivr.net/gh/Guovin/TV@gd/output/result.m3u"]
   }
 ]

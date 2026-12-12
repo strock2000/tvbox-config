@@ -2,11 +2,16 @@
   "urls": [
     "https://raw.githubusercontent.com/strock2000/tvbox-config/main/output/cmcc-ipv6.json",
     "https://raw.githubusercontent.com/strock2000/tvbox-config/main/output/cn-tv.json",
+    "https://raw.githubusercontent.com/strock2000/tvbox-config/main/output/facat.json",
     "https://raw.githubusercontent.com/strock2000/tvbox-config/main/output/gd-iptv.json",
+    "https://raw.githubusercontent.com/strock2000/tvbox-config/main/output/guovin-live.json",
     "https://raw.githubusercontent.com/strock2000/tvbox-config/main/output/hkmo-tv.json",
     "https://raw.githubusercontent.com/strock2000/tvbox-config/main/output/intl-tv.json",
+    "https://raw.githubusercontent.com/strock2000/tvbox-config/main/output/laoliubei.json",
     "https://raw.githubusercontent.com/strock2000/tvbox-config/main/output/phoenixtv.json",
     "https://raw.githubusercontent.com/strock2000/tvbox-config/main/output/xhztv-4k.json",
+    "https://raw.githubusercontent.com/strock2000/tvbox-config/main/output/xiaoma.json",
+    "https://raw.githubusercontent.com/strock2000/tvbox-config/main/output/ysc-aggregate.json",
     "https://raw.githubusercontent.com/strock2000/tvbox-config/main/output/ysc-multi.json"
   ]
 }
