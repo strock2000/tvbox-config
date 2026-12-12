@@ -1,8 +1,8 @@
 {
-  "input": "output\\aggregate.json",
+  "input": "output/aggregate.json",
   "total": 3596,
-  "alive": 1162,
-  "dead": 2434,
+  "alive": 1518,
+  "dead": 2078,
   "groups": {
     "广东": {
       "total": 58,
@@ -10,47 +10,43 @@
     },
     "国内": {
       "total": 1353,
-      "alive": 671
+      "alive": 598
     },
     "国外": {
       "total": 702,
-      "alive": 274
+      "alive": 401
     },
     "港澳台": {
       "total": 145,
-      "alive": 68
+      "alive": 96
     },
     "移动": {
       "total": 36,
-      "alive": 0
+      "alive": 2
     },
     "无分组": {
       "total": 19,
-      "alive": 5
+      "alive": 6
     },
     "凤凰": {
       "total": 3,
-      "alive": 3
-    },
-    "🕘️更新时间": {
-      "total": 1,
-      "alive": 0
+      "alive": 2
     },
     "📺央视频道": {
-      "total": 107,
-      "alive": 3
+      "total": 108,
+      "alive": 77
     },
     "💰央视付费频道": {
       "total": 43,
-      "alive": 0
+      "alive": 31
     },
     "📡卫视频道": {
       "total": 162,
-      "alive": 21
+      "alive": 135
     },
     "☘️广东频道": {
       "total": 52,
-      "alive": 0
+      "alive": 13
     },
     "☘️浙江频道": {
       "total": 110,
@@ -62,15 +58,15 @@
     },
     "☘️上海频道": {
       "total": 47,
-      "alive": 3
+      "alive": 5
     },
     "☘️重庆频道": {
       "total": 3,
-      "alive": 0
+      "alive": 1
     },
     "☘️江苏频道": {
       "total": 71,
-      "alive": 1
+      "alive": 0
     },
     "☘️辽宁频道": {
       "total": 4,
@@ -78,7 +74,7 @@
     },
     "☘️湖南频道": {
       "total": 33,
-      "alive": 0
+      "alive": 1
     },
     "☘️湖北频道": {
       "total": 40,
@@ -86,7 +82,7 @@
     },
     "☘️广西频道": {
       "total": 22,
-      "alive": 0
+      "alive": 10
     },
     "☘️天津频道": {
       "total": 5,
@@ -102,7 +98,7 @@
     },
     "☘️福建频道": {
       "total": 36,
-      "alive": 5
+      "alive": 14
     },
     "☘️海南频道": {
       "total": 24,
@@ -110,7 +106,7 @@
     },
     "☘️河南频道": {
       "total": 64,
-      "alive": 2
+      "alive": 0
     },
     "☘️河北频道": {
       "total": 48,
@@ -138,7 +134,7 @@
     },
     "☘️安徽频道": {
       "total": 26,
-      "alive": 5
+      "alive": 4
     },
     "☘️吉林频道": {
       "total": 2,
@@ -150,7 +146,7 @@
     },
     "☘️云南频道": {
       "total": 2,
-      "alive": 2
+      "alive": 0
     },
     "☘️青海频道": {
       "total": 9,
@@ -162,19 +158,19 @@
     },
     "🌊港·澳·台": {
       "total": 41,
-      "alive": 14
+      "alive": 19
     },
     "🎬电影频道": {
       "total": 61,
-      "alive": 4
+      "alive": 12
     },
     "🏀体育频道": {
       "total": 51,
-      "alive": 7
+      "alive": 12
     },
     "🪁动画频道": {
       "total": 41,
-      "alive": 6
+      "alive": 8
     },
     "🎮游戏频道": {
       "total": 3,
@@ -186,259 +182,259 @@
     },
     "🏛经典剧场": {
       "total": 30,
-      "alive": 18
+      "alive": 21
     }
   },
   "dead_sample": [
     {
       "name": "广州综合",
       "group": "广东",
-      "error": "HTTP 502"
+      "error": "URLError"
     },
     {
       "name": "广州新闻",
       "group": "广东",
-      "error": "HTTP 502"
+      "error": "URLError"
     },
     {
       "name": "广州影视",
       "group": "广东",
-      "error": "HTTP 502"
+      "error": "URLError"
     },
     {
       "name": "广州竞赛",
       "group": "广东",
-      "error": "HTTP 502"
+      "error": "URLError"
     },
     {
       "name": "广州法制",
       "group": "广东",
-      "error": "HTTP 502"
+      "error": "URLError"
     },
     {
       "name": "广州少儿",
       "group": "广东",
-      "error": "HTTP 502"
+      "error": "URLError"
     },
     {
       "name": "广州课堂1",
       "group": "广东",
-      "error": "HTTP 502"
+      "error": "URLError"
     },
     {
       "name": "广州课堂2",
       "group": "广东",
-      "error": "HTTP 502"
+      "error": "URLError"
     },
     {
       "name": "广州课堂3",
       "group": "广东",
-      "error": "HTTP 502"
+      "error": "URLError"
     },
     {
       "name": "广州课堂4",
       "group": "广东",
-      "error": "HTTP 502"
+      "error": "URLError"
     },
     {
       "name": "广州课堂5",
       "group": "广东",
-      "error": "HTTP 502"
+      "error": "URLError"
     },
     {
       "name": "广东课堂6",
       "group": "广东",
-      "error": "HTTP 502"
+      "error": "URLError"
     },
     {
       "name": "广州课堂7",
       "group": "广东",
-      "error": "HTTP 502"
+      "error": "URLError"
     },
     {
       "name": "广州课堂8",
       "group": "广东",
-      "error": "HTTP 502"
+      "error": "URLError"
     },
     {
       "name": "广州课堂9",
       "group": "广东",
-      "error": "HTTP 502"
+      "error": "URLError"
     },
     {
       "name": "广州课堂10",
       "group": "广东",
-      "error": "HTTP 502"
+      "error": "URLError"
     },
     {
       "name": "广州课堂11",
       "group": "广东",
-      "error": "HTTP 502"
+      "error": "URLError"
     },
     {
       "name": "广州课堂12",
       "group": "广东",
-      "error": "HTTP 502"
+      "error": "URLError"
     },
     {
       "name": "广东卫视",
       "group": "广东",
-      "error": "HTTP 502"
+      "error": "URLError"
     },
     {
       "name": "广东综艺",
       "group": "广东",
-      "error": "HTTP 502"
+      "error": "URLError"
     },
     {
       "name": "广东珠江",
       "group": "广东",
-      "error": "HTTP 502"
+      "error": "URLError"
     },
     {
       "name": "广东体育",
       "group": "广东",
-      "error": "HTTP 502"
+      "error": "URLError"
     },
     {
       "name": "广东经济科教",
       "group": "广东",
-      "error": "HTTP 502"
+      "error": "URLError"
     },
     {
       "name": "广东新闻",
       "group": "广东",
-      "error": "HTTP 502"
+      "error": "URLError"
     },
     {
       "name": "广东少儿",
       "group": "广东",
-      "error": "HTTP 502"
+      "error": "URLError"
     },
     {
       "name": "广东公共",
       "group": "广东",
-      "error": "HTTP 502"
+      "error": "URLError"
     },
     {
       "name": "珠江电影",
       "group": "广东",
-      "error": "HTTP 502"
+      "error": "URLError"
     },
     {
       "name": "南方卫视",
       "group": "广东",
-      "error": "HTTP 502"
+      "error": "URLError"
     },
     {
       "name": "翡翠台",
       "group": "广东",
-      "error": "HTTP 502"
+      "error": "URLError"
     },
     {
       "name": "凤凰卫视",
       "group": "广东",
-      "error": "HTTP 502"
+      "error": "URLError"
     },
     {
       "name": "CCTV-4K超高清",
       "group": "广东",
-      "error": "HTTP 502"
+      "error": "URLError"
     },
     {
       "name": "CCTV-2财经",
       "group": "广东",
-      "error": "HTTP 502"
+      "error": "URLError"
     },
     {
       "name": "CCTV-3综艺",
       "group": "广东",
-      "error": "HTTP 502"
+      "error": "URLError"
     },
     {
       "name": "CCTV-4中文国际",
       "group": "广东",
-      "error": "HTTP 502"
+      "error": "URLError"
     },
     {
       "name": "CCTV-5体育",
       "group": "广东",
-      "error": "HTTP 502"
+      "error": "URLError"
     },
     {
       "name": "CCTV-5+体育赛事",
       "group": "广东",
-      "error": "HTTP 502"
+      "error": "URLError"
     },
     {
       "name": "CCTV-6电影",
       "group": "广东",
-      "error": "HTTP 502"
+      "error": "URLError"
     },
     {
       "name": "CCTV-7国防军事",
       "group": "广东",
-      "error": "HTTP 502"
+      "error": "URLError"
     },
     {
       "name": "CCTV-8电视剧",
       "group": "广东",
-      "error": "HTTP 502"
+      "error": "URLError"
     },
     {
       "name": "CCTV-9记录",
       "group": "广东",
-      "error": "HTTP 502"
+      "error": "URLError"
     },
     {
       "name": "CCTV-10科教",
       "group": "广东",
-      "error": "HTTP 502"
+      "error": "URLError"
     },
     {
       "name": "CCTV-11戏曲",
       "group": "广东",
-      "error": "HTTP 502"
+      "error": "URLError"
     },
     {
       "name": "CCTV-13新闻",
       "group": "广东",
-      "error": "HTTP 502"
+      "error": "URLError"
     },
     {
       "name": "CCTV-14少儿",
       "group": "广东",
-      "error": "HTTP 502"
+      "error": "URLError"
     },
     {
       "name": "湖南卫视",
       "group": "广东",
-      "error": "HTTP 502"
+      "error": "URLError"
     },
     {
       "name": "北京卫视",
       "group": "广东",
-      "error": "HTTP 502"
+      "error": "URLError"
     },
     {
       "name": "上海东方",
       "group": "广东",
-      "error": "HTTP 502"
+      "error": "URLError"
     },
     {
       "name": "浙江卫视",
       "group": "广东",
-      "error": "HTTP 502"
+      "error": "URLError"
     },
     {
       "name": "江苏卫视",
       "group": "广东",
-      "error": "HTTP 502"
+      "error": "URLError"
     },
     {
       "name": "深圳卫视",
       "group": "广东",
-      "error": "HTTP 502"
+      "error": "URLError"
     }
   ]
 }
