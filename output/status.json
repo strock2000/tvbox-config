@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 22:57:02",
+  "updated_at": "2026-12-12 23:11:40",
   "ok": 13,
   "total": 13,
   "sites": 895,
@@ -12,7 +12,7 @@
       "kind": "live",
       "sites": 0,
       "channels": 58,
-      "bytes": 9044,
+      "bytes": 8927,
       "url_used": "assets/live/guangdong-iptv.m3u",
       "attempts": 1,
       "error": ""
@@ -24,7 +24,7 @@
       "kind": "live",
       "sites": 0,
       "channels": 1380,
-      "bytes": 128849,
+      "bytes": 126088,
       "url_used": "assets/live/cn-tv.m3u",
       "attempts": 1,
       "error": ""
@@ -36,7 +36,7 @@
       "kind": "live",
       "sites": 0,
       "channels": 703,
-      "bytes": 68510,
+      "bytes": 67103,
       "url_used": "assets/live/intl-tv.m3u",
       "attempts": 1,
       "error": ""
@@ -48,7 +48,7 @@
       "kind": "live",
       "sites": 0,
       "channels": 149,
-      "bytes": 12884,
+      "bytes": 12585,
       "url_used": "assets/live/hkmo-tv.m3u",
       "attempts": 1,
       "error": ""
@@ -60,7 +60,7 @@
       "kind": "live",
       "sites": 0,
       "channels": 47,
-      "bytes": 101150,
+      "bytes": 99713,
       "url_used": "assets/live/cmcc-ipv6.m3u",
       "attempts": 1,
       "error": ""
@@ -96,7 +96,7 @@
       "kind": "live",
       "sites": 0,
       "channels": 6,
-      "bytes": 1080,
+      "bytes": 1067,
       "url_used": "assets/live/phoenixtv.m3u",
       "attempts": 1,
       "error": ""
