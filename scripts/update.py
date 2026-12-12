@@ -29,7 +29,7 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.error import HTTPError, URLError
-from urllib.parse import unquote, urlsplit, urlunsplit
+from urllib.parse import quote, unquote, urlsplit, urlunsplit
 from urllib.request import Request, url2pathname, urlopen
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -59,7 +59,7 @@ def now_str() -> str:
 
 
 def to_ascii_url(url: str) -> str:
-    """把中文域名转成 punycode，避免部分环境 DNS 解析失败。"""
+    """把中文域名转 punycode、中文路径转百分号编码，避免请求失败。"""
     try:
         parts = urlsplit(url)
         host = parts.hostname or ""
@@ -67,6 +67,10 @@ def to_ascii_url(url: str) -> str:
             ascii_host = host.encode("idna").decode("ascii")
             netloc = parts.netloc.replace(host, ascii_host, 1)
             parts = parts._replace(netloc=netloc)
+        if any(ord(c) > 127 for c in parts.path):
+            parts = parts._replace(path=quote(parts.path, safe="/%:@!$&'()*+,;=~"))
+        if any(ord(c) > 127 for c in parts.query):
+            parts = parts._replace(query=quote(parts.query, safe="=&%:+,;@/?[]!$'()*~"))
         return urlunsplit(parts)
     except (UnicodeError, ValueError):
         return url
@@ -122,11 +126,28 @@ def canonical(obj) -> str:
 def fetch(url: str) -> tuple[str | None, str | None, int]:
     """返回 (文本, 错误信息, 尝试次数)。4xx 不重试，5xx/网络错误退避重试。
 
-    支持 http(s):// 与 file://（本地调试用）。
+    支持三种形式：
+      - http(s)://   远程地址
+      - file://      本地绝对路径（调试用）
+      - 相对路径      仓库内文件，例如 assets/live/cn-tv.m3u
     """
     if url.startswith("file://"):
         try:
             local = Path(url2pathname(unquote(urlsplit(url).path)))
+            data = local.read_bytes()
+        except OSError as exc:
+            return None, f"{type(exc).__name__}: {exc}", 1
+        if len(data) > MAX_BYTES:
+            return None, f"文件过大(>{MAX_BYTES}字节)", 1
+        return data.decode("utf-8-sig", errors="replace"), None, 1
+
+    if not url.lower().startswith(("http://", "https://")):
+        local = (ROOT / url).resolve()
+        try:
+            local.relative_to(ROOT)  # 防止 ../.. 逃出仓库
+        except ValueError:
+            return None, "不允许读取仓库外的路径", 1
+        try:
             data = local.read_bytes()
         except OSError as exc:
             return None, f"{type(exc).__name__}: {exc}", 1
@@ -161,16 +182,22 @@ def fetch(url: str) -> tuple[str | None, str | None, int]:
 
 
 def parse_config(text: str):
-    """先按原样解析，失败再去注释解析。返回 (对象, 错误信息)。"""
-    candidates = [text, strip_json_comments(text)]
+    """先按原样解析，失败再去注释 / 放宽控制字符解析。返回 (对象, 错误信息)。"""
+    stripped = strip_json_comments(text)
+    attempts = [
+        (text, True),
+        (text, False),
+        (stripped, True),
+        (stripped, False),
+    ]
     last_err = "无法解析为 JSON"
-    for idx, candidate in enumerate(candidates):
+    for candidate, strict in attempts:
         candidate = candidate.strip()
         if not candidate:
             last_err = "内容为空"
             continue
         try:
-            obj = json.loads(candidate)
+            obj = json.loads(candidate, strict=strict)
         except json.JSONDecodeError as exc:
             last_err = f"JSON 解析失败({exc.msg} @ line {exc.lineno})"
             continue
@@ -181,14 +208,131 @@ def parse_config(text: str):
 
 
 def classify(cfg: dict) -> str:
-    """single = 单仓配置；multi = 多仓订阅；unknown = 不认识。"""
+    """single = 单仓配置；multi = 多仓订阅；unknown = 不认识。
+
+    多仓订阅的 urls 既可能是字符串数组，也可能是 {name, url} 对象数组。
+    """
     sites = cfg.get("sites")
-    urls = cfg.get("urls")
     if isinstance(sites, list) and sites:
         return "single"
-    if isinstance(urls, list) and urls and all(isinstance(u, str) for u in urls):
-        return "multi"
+    urls = cfg.get("urls")
+    if isinstance(urls, list) and urls:
+        def is_entry(item) -> bool:
+            if isinstance(item, str):
+                return bool(item.strip())
+            if isinstance(item, dict):
+                return bool(str(item.get("url") or "").strip())
+            return False
+
+        if all(is_entry(item) for item in urls):
+            return "multi"
     return "unknown"
+
+
+# --------------------------------------------------------------------------- #
+# 直播源解析：把 m3u / m3u8 / 常见 txt 频道列表转成影视仓的 lives 结构
+# --------------------------------------------------------------------------- #
+LIVE_URL_PREFIXES = ("http://", "https://", "rtmp://", "rtsp://", "udp://", "rtp://", "p3p://")
+MAX_CHANNELS = 3000
+
+
+def looks_like_live_list(text: str) -> bool:
+    head = text.lstrip()[:200].lower()
+    return head.startswith("#extm3u") or "#extinf" in head
+
+
+def parse_m3u(text: str) -> list[dict]:
+    channels: list[dict] = []
+    pending: dict | None = None
+    for raw in text.splitlines():
+        line = raw.strip()
+        if not line:
+            continue
+        if line.upper().startswith("#EXTINF"):
+            name = ""
+            group = ""
+            matched = re.search(r'tvg-name="([^"]*)"', line)
+            if matched:
+                name = matched.group(1).strip()
+            matched = re.search(r'group-title="([^"]*)"', line)
+            if matched:
+                group = matched.group(1).strip()
+            if not name and "," in line:
+                name = line.rsplit(",", 1)[1].strip()
+            pending = {"name": name, "group": group}
+            continue
+        if line.startswith("#"):
+            continue
+        if not line.lower().startswith(LIVE_URL_PREFIXES):
+            continue
+        info = pending or {"name": "", "group": ""}
+        channel = {"name": info.get("name") or line, "url": line}
+        if info.get("group"):
+            channel["group"] = info["group"]
+        channels.append(channel)
+        pending = None
+        if len(channels) >= MAX_CHANNELS:
+            break
+    return channels
+
+
+def parse_txt_lives(text: str) -> list[dict]:
+    """兼容常见的 '名称,地址' / '名称|地址' / '#genre# 分组' 格式。"""
+    channels: list[dict] = []
+    group = ""
+    for raw in text.splitlines():
+        line = raw.strip()
+        if not line or line.startswith("//"):
+            continue
+        if "#genre#" in line:
+            group = line.replace("#genre#", "").strip(" ,|")
+            continue
+        if line.startswith("#"):
+            continue
+        if "," in line:
+            name, _, url = line.partition(",")
+        elif "|" in line:
+            name, _, url = line.partition("|")
+        else:
+            continue
+        name, url = name.strip(), url.strip()
+        if not url.lower().startswith(LIVE_URL_PREFIXES):
+            continue
+        channel = {"name": name or url, "url": url}
+        if group:
+            channel["group"] = group
+        channels.append(channel)
+        if len(channels) >= MAX_CHANNELS:
+            break
+    return channels
+
+
+def parse_live_list(text: str) -> list[dict]:
+    """自动判断 m3u 还是 txt，返回频道列表（可能为空）。"""
+    if looks_like_live_list(text):
+        channels = parse_m3u(text)
+        if channels:
+            return channels
+    return parse_txt_lives(text)
+
+
+def is_ipv6_url(url: str) -> bool:
+    """判断地址是不是 IPv6 字面量（如 http://[2409:8087::1]:80/...）。"""
+    return url.split("//", 1)[-1].startswith("[")
+
+
+def apply_live_options(channels: list[dict], source: dict) -> list[dict]:
+    """按源配置补默认分组、按需过滤 IPv6 频道。"""
+    group = str(source.get("group") or "").strip()
+    allow_ipv6 = source.get("allow_ipv6", True)
+    result: list[dict] = []
+    for channel in channels:
+        if not allow_ipv6 and is_ipv6_url(channel["url"]):
+            continue
+        if group and not channel.get("group"):
+            channel = {**channel, "group": group}
+        result.append(channel)
+    return result
 
 
 # --------------------------------------------------------------------------- #
@@ -249,7 +393,18 @@ class Merger:
             added += 1
 
         for item in cfg.get("lives") or []:
-            self._append_unique(item, self.lives, self._lives_seen)
+            # 直播频道按 URL 去重：同一路流常被不同源起不同台名，按名称去重会重复
+            if not isinstance(item, dict):
+                continue
+            url = str(item.get("url") or "").strip()
+            if not url:
+                self.warnings.append(f"{src_id}: 跳过没有地址的频道 {item.get('name')!r}")
+                continue
+            key = "url:" + url
+            if key in self._lives_seen:
+                continue
+            self._lives_seen.add(key)
+            self.lives.append(item)
         for item in cfg.get("parses") or []:
             self._append_unique(item, self.parses, self._parses_seen)
         for item in cfg.get("flags") or []:
@@ -349,7 +504,12 @@ def load_sources() -> list[dict]:
         if not urls:
             log(f"[warn] 源 {sid} 没有有效地址，已跳过")
             continue
-        sources.append({"id": sid, "name": str(item.get("name") or sid), "urls": urls})
+        entry = {"id": sid, "name": str(item.get("name") or sid), "urls": urls}
+        if isinstance(item.get("group"), str) and item["group"].strip():
+            entry["group"] = item["group"].strip()
+        if "allow_ipv6" in item:
+            entry["allow_ipv6"] = bool(item["allow_ipv6"])
+        sources.append(entry)
 
     if not sources:
         raise SystemExit("没有任何有效源，请检查 config/sources.json")
@@ -370,7 +530,7 @@ def render_status_table(status: dict) -> str:
     rows = [
         f"> 🔄 最近更新：{status['updated_at']}（北京时间） · 成功 **{status['ok']}/{status['total']}** 个源",
         "",
-        "| 配置源 | 状态 | 站点数 | 说明 |",
+        "| 配置源 | 状态 | 数量 | 说明 |",
         "| --- | --- | --- | --- |",
     ]
     for item in status["sources"]:
@@ -381,10 +541,15 @@ def render_status_table(status: dict) -> str:
         detail = detail.replace("|", "\\|").replace("\n", " ")
         if len(detail) > 90:
             detail = detail[:88] + "…"
-        sites = item.get("sites", 0)
-        sites_cell = "—" if item.get("kind") == "multi" else str(sites)
+        kind = item.get("kind")
+        if kind == "multi":
+            count_cell = "—"
+        elif kind == "live":
+            count_cell = f"{item.get('channels', 0)} 频道"
+        else:
+            count_cell = str(item.get("sites", 0))
         rows.append(
-            f"| {item['name']} | {icon} {item['status']} | {sites_cell} | {detail} |"
+            f"| {item['name']} | {icon} {item['status']} | {count_cell} | {detail} |"
         )
     rows.append("")
     if status.get("warnings"):
@@ -436,11 +601,21 @@ def process_one(source: dict) -> dict:
             continue
         cfg, perr = parse_config(text)
         if cfg is None:
-            result["error"] = perr
-            continue
+            # 不是 JSON，再试着按直播列表解析（m3u / txt）
+            channels = parse_live_list(text)
+            if channels:
+                channels = apply_live_options(channels, source)
+            if channels:
+                cfg = {"lives": channels}
+                perr = None
+            else:
+                result["error"] = perr or "直播列表里没有可用频道"
+                continue
         kind = classify(cfg)
+        if kind == "unknown" and cfg.get("lives"):
+            kind = "live"
         if kind == "unknown":
-            result["error"] = "既不是单仓(sites)也不是多仓(urls)配置"
+            result["error"] = "既不是单仓(sites)、多仓(urls)，也解析不出直播频道"
             continue
         result.update(
             status="ok",
@@ -448,6 +623,7 @@ def process_one(source: dict) -> dict:
             config=cfg,
             bytes=len(text.encode("utf-8")),
             sites=len(cfg.get("sites") or []),
+            channels=len(cfg.get("lives") or []),
             error="",
         )
         return result
@@ -504,7 +680,7 @@ def main() -> int:
             # 多仓订阅指向每个源的独立文件：单仓源和多仓源都能被收录
             if raw_base:
                 multi_urls.append(raw_url(raw_base, sid))
-            if res["kind"] == "single":
+            if res["kind"] in ("single", "live"):
                 res["sites"] = merger.add(sid, res["config"])
 
         status_sources.append(
@@ -514,6 +690,7 @@ def main() -> int:
                 "status": res["status"],
                 "kind": res.get("kind", ""),
                 "sites": res.get("sites", 0),
+                "channels": res.get("channels", 0),
                 "bytes": res.get("bytes", 0),
                 "url_used": res.get("url_used", ""),
                 "attempts": res.get("attempts", 0),
@@ -539,16 +716,17 @@ def main() -> int:
         return 0
 
     merged = merger.build()
-    if merged.get("sites"):
-        outputs[OUT_DIR / "单仓聚合.json"] = dump_json(merged)
+    if merged.get("sites") or merged.get("lives"):
+        outputs[OUT_DIR / "aggregate.json"] = dump_json(merged)
     if multi_urls:
-        outputs[OUT_DIR / "多仓订阅.json"] = dump_json({"urls": sorted(set(multi_urls))})
+        outputs[OUT_DIR / "subscription.json"] = dump_json({"urls": sorted(set(multi_urls))})
 
     status = {
         "updated_at": now_str(),
         "ok": ok_count,
         "total": len(sources),
         "sites": len(merged.get("sites", [])),
+        "channels": len(merged.get("lives", [])),
         "sources": status_sources,
         "warnings": merger.warnings,
     }
@@ -569,6 +747,7 @@ def main() -> int:
         log(
             f"完成：{ok_count}/{len(sources)} 个源可用，"
             f"合并站点 {len(merged.get('sites', []))} 个，"
+            f"频道 {len(merged.get('lives', []))} 个，"
             f"多仓订阅 {len(set(multi_urls))} 个"
         )
         return 0
@@ -599,6 +778,7 @@ def main() -> int:
     log(
         f"完成：{ok_count}/{len(sources)} 个源可用，"
         f"合并站点 {len(merged.get('sites', []))} 个，"
+        f"频道 {len(merged.get('lives', []))} 个，"
         f"多仓订阅 {len(set(multi_urls))} 个"
     )
     return 0

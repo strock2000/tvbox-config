@@ -1,0 +1,284 @@
+{
+  "input": "output\\单仓聚合.json",
+  "total": 2295,
+  "alive": 1003,
+  "dead": 1292,
+  "groups": {
+    "广东": {
+      "total": 58,
+      "alive": 0
+    },
+    "国内": {
+      "total": 1353,
+      "alive": 676
+    },
+    "国外": {
+      "total": 702,
+      "alive": 292
+    },
+    "港澳台": {
+      "total": 145,
+      "alive": 35
+    },
+    "移动": {
+      "total": 36,
+      "alive": 0
+    },
+    "无分组": {
+      "total": 1,
+      "alive": 0
+    }
+  },
+  "dead_sample": [
+    {
+      "name": "广州综合",
+      "group": "广东",
+      "error": "HTTP 502"
+    },
+    {
+      "name": "广州新闻",
+      "group": "广东",
+      "error": "HTTP 502"
+    },
+    {
+      "name": "广州影视",
+      "group": "广东",
+      "error": "HTTP 502"
+    },
+    {
+      "name": "广州竞赛",
+      "group": "广东",
+      "error": "HTTP 502"
+    },
+    {
+      "name": "广州法制",
+      "group": "广东",
+      "error": "HTTP 502"
+    },
+    {
+      "name": "广州少儿",
+      "group": "广东",
+      "error": "HTTP 502"
+    },
+    {
+      "name": "广州课堂1",
+      "group": "广东",
+      "error": "HTTP 502"
+    },
+    {
+      "name": "广州课堂2",
+      "group": "广东",
+      "error": "HTTP 502"
+    },
+    {
+      "name": "广州课堂3",
+      "group": "广东",
+      "error": "HTTP 502"
+    },
+    {
+      "name": "广州课堂4",
+      "group": "广东",
+      "error": "HTTP 502"
+    },
+    {
+      "name": "广州课堂5",
+      "group": "广东",
+      "error": "HTTP 502"
+    },
+    {
+      "name": "广东课堂6",
+      "group": "广东",
+      "error": "HTTP 502"
+    },
+    {
+      "name": "广州课堂7",
+      "group": "广东",
+      "error": "HTTP 502"
+    },
+    {
+      "name": "广州课堂8",
+      "group": "广东",
+      "error": "HTTP 502"
+    },
+    {
+      "name": "广州课堂9",
+      "group": "广东",
+      "error": "HTTP 502"
+    },
+    {
+      "name": "广州课堂10",
+      "group": "广东",
+      "error": "HTTP 502"
+    },
+    {
+      "name": "广州课堂11",
+      "group": "广东",
+      "error": "HTTP 502"
+    },
+    {
+      "name": "广州课堂12",
+      "group": "广东",
+      "error": "HTTP 502"
+    },
+    {
+      "name": "广东卫视",
+      "group": "广东",
+      "error": "HTTP 502"
+    },
+    {
+      "name": "广东综艺",
+      "group": "广东",
+      "error": "HTTP 502"
+    },
+    {
+      "name": "广东珠江",
+      "group": "广东",
+      "error": "HTTP 502"
+    },
+    {
+      "name": "广东体育",
+      "group": "广东",
+      "error": "HTTP 502"
+    },
+    {
+      "name": "广东经济科教",
+      "group": "广东",
+      "error": "HTTP 502"
+    },
+    {
+      "name": "广东新闻",
+      "group": "广东",
+      "error": "HTTP 502"
+    },
+    {
+      "name": "广东少儿",
+      "group": "广东",
+      "error": "HTTP 502"
+    },
+    {
+      "name": "广东公共",
+      "group": "广东",
+      "error": "HTTP 502"
+    },
+    {
+      "name": "珠江电影",
+      "group": "广东",
+      "error": "HTTP 502"
+    },
+    {
+      "name": "南方卫视",
+      "group": "广东",
+      "error": "HTTP 502"
+    },
+    {
+      "name": "翡翠台",
+      "group": "广东",
+      "error": "HTTP 502"
+    },
+    {
+      "name": "凤凰卫视",
+      "group": "广东",
+      "error": "HTTP 502"
+    },
+    {
+      "name": "CCTV-4K超高清",
+      "group": "广东",
+      "error": "HTTP 502"
+    },
+    {
+      "name": "CCTV-2财经",
+      "group": "广东",
+      "error": "HTTP 502"
+    },
+    {
+      "name": "CCTV-3综艺",
+      "group": "广东",
+      "error": "HTTP 502"
+    },
+    {
+      "name": "CCTV-4中文国际",
+      "group": "广东",
+      "error": "HTTP 502"
+    },
+    {
+      "name": "CCTV-5体育",
+      "group": "广东",
+      "error": "HTTP 502"
+    },
+    {
+      "name": "CCTV-5+体育赛事",
+      "group": "广东",
+      "error": "HTTP 502"
+    },
+    {
+      "name": "CCTV-6电影",
+      "group": "广东",
+      "error": "HTTP 502"
+    },
+    {
+      "name": "CCTV-7国防军事",
+      "group": "广东",
+      "error": "HTTP 502"
+    },
+    {
+      "name": "CCTV-8电视剧",
+      "group": "广东",
+      "error": "HTTP 502"
+    },
+    {
+      "name": "CCTV-9记录",
+      "group": "广东",
+      "error": "HTTP 502"
+    },
+    {
+      "name": "CCTV-10科教",
+      "group": "广东",
+      "error": "HTTP 502"
+    },
+    {
+      "name": "CCTV-11戏曲",
+      "group": "广东",
+      "error": "HTTP 502"
+    },
+    {
+      "name": "CCTV-13新闻",
+      "group": "广东",
+      "error": "HTTP 502"
+    },
+    {
+      "name": "CCTV-14少儿",
+      "group": "广东",
+      "error": "HTTP 502"
+    },
+    {
+      "name": "湖南卫视",
+      "group": "广东",
+      "error": "HTTP 502"
+    },
+    {
+      "name": "北京卫视",
+      "group": "广东",
+      "error": "HTTP 502"
+    },
+    {
+      "name": "上海东方",
+      "group": "广东",
+      "error": "HTTP 502"
+    },
+    {
+      "name": "浙江卫视",
+      "group": "广东",
+      "error": "HTTP 502"
+    },
+    {
+      "name": "江苏卫视",
+      "group": "广东",
+      "error": "HTTP 502"
+    },
+    {
+      "name": "深圳卫视",
+      "group": "广东",
+      "error": "HTTP 502"
+    }
+  ]
+}

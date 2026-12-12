@@ -1,17 +1,49 @@
 [
   {
-    "id": "example-a",
-    "name": "示例源 A（请替换）",
-    "urls": [
-      "https://example.com/your-config.json",
-      "https://example.com/your-config-backup.json"
-    ]
+    "id": "gd-iptv",
+    "name": "广东IPTV",
+    "group": "广东",
+    "urls": ["assets/live/guangdong-iptv.m3u"]
   },
   {
-    "id": "example-b",
-    "name": "示例源 B（多仓订阅，请替换）",
-    "urls": [
-      "https://example.com/multi-repo-subscription.json"
-    ]
+    "id": "cn-tv",
+    "name": "国内电视台",
+    "group": "国内",
+    "urls": ["assets/live/cn-tv.m3u"]
+  },
+  {
+    "id": "intl-tv",
+    "name": "国外电视台",
+    "group": "国外",
+    "urls": ["assets/live/intl-tv.m3u"]
+  },
+  {
+    "id": "hkmo-tv",
+    "name": "港澳台",
+    "group": "港澳台",
+    "urls": ["assets/live/hkmo-tv.m3u"]
+  },
+  {
+    "id": "cmcc-ipv6",
+    "name": "移动IPv6源",
+    "group": "移动",
+    "allow_ipv6": false,
+    "urls": ["assets/live/cmcc-ipv6.m3u"]
+  },
+  {
+    "id": "ysc-multi",
+    "name": "影视多仓(ysc)",
+    "urls": ["https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/多仓订阅.json"]
+  },
+  {
+    "id": "xhztv-4k",
+    "name": "4K小盒子",
+    "urls": ["http://xhztv.top/4k.json"]
+  },
+  {
+    "id": "phoenixtv",
+    "name": "凤凰卫视",
+    "group": "凤凰",
+    "urls": ["assets/live/phoenixtv.m3u"]
   }
 ]

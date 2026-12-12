@@ -1,0 +1,13 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="凤凰中文台 线路5" group-title="凤凰",凤凰中文台 线路5
+http://r.jdshipin.com/cCCzW
+#EXTINF:-1 tvg-name="凤凰资讯台 线路6" group-title="凤凰",凤凰资讯台 线路6
+http://r.jdshipin.com/0Rp07
+#EXTINF:-1 tvg-name="凤凰资讯台 线路8" group-title="凤凰",凤凰资讯台 线路8
+http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.flv
+#EXTINF:-1 tvg-name="凤凰香港台 线路5" group-title="凤凰",凤凰香港台 线路5
+https://epg.pw/stream/8aa4301596dada4db1a6c94086183a8b733c3ade2254e0bbf1130a576faac531.m3u8#https://epg.pw/stream/8352ad260441ed0064f63f7a25eb3a7268a68b391f08a345b9bdbefd51aa330f.m3u8#https://epg.pw/stream/8770e89223a086eb1b8a0c931e42296d772a8069ad3eb72540e0c434e7cb3e93.m3u8
+#EXTINF:-1 tvg-name="凤凰香港台 线路6" group-title="凤凰",凤凰香港台 线路6
+http://r.jdshipin.com/yDoTN
+#EXTINF:-1 tvg-name="凤凰香港台 线路10" group-title="凤凰",凤凰香港台 线路10
+https://epg.pw/stream/5f16dc7fc8aaaed3205516c63e4a8c24bca9dbba1181684244729cf574505b0e.m3u8

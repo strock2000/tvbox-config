@@ -24,7 +24,10 @@ def main() -> int:
 
     ok = int(data.get("ok", 0))
     total = int(data.get("total", 0))
-    print(f"{ok}/{total} 个源可用，{data.get('sites', 0)} 个站点")
+    print(
+        f"{ok}/{total} 个源可用，{data.get('sites', 0)} 个站点，"
+        f"{data.get('channels', 0)} 个频道"
+    )
     for item in data.get("sources", []):
         if item.get("status") == "failed":
             print(f"  ❌ {item.get('id')}: {item.get('error', '')[:120]}")

@@ -1,31 +1,108 @@
 {
-  "updated_at": "2026-12-12 19:05:55",
-  "ok": 0,
-  "total": 2,
-  "sites": 0,
+  "updated_at": "2026-12-12 20:25:10",
+  "ok": 8,
+  "total": 8,
+  "sites": 53,
+  "channels": 2298,
   "sources": [
     {
-      "id": "example-a",
-      "name": "示例源 A（请替换）",
-      "status": "failed",
-      "kind": "",
+      "id": "gd-iptv",
+      "name": "广东IPTV",
+      "status": "ok",
+      "kind": "live",
       "sites": 0,
-      "bytes": 0,
-      "url_used": "https://example.com/your-config-backup.json",
-      "attempts": 2,
-      "error": "HTTP 404"
+      "channels": 58,
+      "bytes": 9044,
+      "url_used": "assets/live/guangdong-iptv.m3u",
+      "attempts": 1,
+      "error": ""
     },
     {
-      "id": "example-b",
-      "name": "示例源 B（多仓订阅，请替换）",
-      "status": "failed",
-      "kind": "",
+      "id": "cn-tv",
+      "name": "国内电视台",
+      "status": "ok",
+      "kind": "live",
       "sites": 0,
-      "bytes": 0,
-      "url_used": "https://example.com/multi-repo-subscription.json",
+      "channels": 1380,
+      "bytes": 128849,
+      "url_used": "assets/live/cn-tv.m3u",
       "attempts": 1,
-      "error": "HTTP 404"
+      "error": ""
+    },
+    {
+      "id": "intl-tv",
+      "name": "国外电视台",
+      "status": "ok",
+      "kind": "live",
+      "sites": 0,
+      "channels": 703,
+      "bytes": 68510,
+      "url_used": "assets/live/intl-tv.m3u",
+      "attempts": 1,
+      "error": ""
+    },
+    {
+      "id": "hkmo-tv",
+      "name": "港澳台",
+      "status": "ok",
+      "kind": "live",
+      "sites": 0,
+      "channels": 149,
+      "bytes": 12884,
+      "url_used": "assets/live/hkmo-tv.m3u",
+      "attempts": 1,
+      "error": ""
+    },
+    {
+      "id": "cmcc-ipv6",
+      "name": "移动IPv6源",
+      "status": "ok",
+      "kind": "live",
+      "sites": 0,
+      "channels": 47,
+      "bytes": 101150,
+      "url_used": "assets/live/cmcc-ipv6.m3u",
+      "attempts": 1,
+      "error": ""
+    },
+    {
+      "id": "ysc-multi",
+      "name": "影视多仓(ysc)",
+      "status": "ok",
+      "kind": "multi",
+      "sites": 0,
+      "channels": 0,
+      "bytes": 1493,
+      "url_used": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/多仓订阅.json",
+      "attempts": 1,
+      "error": ""
+    },
+    {
+      "id": "xhztv-4k",
+      "name": "4K小盒子",
+      "status": "ok",
+      "kind": "single",
+      "sites": 53,
+      "channels": 2,
+      "bytes": 30612,
+      "url_used": "http://xhztv.top/4k.json",
+      "attempts": 1,
+      "error": ""
+    },
+    {
+      "id": "phoenixtv",
+      "name": "凤凰卫视",
+      "status": "ok",
+      "kind": "live",
+      "sites": 0,
+      "channels": 6,
+      "bytes": 1080,
+      "url_used": "assets/live/phoenixtv.m3u",
+      "attempts": 1,
+      "error": ""
     }
   ],
-  "warnings": []
+  "warnings": [
+    "xhztv-4k: 跳过没有地址的频道 None"
+  ]
 }

@@ -1,0 +1,3519 @@
+{
+  "lives": [
+    {
+      "name": "[巴西]RedeMãoAmiga(720p)",
+      "url": "http://streaming03.zas.media:1935/redemaoamiga/redemaoamiga/live.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[白俄罗斯]FirstMusicChannelBielorrusia",
+      "url": "http://hz1.teleport.cc/HLS/SD.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[德国]1-2-3TV(480p)",
+      "url": "http://123tv.cdn.ses-ps.com/index.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[俄罗斯联邦]UniverTV(576p)",
+      "url": "http://cdn.universmotri.ru/live/mq.sdp/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[俄罗斯联邦]ТВК24[640*360][640*360]",
+      "url": "http://air.tvk6.ru/tvk24/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[哥斯达黎加]Canal88Stereo",
+      "url": "http://k3.usastreams.com:1935/CableLatino/88stereo/chunklist_w1223558379.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[荷兰]OmroepWest(1080p)",
+      "url": "https://d2dslh4sd7yvc1.cloudfront.net/live/omroepwest/ngrp:tv-feed_all/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[荷兰]OpenRotterdam(480p)[854*480][854*480]",
+      "url": "http://ms2.mx-cd.net/tv/141-573555/OPEN_Rotterdam.smil/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[荷兰]RTVNOF(WEB)(720p)[Not24/7]",
+      "url": "http://593aed234297b.streamlock.net:1935/rtvnof2/live/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[荷兰]RTVNOFTV(720p)",
+      "url": "http://593aed234297b.streamlock.net:1935/rtvnof/rtvnof/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[荷兰]TommyTeleshopping(480p)[854*480][854*480]",
+      "url": "http://ms7.mx-cd.net/tv/71-1356094/Tommy_Teleshopping.smil/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[吉尔吉斯斯坦]TV1KG",
+      "url": "http://212.2.225.30:1935/live/site.stream/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[罗马尼亚]LightChannel[854*480][854*480]",
+      "url": "http://streamer1.streamhost.org:1935/salive/GMIlcbgM/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[美国]AlientoVision[640*360][640*360]",
+      "url": "http://209.133.209.195:1935/AlientoSD/smil:AlientoSD.smil/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[美国]Christian Youth Channel (CYC) (720p)",
+      "url": "http://media.smc-host.com:1935/cycnow.com/cyc2/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[美国]OAN Plus (1080p)",
+      "url": "http://oneamericanews-roku-us.amagi.tv/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[美国]OMLonRevry",
+      "url": "https://linear-73.frequency.stream/dist/localnow/73/hls/master/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[美国]PAC 12 Insider (1080p)",
+      "url": "https://pac12-samsungus.amagi.tv/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[美国]WhitePlainsCommunityMedia[640*360][640*360]",
+      "url": "http://stream.swagit.com/live-edge/whiteplainsny/smil:std-4x3-1-b/chunklist_w1456643228_b512000.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[莫桑比克]TVMInternacional(480p)[854*480][854*480]",
+      "url": "http://online.tvm.co.mz:1935/live/smil:Channel2.smil/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[斯洛伐克]TeleviziaOSEM(360p)[640*360][640*360]",
+      "url": "http://109.74.145.11:1935/tv8/mp4:tv8.stream_360p/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[斯洛伐克]TelevíziaOSEM(576p)",
+      "url": "http://109.74.145.11:1935/tv8/ngrp:tv8.stream_all/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[斯洛伐克]TVRužinov(1080p)",
+      "url": "http://lb.streaming.sk/tvruzinov/stream/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[土库曼斯坦]Asgabat[725*406][725*406]",
+      "url": "http://217.174.225.146/legacyhls/ch006_720/index.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[西班牙]PopularTVMelilla",
+      "url": "http://5940924978228.streamlock.net:1935/8009/8009/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[希腊]NEATV(1080p)[640*360][640*360]",
+      "url": "https://live.neatv.gr:8888/hls/neatv.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[希腊]NRGTV(720p)",
+      "url": "https://5c389faa13be3.streamlock.net:9553/onweb/live/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[伊朗]MohabatTV(540p)[676*540][676*540]",
+      "url": "http://204.11.235.251:1935/live_transcoder/ngrp:mohabat.stream_all/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[伊朗]PayvandTV(720p)[1280*720]",
+      "url": "https://uni6rtmp.tulix.tv/ucur1/Payvand/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[意大利]KissKissNapoliTV(380p)",
+      "url": "https://58f12ffd2447a.streamlock.net/KKTVNapoli/livestream/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[意大利]RadioIbizaTV(360p)[Not24/7]",
+      "url": "https://5929b138b139d.streamlock.net/RadioIbizaTV/livestream/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[意大利]RadioKissKissItaliaTV(380p)",
+      "url": "https://58f12ffd2447a.streamlock.net/KKTV01/livestream/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[意大利]TeleAbruzzo[853*480][853*480]",
+      "url": "http://uk4.streamingpulse.com:1935/TeleabruzzoTV/TeleabruzzoTV/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[印度]NDTV24X7(480p)[640*480]",
+      "url": "https://ndtv24x7elemarchana.akamaized.net/hls/live/2003678/ndtv24x7/master.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[印度]NDTVIndia(480p)[640*480][640*480]",
+      "url": "https://ndtvindiaelemarchana.akamaized.net/hls/live/2003679/ndtvindia/master.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[印度]NDTVProfit[640*480][640*480]",
+      "url": "https://ndtvprofitelemarchana.akamaized.net/hls/live/2003680-b/ndtvprofit/master.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[智利]ElPingüinoTV(360p)[Not24/7]",
+      "url": "http://167.114.133.205:1935/live/pinguinotv_360p/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "1-2-3 TV (480p)",
+      "url": "http://123tv-mx1.flex-cdn.net/index.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "1muz.com [1280*720]",
+      "url": "http://hz1.teleport.cc/HLS/HD.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "23 ABC (KERO)",
+      "url": "https://content.uplynk.com/channel/ff809e6d9ec34109abfb333f0d4444b5.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "30ADarcizzleOffshore",
+      "url": "https://30a-tv.com/darcizzle.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "30AMusic",
+      "url": "https://30a-tv.com/music.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "30ASidewalks",
+      "url": "https://30a-tv.com/sidewalks.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "30ATheBeachShow",
+      "url": "https://30a-tv.com/beachy.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "4E (576p)",
+      "url": "http://eu2.tv4e.gr:554/live/smil:myStream.sdp.smil/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "5AABTV",
+      "url": "http://158.69.124.9:1935/5aabtv/5aabtv/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "91 NRJ MUSIC[1280*720]",
+      "url": "http://tv.nrg91.gr:1935/onweb/live/master.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "ABC 2 WMAR",
+      "url": "https://content.uplynk.com/channel/cf4dfec179064664ae326fa10ff4a43f.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "ABC 7 Denver (KMGH)",
+      "url": "https://content.uplynk.com/channel/64ca339f04964a5e961c3207a7771bf1.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "ABC News Live 1",
+      "url": "https://abcnews-streams.akamaized.net/hls/live/2023560/abcnews1/master.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "ABC News Live 10",
+      "url": "https://abcnews-streams.akamaized.net/hls/live/2023569/abcnews10/master.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "ABC News Live 2",
+      "url": "https://abcnews-streams.akamaized.net/hls/live/2023561/abcnews2/master.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "ABC News Live 3",
+      "url": "https://abcnews-streams.akamaized.net/hls/live/2023562/abcnews3/master.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "ABC News Live 4",
+      "url": "https://abcnews-streams.akamaized.net/hls/live/2023563/abcnews4/master.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "ABC News Live 5",
+      "url": "https://abcnews-streams.akamaized.net/hls/live/2023564/abcnews5/master.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "ABC News Live 6",
+      "url": "https://abcnews-streams.akamaized.net/hls/live/2023565/abcnews6/master.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "ABC News Live 7",
+      "url": "https://abcnews-streams.akamaized.net/hls/live/2023566/abcnews7/master.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "ABC News Live 8",
+      "url": "https://abcnews-streams.akamaized.net/hls/live/2023567/abcnews8/master.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "ABC News Live 9",
+      "url": "https://abcnews-streams.akamaized.net/hls/live/2023568/abcnews9/master.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "ABC News US HD",
+      "url": "https://content.uplynk.com/channel/3324f2467c414329b3b0cc5cd987b6be.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "ABP Ananda (720p)",
+      "url": "https://abp-i.akamaihd.net/hls/live/765530/abpananda/master.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "ABP Majha (720p)",
+      "url": "https://abp-i.akamaihd.net/hls/live/765531/abpmajha/master.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Africa TV2 (720p) [Not 24/7]",
+      "url": "http://africatv.live.net.sa:1935/live/africatv2/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Africa TV3 (720p) [Not 24/7]",
+      "url": "http://africatv.live.net.sa:1935/live/africatv3/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Al Horreya TV (1080p)",
+      "url": "http://media.smc-host.com:1935/alhorreya.tv/alhorreya.smil/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Al Hurra (720p)",
+      "url": "https://mbningestworld-i.akamaihd.net/hls/live/586122/worldsafe/master.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Al Hurra (720p)",
+      "url": "https://mbningestworld-i.akamaihd.net/hls/live/644021/iraqworldsafe/master.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Al Iraqiya Al 3ama (720p) [Not 24/7]",
+      "url": "http://cdn.catiacast.video/abr/8d2ffb0aba244e8d9101a9488a7daa05/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Aleph News (720p)",
+      "url": "https://stream-aleph.m.ro/Aleph/ngrp:Alephnewsmain.stream_all/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Amazing Discoveries TV [1280*792]",
+      "url": "https://uni01rtmp.tulix.tv/amazingdtv/amazingdtv/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "AMX Noticias (720p) [Not 24/7]",
+      "url": "https://5e50264bd6766.streamlock.net/mexiquense2/videomexiquense2/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Anand TV (720p)",
+      "url": "https://live-anandtv.anandmedia.net/anandtvapp/anandtv/index.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Anixe  (720p)",
+      "url": "https://ma.anixa.tv/clips/stream/anixehd/index.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Arabica TV (720p)",
+      "url": "http://istream.binarywaves.com:8081/hls/arabica/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "ARAS TV (576p) [Not 24/7]",
+      "url": "http://1.rtmp.org/tv217/yayin.stream/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Arirang Korea(韩国)",
+      "url": "http://amdlive.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Arirang Korea(韩国)",
+      "url": "http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Arirang",
+      "url": "http://amdlive.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/chunklist_b656000_sleng.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "ATN News (360p) [Not 24/7]",
+      "url": "https://d10rltuy0iweup.cloudfront.net/ATNNEWS/myStream/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "ausbiz TV (720p) [Geo-blocked]",
+      "url": "https://d9quh89lh7dtw.cloudfront.net/public-output/index.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Avivamiento TV (720p) [Not 24/7]",
+      "url": "https://s1.abntelevision.com/avivamientoabr/stream/avivamientohd/avivamientohd/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Ayush TV",
+      "url": "http://95eryw39dwn4-hls-live.wmncdn.net/Ayushu/271ddf829afeece44d8732757fba1a66.sdp/index.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "AzstarTV",
+      "url": "http://live.livestreamtv.ca/azstar/smil:azstar.smil/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Baden TV (720p)",
+      "url": "https://cdn.icu.de/rtplive/btv.stream/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Beach TV Key West & Florida Keys (720p)",
+      "url": "https://5ed325193d4e1.streamlock.net:444/LiveTV/KTVHD/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Bibel TV Musik (720p)",
+      "url": "http://bibeltv03.iptv-playoutcenter.de/bibeltv03/bibeltv03.stream_1/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Black News Channel (1080p)",
+      "url": "http://redbox-blacknewschannel-xumo.amagi.tv/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Bloomberg TV Australia (720p)",
+      "url": "https://liveprodapnortheast.akamaized.net/oz1/Channel-OZTVqvs-AWS-tokyo-1/Source-OZTVqvs-440-1_live.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "C31 Melbourne (480p)",
+      "url": "https://d1k6kax80wecy5.cloudfront.net/RLnAKY/index.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Camera dei Deputati (via RR) (240p)",
+      "url": "https://video-ar.radioradicale.it/diretta/camera2/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Can TV (720p)",
+      "url": "http://canbroadcast.com:7000/canlican/tv.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Canal 13 La Rioja (480p)",
+      "url": "http://arcast.net:1935/mp/mp/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Canal 2000 La Solana (720p)",
+      "url": "http://canal2000.berkano-systems.net/streaming/streams/canal2000.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Canal 8 (720p)",
+      "url": "http://mdstrm.com/live-stream-playlist/5a7b1e63a8da282c34d65445.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Canal Motor (720p)",
+      "url": "http://digicom.hls.iptvdc.com/canalmotor/index.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Canale 7 (480p)",
+      "url": "http://wms.shared.streamshow.it/canale7/canale7/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "CANALE 7 (480p)",
+      "url": "http://wms.shared.streamshow.it/canale7/mp4:canale7/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Canale 8 (480p)",
+      "url": "http://wms.shared.streamshow.it/canale8/canale8/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "CANALE 8 (480p)",
+      "url": "http://wms.shared.streamshow.it/canale8/mp4:canale8/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "CBS 3 Omaha NE (KMTV-TV) (720p)",
+      "url": "https://content.uplynk.com/4a09fbea28ef4f32bce095e9eae04bd8.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "CBSN Baltimore",
+      "url": "https://cbsnews.akamaized.net/hls/live/2020607/cbsnlineup_8/master.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "CBSN Sacramento",
+      "url": "https://cbsnews.akamaized.net/hls/live/2020607/cbsnsac_2/master.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Circle",
+      "url": "https://circle-roku.amagi.tv/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "CNAnews-HD（新加坡）",
+      "url": "https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Darcizzle电视",
+      "url": "http://30a-tv.com/darcizzle.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "DUBAI SPORTS 2 (1920×1080)",
+      "url": "http://dmitwlvvll.cdn.mangomolo.com/dubaisportshd/smil:dubaisportshd.smil/chunklist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Dubai Sports 2",
+      "url": "http://dmitwlvvll.cdn.mangomolo.com/dubaisportshd/smil:dubaisportshd.smil/chunklist_b1300000.m3u8?",
+      "group": "国外"
+    },
+    {
+      "name": "Dubai Sports 2",
+      "url": "http://dmitwlvvll.cdn.mangomolo.com/dubaisportshd/smil:dubaisportshd.smil/chunklist_b1600000.m3u8?2957056943",
+      "group": "国外"
+    },
+    {
+      "name": "DUBAI SPORTS 3 (1920×1080)",
+      "url": "http://dmitwlvvll.cdn.mangomolo.com/dubaisportshd5/smil:dubaisportshd5.smil/chunklist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Dubai Sports 3",
+      "url": "http://dmitwlvvll.cdn.mangomolo.com/dubaisportshd5/smil:dubaisportshd5.smil/chunklist_b1300000.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Dubai Sports 3",
+      "url": "http://dmitwlvvll.cdn.mangomolo.com/dubaisportshd5/smil:dubaisportshd5.smil/chunklist_b1600000.m3u8?",
+      "group": "国外"
+    },
+    {
+      "name": "ElPingüinoTV",
+      "url": "http://167.114.133.205:1935/live/pinguinotv_720p/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Fox Soul",
+      "url": "https://fox-foxsoul-samsungus.amagi.tv/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "FOXNews（美国）",
+      "url": "https://fox-foxnewsnow-samsungus.amagi.tv/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "France 24 | French",
+      "url": "http://static.france24.com:80/live/F24_FR_HI_HLS/live_tv.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "France 24 Arabic",
+      "url": "http://static.france24.com/live/F24_AR_LO_HLS/live_web.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "France 24 Arabic",
+      "url": "https://static.france24.com/live/F24_AR_HI_HLS/live_tv.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "France 24 Arabic",
+      "url": "https://static.france24.com/live/F24_AR_LO_HLS/live_web.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "France 24 English",
+      "url": "https://static.france24.com/live/F24_EN_HI_HLS/live_web.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "France 24 English",
+      "url": "https://static.france24.com/live/F24_EN_LO_HLS/live_web.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "France 24 Español",
+      "url": "https://static.france24.com/live/F24_ES_HI_HLS/live_web.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "France 24 Español",
+      "url": "https://static.france24.com/live/F24_ES_LO_HLS/live_web.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "France 24 Français",
+      "url": "https://static.france24.com/live/F24_FR_HI_HLS/live_tv.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "France 24 Français",
+      "url": "https://static.france24.com/live/F24_FR_HI_HLS/live_web.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "FS1Salzburg",
+      "url": "http://stream.fs1.tv:8080/hls/webstream.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "FunRoads",
+      "url": "http://104.143.4.5:2080/funroads.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Groovy TVHD",
+      "url": "http://web.onair-radio.eu:1935/groovytv/groovytv/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "HBTV",
+      "url": "http://hoabinhtvlive.746b3ddb.cdnviet.com/hoabinhtv/chunklist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Himlen TV 7",
+      "url": "http://vod.tv7.fi:1935/tv7-se/_definst_/smil:tv7-se.smil/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Himlen TV7 (SE)",
+      "url": "http://vod.tv7.fi:1935/tv7-se/tv7-se.stream_720p/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Himlen TV7",
+      "url": "http://vod.tv7.fi:1935/tv7-se/_definst_/mp4:tv7-se.stream_360p/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Hi-YAH!",
+      "url": "https://linear-59.frequency.stream/dist/plex/59/hls/master/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "India Today EN",
+      "url": "https://indiatodaylive.akamaized.net/hls/live/2014320/indiatoday/indiatodaylive/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "InfoWars - The David Kni",
+      "url": "https://freespeech.akamaized.net/hls/live/2016873/live3/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "InfoWars - War Room With",
+      "url": "https://freespeech.akamaized.net/hls/live/2016873/live4/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "InfoWars",
+      "url": "https://freespeech.akamaized.net/hls/live/2016712/live2/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Insight TV",
+      "url": "https://insighttv-samsungau.amagi.tv/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Insight TV",
+      "url": "https://insighttv-samsung-canada.amagi.tv/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Insight",
+      "url": "https://insighttv-samsung-uk.amagi.tv/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "INTV Simaye Azadi",
+      "url": "https://sima-i.akamaihd.net/hls/live/624111/sima/index.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "KBS LiveCam DokDo",
+      "url": "http://kbs-dokdo.gscdn.com/dokdo_300/_definst_/dokdo_300.stream/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "KBSV/AssyriaSat",
+      "url": "http://66.242.170.53/hls/live/temp/index.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "KC2",
+      "url": "http://197.243.19.131:1935/kc2/kc2/chunklist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "KCTV 광주 CH05",
+      "url": "http://119.77.96.184:1935/chn05/chn05/chunklist_w644291506.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Kecskemeti TV",
+      "url": "http://rtmp1.40e.hu:8000/live/ktv.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "kltv",
+      "url": "https://dai2-playlistserver.aws.syncbak.com/playlist/18439558/master.m3u8?access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6IkdyYXkyMDE2MDgyOSJ9.eyJtaWQiOiIxODQzOTU1OCIsIm1kNSI6IjdjNmM5Yjk5YmMxNjUyMmVhM2E5Y2Q4ZmRiMmUzOThjIiwiaWF0IjoxNTk0NTgzNzY1LCJpc3MiOiJTeW5jYmFrIChURykifQ.70BwybOv28vKpy1DlhpYkN8Y18r4ugp-1KXpuVV1mWs",
+      "group": "国外"
+    },
+    {
+      "name": "M1 HD",
+      "url": "http://live.m2.tv/hls2/stream.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "malta",
+      "url": "http://webtvstream.bhtelecom.ba/malta.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "MTV",
+      "url": "http://content.uplynk.com/channel/328d1434fb51476cb6567c74d5b2cc70.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Music Reload TV HD",
+      "url": "http://web.onair-radio.eu:1935/video/video/chunklist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "NASATVMedia",
+      "url": "https://ntv2.akamaized.net/hls/live/2013923/NASA-NTV2-HLS/master.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "NASATVPublic",
+      "url": "https://ntv1.akamaized.net/hls/live/2014075/NASA-NTV1-HLS/master.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "NBC 15 Madison WI (WMTVNBC)",
+      "url": "https://ad-playlistserver.aws.syncbak.com/playlist/899088/master.m3u8?access_token=eyJhbGciOiJIUzI1NiIsImtpZCI6IkdyYXkyMDE2MDgyOSIsInN1YiI6IioiLCJ0eXAiOiJKV1QifQ.eyJleHAiOjE3OTAzNjkxMDUsImlzcyI6IldMUyIsIm1kNSI6ImJhZTU4Y2ZlZWM2NmU1MjZkNmVjZmE1YmUzNTQxMzQ4IiwibWlkIjoiODk5MDg4In0.vBWkHmqS3z3dpq8UWfbk4wFd-vQlj6B0up-rpt7X_7Q",
+      "group": "国外"
+    },
+    {
+      "name": "NBC 26 (WGBA)",
+      "url": "https://content.uplynk.com/channel/1fbfb28ae5044f619f75ae0adb011989.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "NBC News Now | HD",
+      "url": "https://nbcnewshls.akamaized.net/hls/live/2011820/nnn_live1/master.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "NBC News Now | Source 1",
+      "url": "https://nbcnewshls-i.akamaihd.net/hls/live/1005206/nnn_live2/master.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "NBC News Now | Source 2",
+      "url": "https://nbcnewshls-i.akamaihd.net/hls/live/1005206-b/nnn_live2/master.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "NBC News Now",
+      "url": "https://nbcnewshls-i.akamaihd.net/hls/live/1005170/nnn_live1/index.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "NBC WTMJ4",
+      "url": "https://content.uplynk.com/channel/50bb38f57f0547319060274f3b94db4e.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Newmax(美国)",
+      "url": "http://nmxlive.akamaized.net/hls/live/529965/Live_1/master.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "NEWS NOW",
+      "url": "https://fox-foxnewsnow-samsungus.amagi.tv/playlist720p.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "nittele g+",
+      "url": "https://epg.pw/stream/3ab3f249b6017e2f47d33e72fd38314acf37974833de59da18b1329108f66a85.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Reload Radio Music Power HD",
+      "url": "http://web.onair-radio.eu:1935/video/video/chunklist_w1235825277.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "RT Documentary",
+      "url": "https://rt-rtd.rttv.com/live/rtdoc/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "RT news(俄罗斯)",
+      "url": "https://rt-glb.rttv.com/live/rtnews/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "SardariTV",
+      "url": "http://158.69.124.9:1935/sardaritv/sardaritv/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "SBRB",
+      "url": "https://vd4.bdstatic.com/mda-ni5f6qdce63eqaqv/sc/cae_h264/1662462412510510881/mda-ni5f6qdce63eqaqv.mp4?v_from_s=hkapp-haokan-nanjing&auth_key=1666155953-0-0-16a79855b0680902589a20e4ab8839b3&bcevod_channel=searchbox_feed&cd=0&pd=1&pt=3&logid=2153348891&vid=3976725229757221995&abtest=104959_2&klogid=2153348891",
+      "group": "国外"
+    },
+    {
+      "name": "Sky 1 Racing",
+      "url": "https://skylivetab-i.akamaihd.net/hls/live/569779/tablive/sky1.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Sky 2 Racing",
+      "url": "https://skylivetab-i.akamaihd.net/hls/live/569779/tablive/sky2.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Sky News (US)",
+      "url": "http://ax.micaesoft.com/YMitv/YMITV_US_USnasatv_1.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Sky News Extra 1",
+      "url": "https://skynewsau-live.akamaized.net/hls/live/2002689/skynewsau-extra1/master.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Sky News Extra 2 (540p)",
+      "url": "https://skynewsau-live.akamaized.net/hls/live/2002690/skynewsau-extra2/master.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Sky News Extra 3 (540p)",
+      "url": "https://skynewsau-live.akamaized.net/hls/live/2002691/skynewsau-extra3/master.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Sochi Live HD",
+      "url": "http://serv30.vintera.tv:8081/sochi/sochi_stream/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Solidaria TV",
+      "url": "https://canadaremar2.todostreaming.es/live/solidariatv-webhd.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Sonnenklar.TV",
+      "url": "http://euvia.cdn.ses-ps.com/HLS-Live/index.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "SportsGrid",
+      "url": "https://sportsgrid-plex.amagi.tv/hls/amagi_hls_data_plexAAAAA-sportsgrid-plex/CDN/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "STARTV",
+      "url": "http://live.azstartv.com/azstar/smil:azstar.smil/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Tele1",
+      "url": "https://cdnapisec.kaltura.com/p/1719221/sp/171922100/playManifest/entryId/1_xias5bqq/format/applehttp/protocol/https/a.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "TeleM1",
+      "url": "https://cdnapisec.kaltura.com/p/1719221/sp/171922100/playManifest/entryId/1_ljzy3evp/format/applehttp/protocol/https/a.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Trace Urban HD",
+      "url": "https://lightning-traceurban-samsungau.amagi.tv/playlist1080p.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "TVO(CH)",
+      "url": "https://cdnapisec.kaltura.com/p/1719221/sp/171922100/playManifest/entryId/1_t5h46v64/format/applehttp/protocol/https/a.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "v2",
+      "url": "http://de1se01.v2beat.live/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Village of Hastings-On-H",
+      "url": "http://stream.swagit.com/live-edge/hastingsonhudsonny/smil:std-4x3-1-a/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "VTVAconcaga",
+      "url": "http://unlimited1-us.dps.live/vtv/vtv.smil/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Wild Earth",
+      "url": "https://wildearth-plex.amagi.tv/amRdirect/us_privacy=1---&did=62274240-07e7-5d94-8dc8-ef68cf19e175&dnt=0&X-Plex-Token=Z_BZA_yssxyqid8AaAg5&channelId=60d4edddb2fdec002c141135&uid=1g1307rds-llbl-i9g-wijf-7pf81nv305a/hls/amagi_hls_data_plexAAAAA-wildearth-plex/CDN/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "WLS TV News",
+      "url": "https://content.uplynk.com/channel/ext/aac37e2c66614e699fb189ab391084ff/wls_24x7_news.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "WPVI-TV News",
+      "url": "https://content.uplynk.com/channel/ext/10b98e7c615f43a98b180d51797e74aa/wpvi_24x7_news.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "WTVD TV News",
+      "url": "https://content.uplynk.com/channel/ext/f05837c508c44712aa7129d531f7dbe6/wtvd_24x7_news.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Yahoo Finance",
+      "url": "https://yahoofinance-localnow.amagi.tv/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Арис 24",
+      "url": "http://serv25.vintera.tv:8081/test/aris/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Астрахань 24 HD",
+      "url": "https://streaming.astrakhan.ru/astrakhan24/tracks-v1a1/mono.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Белгород 24",
+      "url": "http://belnovosti.cdn.easyhoster.ru:8080/stream.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "БСТ (Башкирское спутниковое телевидение)",
+      "url": "https://bsttv.bonus-tv.ru/cdn/bst/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Городской телеканал (Ярославль)",
+      "url": "http://www.gtk.tv/hls/gtyar.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Губерния (Самара)",
+      "url": "http://live.guberniatv.cdnvideo.ru/guberniatv/guberniatv.sdp/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Дагестан",
+      "url": "https://dagestan.mediacdn.ru/cdn/dagestan/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Дом кино [FHD]",
+      "url": "http://spacetv.in/stream/DVB2D6AE8CU/108.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Дом кино 16",
+      "url": "http://spacetv.in/stream/DVB2D6AE8CU/236.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Дом кино Премиум",
+      "url": "http://msk3.peers.tv/streaming/dom_kino_premium/16/gvh1w/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Евразия (Орск)",
+      "url": "http://infochhdcdn.trkeurasia.ru/orsk-infochhd/infochhd/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Енисей",
+      "url": "http://hls-eniseytv.cdnvideo.ru/eniseytv/stream1/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Звезда",
+      "url": "https://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist_hdlow.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Известия (720p) （俄罗斯）",
+      "url": "https://hls-igi.cdnvideo.ru/igi/igi_sq/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Известия",
+      "url": "http://hls-igi.cdnvideo.ru/igi/igi_hq/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "К16 (Саров)",
+      "url": "http://serv25.vintera.tv:8081/test/k16/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Катунь 24 (Барнаул)",
+      "url": "https://live.katun24.ru:8082/katun/katun/index.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Киносвидание",
+      "url": "http://2e9acc44.kartoshkaka.ru/iptv/W89SBYVY9AYC4E/728/index.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Комедийное HD",
+      "url": "http://spacetv.in/stream/DIPK8H19CP8/74.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "КТК",
+      "url": "http://89.218.30.37/ktklive/live.hq/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "КФУ ТВ",
+      "url": "https://cdn.universmotri.ru/live/kfu.sdp/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "ЛДПР ТВ",
+      "url": "http://46.46.143.222:1935/live/mp4:ldpr.stream_480p/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "ЛДПР ТВ",
+      "url": "http://46.46.143.222:1935/live/mp4:ldpr.stream_720p/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Матур ТВ",
+      "url": "https://public.streaming.matur-tv.ru/hls/h264_aac/stream.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Миллет",
+      "url": "http://live.trkmillet.ru/millet/index.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Мир 24",
+      "url": "http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Мир",
+      "url": "http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Мордовия 24",
+      "url": "https://live-mordovia24.cdnvideo.ru/mordovia24/streamtr/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "МТВ (Волгоград)",
+      "url": "http://hls.volgograd1vtv.cdnvideo.ru/volgograd1vtv/volgograd1vtv.sdp/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Муз союз",
+      "url": "http://hls-tvsoyuz.cdnvideo.ru/tvsoyuz2/muzsoyuz.6fw0-58xp-acts-esy0/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Надежда",
+      "url": "https://live-tvhope.cdnvideo.ru/tvhope-pull/tvhope_1/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Надежда",
+      "url": "https://tvhope.cdnvideo.ru/tvhope-pull/tvhope_1/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Надия/Новый канал",
+      "url": "http://nadiya.home-net.com.ua/mob/mystream.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Наш Кинороман",
+      "url": "http://s1.only4.tv/0107/video.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Наше Крутое HD",
+      "url": "http://ba5729d5.krasnafhg.ru/iptv/EAEWFFWBXPVVLY/915/index.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "НВК Саха",
+      "url": "http://live-saha.cdnvideo.ru/saha/saha/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Ника ТВ",
+      "url": "https://live-nikatv.cdnvideo.ru/nikatv/nikatv.sdp/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Новое ТВ",
+      "url": "http://serv25.vintera.tv:8081/novoetv/nov_tv/chunks.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Новое телевидение",
+      "url": "http://serv25.vintera.tv:8081/novoetv/nov_tv/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "НТК",
+      "url": "https://stream.ntktv.ua/s/ntk/ntk.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "НТМ (Народное телевидение Мордовии)",
+      "url": "https://live-ntm13.cdnvideo.ru/ntm13/smil:ntm13.smil/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "НТС",
+      "url": "http://peqk71plnjy.a.trbcdn.net/livemaster/w4kz7pki62_nts_tv/chunklist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Общественное Независимое Телевидение",
+      "url": "http://85.238.112.40:8810/hls_sec/239.33.75.33-.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Остросюжетное HD",
+      "url": "http://4197b1f4.kazaktelekom.org/iptv/NXLLLMU654RENM/904/index.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Первый городской (Одесса)",
+      "url": "http://91.194.79.46:8081/stream1/channel1/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Первый Городской (Одесса)",
+      "url": "http://91.194.79.46:8081/stream2/channel2/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Первый Музыкальный BY",
+      "url": "http://rtmp.one.by:1300",
+      "group": "国外"
+    },
+    {
+      "name": "Первый Музыкальный RU",
+      "url": "http://rtmp.one.by:2200",
+      "group": "国外"
+    },
+    {
+      "name": "Первый Музыкальный RU",
+      "url": "http://rtmp.one.by:2300",
+      "group": "国外"
+    },
+    {
+      "name": "Первый Тульский",
+      "url": "http://5.164.24.83/tula/1tv_low/index.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Прима",
+      "url": "https://rt-sib-krsk-htlive.cdn.ngenix.net/hls/CH_R11_OTT_SIB_KRSK_STS/variant.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Радио Хит (Орск)",
+      "url": "http://hithd.camsh.orsk.ru/hls/hithd.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "радио Хит ТВ",
+      "url": "http://hithd.camsh.orsk.ru/hls/hit.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Радио Шансон",
+      "url": "http://chanson-video.hostingradio.ru:8080/hls/chansonabr/live_hiq/index.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Ратник",
+      "url": "https://online-video.rbc.ru/online/rbctv.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "РБК",
+      "url": "http://e2.online.video.rbc.ru/online2/rbctv_576p/index.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "РБК",
+      "url": "http://e3.online.video.rbc.ru/online2/rbctv_576p/index.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "РБК",
+      "url": "http://e6.online.video.rbc.ru/online2/rbctv_480p/index.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "РБК",
+      "url": "http://online.video.rbc.ru/online/rbctv_480p/index.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "РБК",
+      "url": "http://online.video.rbc.ru/online/rbctv_576p/index.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "РБК",
+      "url": "http://online-video.rbc.ru/online/rbctv_480p/index.m3u8?e=e8&t=IbzcGc",
+      "group": "国外"
+    },
+    {
+      "name": "Русский Детектив",
+      "url": "http://4197b1f4.kazaktelekom.org/iptv/NXLLLMU654RENM/907/index.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "С1 (Сургут)",
+      "url": "https://sitv.ru/hls/stv1024.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Салям",
+      "url": "https://bsttv.bonus-tv.ru/cdn/salyam/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "СК1",
+      "url": "http://cdn10.live-tv.od.ua:8081/sk1zt/sk1zt720p/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Союз",
+      "url": "http://hls-tvsoyuz.cdnvideo.ru/tvsoyuz/soyuz/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Союз",
+      "url": "http://hls-tvsoyuz.cdnvideo.ru/tvsoyuz/soyuz/playlist.m3u8?version=2",
+      "group": "国外"
+    },
+    {
+      "name": "Страна FM",
+      "url": "http://live.stranafm.cdnvideo.ru/stranafm/stranafm_hd.sdp/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Страшное HD",
+      "url": "http://spacetv.in/stream/DIPK8H19CP8/226.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "СТС",
+      "url": "http://spacetv.in/stream/DVB2D6AE8CU/138.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "ТВА (Чернiвцi)",
+      "url": "http://hls.cdn.ua/tva.ua_live/_definst_/livestream/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "ТВА (Чернiвцi)",
+      "url": "http://rtsp.cdn.ua/tva.ua_live/_definst_/livestream/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "ТВА Чернівці",
+      "url": "http://hls.cdn.ua/tva.ua_live/livestream/chunklist_w396178779.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Телеканал 86 (Сургут)",
+      "url": "https://sitv.ru/hls/s861024.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "ТИС ТВ",
+      "url": "http://cdn10.live-tv.od.ua:8081/riood/tisod504/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "ТІС ТВ",
+      "url": "http://cdn10.live-tv.od.ua:8081/riood/tisod-abr/riood/tisod504/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "ТКР (Рязань)",
+      "url": "http://live.tkr.cdnvideo.ru/tkr/tkr.sdp/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Три Ангела",
+      "url": "https://hls.tv.3angels.ru/stream/HQ.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Хузур ТВ",
+      "url": "https://hls-mycdn08724960135.cdnvideo.ru/mycdn08724960135/stream1/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Чернівецький промінь",
+      "url": "https://langate.tv/promin/live_720/index.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Шансон ТВ (512p)",
+      "url": "http://hls.shansontv.cdnvideo.ru/shansontv/shansontv.sdp/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Шансон ТВ",
+      "url": "https://hls-shansontv.cdnvideo.ru/shansontv/smil:shansontv.smil/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Шокирующее HD",
+      "url": "http://spacetv.in/stream/DIPK8H19CP8/75.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Эхо TV (Рязань)",
+      "url": "https://live-echotv.cdnvideo.ru/echotv/echotv.sdp/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Ювелирочка ТВ",
+      "url": "http://live-uvelirochka.cdnvideo.ru/uvelirochka/uvelirochka_720p3/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "スターチャンネル3",
+      "url": "https://epg.pw/stream/8ce560bbb26e57cda580011ff6fd19fc57e8cf563821da0196c0e72eaf98a642.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "スペースシャワーtv",
+      "url": "https://epg.pw/stream/df83cc377ee798acba6fb9b2e832f14cb99fd8d14f22907281c5d45d28a4fa8d.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "チャンネル银河",
+      "url": "https://epg.pw/stream/05c4e6284ec59f5fe76f32eb012ca712fbc94e6cd48c7853026e12227677be46.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "阿根廷 Net TV",
+      "url": "https://unlimited1-us.dps.live/nettv/nettv.smil/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "阿里郎电视",
+      "url": "http://amdlive-ch01.ctnd.com.edgesuite.net:80/arirang_1ch/smil:arirang_1ch.smil/chunklist_b2256000_sleng.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "阿里郎电台",
+      "url": "https://epg.pw/stream/f592a0d375966407059e0daa1a72f252e4522cef754eff14091bf8650e378831.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "阿塞拜疆 EL TV",
+      "url": "http://85.132.53.162:1935/live/eltv/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "埃塞俄比亚 Addis TV",
+      "url": "https://rrsatrtmp.tulix.tv/addis1/addis1multi.smil/chunklist_w418104290_b2130000.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "半岛电视台",
+      "url": "https://epg.pw/stream/0b732899375b36eab58d7a77b4943066b480d947237f75d07721b3a87fbd4065.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "半岛电视台英文",
+      "url": "https://epg.pw/stream/db814d86b7087eb2db861a406c8b0809a369f6d8a5146389932af3148c0c1091.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "半岛新闻",
+      "url": "http://live-hls-web-aja.getaj.net/AJA/02.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "波兰 Telewizja Toruń",
+      "url": "http://217.173.176.107:1935/live/ngrp:tvk.stream_mobile/chunks.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "波兰TV Kujawy (Opt-1)",
+      "url": "http://stream.tvkujawy.pl:8080/live/broadcast.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "波兰TV Torun",
+      "url": "http://217.173.176.107:1935/live/ngrp:tvk.stream_all/master.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "玻利维亚 Red Advenir",
+      "url": "http://streamer1.streamhost.org:1935/salive/GMIredadvenirm/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "국악방송",
+      "url": "http://mgugaklive.nowcdn.co.kr/gugakvideo/gugakvideo.stream/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "국악방송",
+      "url": "https://epg.pw/stream/5f3e490eafd98ed083068a823f7e783790acb0d86d386dccb05d8db5d768f6ac.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "朝日放送テレビ",
+      "url": "https://epg.pw/stream/2607822ba1f194115ab1e339915fc0c518f379d59a64c06a24a74833ef2b81f6.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "赤道几内亚 TVGE Int",
+      "url": "http://rtmp.ott.mx1.com/tvge1/tvge1multi.smil/master.m3u8?fluxustv.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "德国 KulturMD",
+      "url": "http://58bd5b7a98e04.streamlock.net/medienasa-live/kulturmd_high/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "德国 MDF.1",
+      "url": "http://58bd5b7a98e04.streamlock.net/medienasa-live/mdf1_high/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "德国 OK Dessau",
+      "url": "http://58bd5b7a98e04.streamlock.net/medienasa-live/ok-dessau_high/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "德国 OK Magdeburg",
+      "url": "http://58bd5b7a98e04.streamlock.net/medienasa-live/ok-magdeburg_high/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "德国 OK Merseburg-Querfurt",
+      "url": "http://58bd5b7a98e04.streamlock.net/medienasa-live/ok-merseburg_high/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "德国 OK Salzwedel",
+      "url": "http://58bd5b7a98e04.streamlock.net/medienasa-live/ok-salzwedel_high/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "德国 OK Stendal",
+      "url": "http://58bd5b7a98e04.streamlock.net/medienasa-live/mp4:ok-stendal_high/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "德国 OK Stendal",
+      "url": "http://58bd5b7a98e04.streamlock.net/medienasa-live/ok-stendal_high/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "德国 OK Wernigerode",
+      "url": "http://58bd5b7a98e04.streamlock.net/medienasa-live/mp4:ok-wernigerode_high/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "德国 OK Wernigerode",
+      "url": "http://58bd5b7a98e04.streamlock.net/medienasa-live/ok-wernigerode_high/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "德国 PunktUM",
+      "url": "http://58bd5b7a98e04.streamlock.net/medienasa-live/punktum_high/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "德国 Ran 1",
+      "url": "http://58bd5b7a98e04.streamlock.net/medienasa-live/ran1_high/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "德国 RBW",
+      "url": "http://58bd5b7a98e04.streamlock.net/medienasa-live/rbw_high/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "德国 RFH TV",
+      "url": "http://58bd5b7a98e04.streamlock.net/medienasa-live/RFH_high/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "德国Baden TV",
+      "url": "http://badentv-stream2.siebnich.info/rtplive/btv.stream/live.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Fuji TV",
+      "url": "https://fujitv4.mov3.co/hls/fujitv.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "钓りビジョン",
+      "url": "https://epg.pw/stream/83534a1157dfd15901538e48a13c3ae032b2e4e52700f6ef9124b1d653d41565.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "东映チャンネル / toei channel",
+      "url": "https://epg.pw/stream/7ce45ea3a73bd4f41a771025676708b7d1816d1d5f2f6c2070471360deb3ee82.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "东映チャンネル",
+      "url": "https://epg.pw/stream/7c08c183610740794e0f39e158a44d85e6b400eea9eac7e2aaf09706f05bbf40.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "読売テレビ",
+      "url": "https://epg.pw/stream/82716635696af9c42cd6955e94689655c2182cfdccc19c08bca79d4a5bdbc1f4.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "俄罗斯Astrakhan 24 (Opt-2)",
+      "url": "http://streaming.astrakhan.ru/astrakhan24/index.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "俄罗斯RBC (Opt-1)",
+      "url": "http://92.50.128.180/utv/1358/index.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "俄罗斯Shanson TV (Opt-1)",
+      "url": "http://hls.shansontv.cdnvideo.ru/shansontv/smil:shansontv.smil/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "俄罗斯Shanson TV (Opt-2)",
+      "url": "http://chanson-video.hostingradio.ru:8080/hls/chansonabr/live.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "俄罗斯TRO Soyuz",
+      "url": "http://live2.mediacdn.ru/sr1/tro/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "俄罗斯-UniverTV",
+      "url": "http://cdn.universmotri.ru/live/hq.sdp/chunklist_w1792531.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "俄罗斯红星电视台",
+      "url": "https://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist_hdhigh.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "俄罗斯联邦 ЛДПР ТВ",
+      "url": "http://46.46.143.222:1935/live/mp4:ldpr.stream/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "俄罗斯联邦 Новый",
+      "url": "http://spacetv.in/stream/DVB2D6AE8CU/157.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "俄罗斯联邦 НТС (Севастополь)",
+      "url": "https://peqk71plnjy.a.trbcdn.net/livemaster/w4kz7pki62_nts_tv/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "俄罗斯联邦 Остросюжетное HD",
+      "url": "http://s1.only4.tv/0122/video.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "俄罗斯联邦 РБК",
+      "url": "http://online-video.rbc.ru/online/rbctv_480p/index.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "俄罗斯联邦 С1 (Сургут) [Not 24/7",
+      "url": "https://sitv.ru/hls/stv.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "俄罗斯联邦 Телплюс ТВ (Астрахань)",
+      "url": "http://streaming.astrakhan.ru/telplushd/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "法国24台英语",
+      "url": "http://static.france24.com/live/F24_EN_LO_HLS/live_web.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "法国时尚",
+      "url": "http://lb.streaming.sk/fashiontv/stream/chunklist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "法国时尚",
+      "url": "http://lb.streaming.sk/fashiontv/stream/chunklist_w1702070444.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "哥斯达黎加 Extrema TV",
+      "url": "http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "哥斯达黎加 TV Sur Canal 9",
+      "url": "http://tv.ticosmedia.com:1935/TVSUR/TVSUR/chunklist_w2062422029.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "歌谣ポップスチャンネル",
+      "url": "https://epg.pw/stream/7ef52fec02638414068c2574305fbb9190223d7e3dd08e3a62db54558563f52c.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "関西テレビ",
+      "url": "https://epg.pw/stream/4e99bf0a8ce131f95d0acf60e33874114d295b5646ca38ad7d1b970a7df7245b.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "韩国-Arirang",
+      "url": "https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "韩国BBS 불교방송",
+      "url": "http://bbstv.clouducs.com:1935/bbstv-live/livestream/chunklist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "韩国-BBS佛教广播",
+      "url": "http://bbstv.clouducs.com:1935/bbstv-live/livestream/chunklist_w1216149699.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "韩国BBS佛教广播",
+      "url": "http://bbstv.clouducs.com:1935/bbstv-live/livestream/chunklist_w1403706733.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "韩国-BBS佛教广播",
+      "url": "http://bbstv.clouducs.com:1935/bbstv-live/livestream/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "韩国EBS第二频道",
+      "url": "http://ebsonairios.ebs.co.kr/ebs2tablet500k/tablet500k/ebs2tablet500k.index.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "韩国EBS第一频道",
+      "url": "http://ebsonairios.ebs.co.kr/groundwavetablet500k/tablet500k/groundwavetablet500k.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "韩国EBS儿童频道",
+      "url": "http://ebsonairios.ebs.co.kr/ebsutablet500k/_definst_/tablet500k/chunklist_w1965791004.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "韩国EBS加二频道",
+      "url": "http://ebsonairios.ebs.co.kr/plus2tablet500k/tablet500k/plus2tablet500k.index.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "韩国EBS加一频道",
+      "url": "http://ebsonairios.ebs.co.kr/plus1tablet500k/tablet500k/plus1tablet500k.index.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "韩国KCTV",
+      "url": "http://119.77.96.184:1935/chn21/chn21/chunklist_w252131137.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "韩国MBC综艺频道",
+      "url": "http://vod.mpmbc.co.kr:1935/live/encoder-tv/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "韩国NBS农业广播",
+      "url": "https://media.joycorp.co.kr:4443/live/live_720p/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "韩国阿里郎WORLD",
+      "url": "http://amdlive.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch/master.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "韩国中央",
+      "url": "http://119.77.96.184:1935/chn21/chn21/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "花花公子蒙古",
+      "url": "http://spacetv.in/stream/WUQP6BVK17/56.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "加拿大 Pardesi TV",
+      "url": "http://stream.pardesitv.online/pardesi/index.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "加拿大The Shopping Channel",
+      "url": "http://tscstreaming-lh.akamaihd.net/i/TSCLiveStreaming_1@91031/master.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "加纳TV Africa (Ghana)",
+      "url": "http://africatv.live.net.sa:1935/live/africatv/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "捷克Retro (Opt-1)",
+      "url": "http://stream.mediawork.cz/retrotv/retrotvHQ1/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "拉脱维亚RETV",
+      "url": "http://edge-telia1.tiesraides.lv/live/retv.lv.1_1/playlist_b1825196.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "拉脱维亚TV Net",
+      "url": "http://player.tvnet.lv/stream/amlst:61659/chunklist_w1822312625_b528000_pd892000.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "美国 30A TV",
+      "url": "https://30a-tv.com/feeds/xodglobal/30atv.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "美国 ABC 15",
+      "url": "https://content.uplynk.com/channel/9deaf22aaa33461f9cac22e030ed00ec.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "美国 Las Vegas - 13 Action News",
+      "url": "https://content.uplynk.com/channel/39919d3f7a074eefa8bf579214e952f9.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "美国 Las Vegas - 13 Action News",
+      "url": "https://content.uplynk.com/channel/39919d3f7a074eefa8bf579214e952f9.m3u8?ad=live",
+      "group": "国外"
+    },
+    {
+      "name": "美国 Mystery Science Theater 3000",
+      "url": "https://mst3k-localnow.amagi.tv/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "美国 MyTime movie network (Brazil)",
+      "url": "https://appletree-mytime-samsungbrazil.amagi.tv/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "美国 MyTime movie network (Spain)",
+      "url": "https://appletree-mytimespain-rakuten.amagi.tv/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "美国 Newsy",
+      "url": "https://547f72e6652371c3.mediapackage.us-east-1.amazonaws.com/out/v1/e3e6e29095844c4ba7d887f01e44a5ef/index.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "美国 TD Ameritrade Network",
+      "url": "https://content.uplynk.com/channel/f9aafa1f132e40af9b9e7238bc18d128.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "美国 红牛运动",
+      "url": "http://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_1660.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "美国Free IPTV",
+      "url": "http://stream.srg-ssr.ch/m/rsj/mp3_128",
+      "group": "国外"
+    },
+    {
+      "name": "美国July.12.2018",
+      "url": "http://stream.srg-ssr.ch/m/rsc_de/mp3_128",
+      "group": "国外"
+    },
+    {
+      "name": "美国movie sphere高清",
+      "url": "https://moviesphere-roku.amagi.tv/hls/amagi_hls_data_lionsgate-moviesphere-roku-us/CDN/1920x1080_5491200/index.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "美国movie sphere英国频道",
+      "url": "https://moviesphereuk-samsunguk.amagi.tv/playlist1080p.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "美国Newsmax TV",
+      "url": "http://nmxlive.akamaized.net/hls/live/529965/Live_1/index.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "美国-彭博财经台",
+      "url": "https://liveprodeuwest.akamaized.net/eu1/Channel-EUTVqvs-AWS-ireland-1/Source-EUTVqvs-700-1_live.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "墨西哥 TELERITMO",
+      "url": "http://mdstrm.com/live-stream-playlist/57b4dc126338448314449d0c.m3u8?tecnotv.info?.m3u",
+      "group": "国外"
+    },
+    {
+      "name": "彭博财经(美)Bloomberg TV",
+      "url": "http://liveproduseast.akamaized.net/us/Channel-USTV-AWS-virginia-1/Source-USTV-1000-1_live.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "日本 声优广播",
+      "url": "http://www.uniqueradio.jp/agplayerf/hls/Active.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "日本QVC Japan",
+      "url": "http://cdn-live1.qvc.jp/iPhone/800/800.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "日本购物2",
+      "url": "http://stream1.shopch.jp/HLS/out2/prog_index.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "日本购物3",
+      "url": "http://stream1.shopch.jp/HLS/out3/prog_index.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "日本购物4",
+      "url": "http://stream1.shopch.jp/HLS/out4/prog_index.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "斯洛伐克TV 8",
+      "url": "http://109.74.145.11:1935/tv8/mp4:tv8.stream_360p/chunklist_w974670813.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "泰国 ASTV News 1",
+      "url": "http://news1.live14.com/stream/news1_hi.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "泰国PBS",
+      "url": "http://thaipbs-live.cdn.byteark.com/live-en/playlist_720p/index.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "泰国-公共三台",
+      "url": "http://thaipbs-live.cdn.byteark.com/live/playlist_720p/index.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "土耳其 Semerkand TV",
+      "url": "https://b01c02nl.mediatriple.net/videoonlylive/mtisvwurbfcyslive/broadcast_58d915bd40efc.smil/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "土耳其 TGRT BELGESEL",
+      "url": "https://b01c02nl.mediatriple.net/videoonlylive/mtsxxkzwwuqtglive/broadcast_5fe462afc6a0e.smil/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "土耳其 TGRT HABER",
+      "url": "https://b01c02nl.mediatriple.net/videoonlylive/mtsxxkzwwuqtglive/broadcast_5fe4598be8e5d.smil/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "土库曼斯坦 Turkmenistan Sport",
+      "url": "http://217.174.225.146/hls/ch004_720/index.m3u8?q=?seg-user-zona-iptv.ru-v1-a1.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "卫星剧场",
+      "url": "https://epg.pw/stream/6a2cb8f7acc767af9e589606e4c938421de9c4735ce941f38ee7a2a042f0a5dd.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "乌克兰  M2 音乐频道",
+      "url": "http://live.m2.tv/hls3/stream.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "乌克兰 24 Канал",
+      "url": "http://streamvideol1.luxnet.ua/news24/news24.stream/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "希腊Ionian Channel",
+      "url": "http://stream.ioniantv.gr:8081/ionian/live/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "新加坡",
+      "url": "https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_4.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "新马 亚洲新闻",
+      "url": "https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_3.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "新西兰Three",
+      "url": "http://mediaworks-i.akamaihd.net/hls/live/220435/3812193411001/3news_live/master.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "伊拉克 Dijlah",
+      "url": "http://91.134.145.75:10001/Dijlah/index.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "伊朗 Payam Javan TV",
+      "url": "https://uni01rtmp.tulix.tv/kensecure/pjtv.stream/chunklist_w1355976606.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "意大利 Elive Brescia TV",
+      "url": "http://59d7d6f47d7fc.streamlock.net:1935/elivebresciatv/elivebresciatv/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "意大利 Euro Indie Music Chart TV",
+      "url": "http://178.33.224.197:1935/euroindiemusic/euroindiemusic/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "意大利SuperTV",
+      "url": "http://wms.shared.streamshow.it:1935/supertv/supertv/live.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "越南ANTV",
+      "url": "http://antvlive.ab5c6921.cdnviet.com/antv/chunklist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "越南ANTVHD",
+      "url": "http://antvlive.ab5c6921.cdnviet.com/antv/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "越南-CTV",
+      "url": "http://tv.ctvcamau.vn/live/tv/tv.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "越南ktv",
+      "url": "http://210.245.20.94/hls/ktv1.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "智利 Thema Televisión (La Serena)",
+      "url": "https://unlimited1-us.dps.live/thema/thema.smil/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "智利 Universidad Autónoma Temuco (UATV)",
+      "url": "https://unlimited1-us.dps.live/uatv/uatv.smil/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "CNA",
+      "url": "https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Arirang",
+      "url": "https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/chunklist_b3256000_sleng.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Bloomberg Asia",
+      "url": "https://epg.pw/stream/d2edf469b9079064a283f4b0811cbf6f2597ebbb3d08dcf77036a4b5a791b7cf.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Fashion TV",
+      "url": "http://91.247.68.229:8000/play/Fashion/index.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Trace Sports",
+      "url": "https://lightning-tracesport-samsungau.amagi.tv/playlist1080p.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "RT Français",
+      "url": "https://rt-fra.rttv.com/live/rtfrance/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "RT Arabic",
+      "url": "https://rt-arb.rttv.com/dvr/rtarab/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "RT DE",
+      "url": "https://rt-ger.rttv.com/dvr/rtdeutsch/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "RT Documentary",
+      "url": "https://rt-rtd.rttv.com/live/rtdoc/playlist_4500Kb.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "TBS",
+      "url": "http://143.244.60.30/TBS/index.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Taiwan Plus",
+      "url": "https://bcovlive-a.akamaihd.net/rce33d845cb9e42dfa302c7ac345f7858/ap-northeast-1/6282251407001/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Wild Earth",
+      "url": "https://wildearth-plex.amagi.tv/masterR1080p.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "新加坡中文台",
+      "url": "https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_4.m3u8?zshijd",
+      "group": "国外"
+    },
+    {
+      "name": "[NZ;AU]Wairarapa TV",
+      "url": "http://stream.wairarapatv.co.nz/Cellular_High/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[PR]Pura Palabra (720p)",
+      "url": "https://59825a54e4454.streamlock.net:8443/william233/william233/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[PS]Watar TV",
+      "url": "http://htvint.mada.ps:8889/orient/index.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[阿根廷]Telenord Corrientes (720p)",
+      "url": "http://www.coninfo.net:1935/previsoratv/live/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[埃及]Mekameleen TV (720p)",
+      "url": "http://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/media.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[埃塞俄比亚]Addis TV",
+      "url": "https://rrsatrtmp.tulix.tv/addis1/addis1multi.smil/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[奥地利]Swamiji TV (720p)",
+      "url": "https://stream.swamiji.tv/YogaIPTV/smil:YogaStream.smil/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[巴西]TV Terceiro Anjo (360p) [Not 24/7]",
+      "url": "https://streamer1.streamhost.org/salive/GMI3anjoh/livestream.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[保加利亚]Light Channel (480p)",
+      "url": "https://streamer1.streamhost.org/salive/GMIlcbgM/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[波兰]TV Torun HD (1080p)",
+      "url": "http://217.173.176.107:1935/live/tvk.stream/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[波兰]TVT Zgorzelec",
+      "url": "http://gargoyle.tomkow.pl/hls/tvt.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[玻利维亚]ATB (360p) [Not 24/7]",
+      "url": "http://186.121.206.197/live/daniel/index.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[赤道几内亚]Televisión de Guinea Ecuatorial",
+      "url": "http://rtmp.ott.mx1.com/tvge1/tvge1multi.smil/master.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[赤道几内亚]TVGE",
+      "url": "http://rtmp.ott.mx1.com/tvge1/tvge1multi.smil/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[德国]Light Channel (576p)",
+      "url": "http://streamer1.streamhost.org:1935/salive/lctvde/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[俄罗斯联邦]TRK 555",
+      "url": "http://trk555.tv:8888/live",
+      "group": "国外"
+    },
+    {
+      "name": "[俄罗斯联邦]Ветта 24 (Пермь) (576p)",
+      "url": "http://serv24.vintera.tv:8081/vetta/vetta_office/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[俄罗斯联邦]Жар Птица (1080p)",
+      "url": "http://streamer.rtcommufa.ru:1935/ptica/ptica1/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[法国]TV7 Colmar",
+      "url": "http://tv7.hdr-tv.com:1935/live/tv7/livestream/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[芬兰]Taevas TV7 (EST) (720p)",
+      "url": "http://vod.tv7.fi:1935/tv7-ee/tv7-ee.stream_720p/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[芬兰]Taivas TV7",
+      "url": "http://vod.tv7.fi:1935/tv7-fi/tv7-fi.stream_720p/chunklist_w2131949141.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[哥伦比亚]Colosal TV (720p)",
+      "url": "http://tv.ticosmedia.com:1935/COLOSAL/COLOSAL/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[哥斯达黎加]88 Stereo (486p)",
+      "url": "http://k3.usastreams.com/CableLatino/88stereo/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[荷兰]Radio 350 (WEB)",
+      "url": "http://stream.radio350.nl/hls/radio350.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[加纳]Resurrection TV",
+      "url": "http://rtmp.ottdemo.rrsat.com/rrsatrtv1/rrsatrtvmulti.smil/chunklist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[捷克共和国]VCTV",
+      "url": "https://stream.polar.cz/vctv/vctvlive-1/chunklist_w50387221.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[捷克共和国]Východočeská TV (576p)",
+      "url": "https://stream.polar.cz/vctv/vctvlive-1/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[黎巴嫩]CharityTV (1080p)",
+      "url": "http://185.105.4.236:1935/live/ngrp:livestream_all/live.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[罗马尼亚]Est TV (Neamt) (576p)",
+      "url": "http://89.38.8.130:39435",
+      "group": "国外"
+    },
+    {
+      "name": "[罗马尼亚]TV SE (576p)",
+      "url": "http://89.38.8.130:39419",
+      "group": "国外"
+    },
+    {
+      "name": "[罗马尼亚]TVPlus Suceava (576p)",
+      "url": "http://85.186.146.34:8080",
+      "group": "国外"
+    },
+    {
+      "name": "[罗马尼亚]TVSat (576p)",
+      "url": "http://89.38.8.130:39443",
+      "group": "国外"
+    },
+    {
+      "name": "[美国]30A Investment Pitch",
+      "url": "https://www.30a-tv.com/InvPit.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[美国]3News Now (KMTV-TV) (720p)",
+      "url": "https://content.uplynk.com/channel/328d1434fb51476cb6567c74d5b2cc70.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[美国]ABC News",
+      "url": "https://abcnewslive.akamaized.net/amagi_hls_data_roku-host-abc/CDN/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[美国]Christian Youth Channel (CYC)",
+      "url": "http://media.smc-host.com:1935/cycnow.com/cyc2/chunklist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[美国]CSat TV",
+      "url": "http://media.smc-host.com:1935/csat.tv/smil:csat.smil/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[美国]KCWX",
+      "url": "http://65.36.6.216:1935/live/kcwx.smil/chunklist_w1137540697_b350000_sleng.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[美国]Newsy (720p)",
+      "url": "https://content.uplynk.com/channel/4bb4901b934c4e029fd4c1abfc766c37.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[美国]Outdoor HD",
+      "url": "http://ott.watch/stream/E7Q3UVKI5H/211.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[美国]The Retro Channel HD",
+      "url": "https://5fd5567570c0e.streamlock.net/theretrochannel/stream/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[美国]Top Stories by Newsy",
+      "url": "https://content.uplynk.com/channel/33c48f602cfd4474b957eb4ad999caf8.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[美国]UCTV - University of California (720p)",
+      "url": "https://59e8e1c60a2b2.streamlock.net/509/509.stream/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[莫桑比克]Televisão de Moçambique",
+      "url": "http://196.28.226.121:1935/live/smil:Channel1.smil/chunklist_b714000_slpor.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[莫桑比克]TV Mozambique",
+      "url": "http://196.28.226.121:1935/live/smil:Channel1.smil/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[莫桑比克]TVM (480p)",
+      "url": "http://online.tvm.co.mz:1935/live/smil:Channel1.smil/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[莫桑比克]TVM Internacional",
+      "url": "http://196.28.226.121:1935/live/smil:Channel2.smil/chunklist_b714000_slpor.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[墨西哥]Alcarria TV",
+      "url": "http://217.182.77.27/live/alcarriatv-livestream.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[墨西哥]POP TV",
+      "url": "https://5ca3e84a76d30.streamlock.net/gpacifico3/smil:obregon.smil/chunklist_w1489788315_b978000_sleng.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[墨西哥]Teleritmo",
+      "url": "http://mdstrm.com/live-stream-playlist/57b4dc126338448314449d0c.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[墨西哥]TVP",
+      "url": "https://5ca3e84a76d30.streamlock.net/gpacifico4/smil:mazatlan.smil/chunklist_w747018279_b1428000_sleng.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[墨西哥]TVP obregon [Not 24/7]",
+      "url": "https://5ca3e84a76d30.streamlock.net/gpacifico3/obregon.smil/chunklist_w888631267_b1428000_sleng.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[日本]日本购物1",
+      "url": "http://stream1.shopch.jp/HLS/out1/prog_index.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[塞浦路斯]Reload (720p)",
+      "url": "http://web.onair-radio.eu:1935/video/video/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[沙特阿拉伯]Beity",
+      "url": "http://82.212.74.2:8000/live/7312.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[斯洛文尼亚]GTV",
+      "url": "http://91.220.221.60/gtv_hls/gtv_03.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[泰国]News1",
+      "url": "http://news1.live14.com/stream/news1.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[土耳其]Satranç TV",
+      "url": "http://139.162.182.79/live/test/index.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[土库曼斯坦]Altyn Asyr",
+      "url": "http://217.174.225.146/legacyhls/ch001_720/index.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[土库曼斯坦]Miras",
+      "url": "http://217.174.225.146/legacyhls/ch003_720/index.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[土库曼斯坦]Miras",
+      "url": "https://alpha.tv.online.tm/legacyhls/ch003_720/index.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[土库曼斯坦]Turkmen Owazy",
+      "url": "http://217.174.225.146/legacyhls/ch005_400/index.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[土库曼斯坦]Türkmen Owazy",
+      "url": "https://alpha.tv.online.tm/legacyhls/ch005_720/index.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[土库曼斯坦]Türkmenistan Sport",
+      "url": "http://217.174.225.146/hls/ch004_720/index.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[土库曼斯坦]Türkmenistan Sport",
+      "url": "https://alpha.tv.online.tm/legacyhls/ch004_720/index.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[土库曼斯坦]Turkmenistan TV",
+      "url": "http://217.174.225.146/legacyhls/ch007_720/index.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[土库曼斯坦]Türkmenistan TV",
+      "url": "https://alpha.tv.online.tm/hls/ch007_400/index.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[土库曼斯坦]Türkmenistan TV",
+      "url": "https://alpha.tv.online.tm/legacyhls/ch007_720/index.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[土库曼斯坦]Yaslyk",
+      "url": "http://217.174.225.146/legacyhls/ch002_720/index.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[土库曼斯坦]Yaslyk TV",
+      "url": "https://alpha.tv.online.tm/legacyhls/ch002_720/index.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[乌克兰]1+1",
+      "url": "http://spacetv.in/stream/DIPK8H19CP8/172.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[乌克兰]2+2",
+      "url": "http://spacetv.in/stream/DIPK8H19CP8/173.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[乌克兰]Renome",
+      "url": "http://85.238.112.40:8810/hls_sec/online/list-renome.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[乌克兰]Балта ТВ",
+      "url": "http://194.50.51.34/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[乌克兰]Измаил ТВ",
+      "url": "http://cdn10.live-tv.od.ua:8081/izod/izod-abr/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[乌克兰]ТВА Чернівці",
+      "url": "http://hls.cdn.ua/tva.ua_live/livestream/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[西班牙]Alacantí TV",
+      "url": "https://streaming01.gestec-video.com/hls/artequatreAlacanti.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[西班牙]Cadena Elite [Not 24/7]",
+      "url": "https://cloudvideo.servers10.com:8081/8004/index.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[西班牙]Diez TV",
+      "url": "https://streaming.cloud.innovasur.es/mmj/index.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[西班牙]Logos TV (720p)",
+      "url": "https://streamer1.streamhost.org/salive/logosH/master.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[西班牙]Noroeste TV (720p)",
+      "url": "https://cloudvideo.servers10.com:8081/8032/index.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[西班牙]RTV Vida",
+      "url": "https://vidartv2.todostreaming.es/live/radiovida-emisiontvhd.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[西班牙]Trece TV",
+      "url": "https://play.cdn.enetres.net/091DB7AFBD77442B9BA2F141DCC182F5021/021/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[希腊]EGNATIA TV (576p)",
+      "url": "https://video.streams.ovh:1936/egnatiatv/egnatiatv/index.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[希腊]HIGH TV (200p)",
+      "url": "http://live.streams.ovh:1935/hightv/hightv/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[希腊]Samiaki TV (540p)",
+      "url": "http://live.cast-control.eu:1935/samiaki/samiaki/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[希腊]TV Creta",
+      "url": "https://live.streams.ovh/tvcreta/tvcreta/chunklist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[希腊]XPLORE (714p)",
+      "url": "http://web.onair-radio.eu:1935/explorecy/explorecy/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[也门]Alerth Alnabawi",
+      "url": "http://82.212.74.2:8000/live/7307.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[伊朗]Payam Javan TV (720p)",
+      "url": "https://uni01rtmp.tulix.tv/kensecure/pjtv.stream/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[伊朗]PBC Tapesh TV (720p)",
+      "url": "http://iptv.tapesh.tv/tapesh/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[以色列]Musayof (Israel) (240p) [Not 24/7]",
+      "url": "http://wowza.media-line.co.il/Musayof-Live/livestream.sdp/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[意大利]51 Radio TV (480p)",
+      "url": "http://wms.shared.streamshow.it:80/canale51/canale51/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[意大利]Canale 8 (480p)",
+      "url": "http://wms.shared.streamshow.it:80/canale8/canale8/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[意大利]Esperia TV (480p)",
+      "url": "http://wms.shared.streamshow.it/esperiatv/esperiatv/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[意大利]Italia 2 TV (480p)",
+      "url": "http://wms.shared.streamshow.it/italia2/mp4:italia2/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[意大利]Primocanale (1080p)",
+      "url": "https://msh0203.stream.seeweb.it/live/flv:stream2.sdp/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[意大利]Radio 51 Lombardia (480p)",
+      "url": "http://wms.shared.streamshow.it/canale51/canale51/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[意大利]Radio 51 TV (480p)",
+      "url": "http://178.32.140.155/canale51/canale51/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[意大利]Radio Company TV (720p)",
+      "url": "https://5929b138b139d.streamlock.net/CompanyTV/livestream_720p/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[意大利]Radio Iglesias (576p)",
+      "url": "http://wms.shared.streamshow.it/visualradio/mp4:visualradio/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[意大利]Radio Taormina Sicilia (720p)",
+      "url": "https://stream2.xdevel.com/video1s3-7/stream/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[意大利]RTC Telecalabria (576p)",
+      "url": "https://w1.mediastreaming.it/calabriachannel/livestream/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[意大利]RTTR Trento (404p)",
+      "url": "https://5f204aff97bee.streamlock.net/RTTRlive/livestream/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[意大利]Super TV (720p)",
+      "url": "http://wms.shared.streamshow.it/supertv/mp4:supertv/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[意大利]Tele Pavia (720p)",
+      "url": "http://wms.shared.streamshow.it/telepavia/telepavia/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[意大利]Tele Quattro",
+      "url": "http://wms.shared.streamshow.it/telequattro/telequattro/chunklist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[意大利]Telefoggia",
+      "url": "http://wms.shared.streamshow.it/telefoggia/mp4:telefoggia/chunklist_w485752473.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[意大利]telePAVIA (720p)",
+      "url": "http://wms.shared.streamshow.it:1935/telepavia/telepavia/live.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[意大利]TelePavia (720p)",
+      "url": "http://wms.shared.streamshow.it/telepavia/mp4:telepavia/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[意大利]TeleQuattro (480p)",
+      "url": "http://wms.shared.streamshow.it/telequattro/telequattro/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[印度]Sada TV",
+      "url": "http://cdn12.henico.net:8080/live/sadatv/index.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "[越南]QRT",
+      "url": "http://113.161.6.157:8081/hls-live/livepkgr/_definst_/liveevent/livestream.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "ArirangTV HD",
+      "url": "https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/chunklist_b2256000_sleng.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Bloomberg TV",
+      "url": "https://liveproduseast.akamaized.net/us/Channel-USTV-AWS-virginia-1/Source-USTV-1000-1_live.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "BloombergTV HD",
+      "url": "https://liveprodeuwest.akamaized.net/eu1/Channel-EUTVqvs-AWS-ireland-1/Source-EUTVqvs-1000-1_live.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Edge Sport",
+      "url": "https://imgedge.akamaized.net/amagi_hls_data_imgAAA2AA-edgesports/CDN/1920x1080_5628000/index.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "FOX NewsNOW",
+      "url": "http://fox-foxnewsnow-samsungus.amagi.tv/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Nothing Scripted",
+      "url": "https://30a-tv.com/NothingScripted.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "A&E US Eastern Feed",
+      "url": "https://tvpass.org/live/AEEast/hd",
+      "group": "国外"
+    },
+    {
+      "name": "ACC Network",
+      "url": "https://tvpass.org/live/ACCNetwork/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Altitude Sports Denver",
+      "url": "https://tvpass.org/live/altitude-sports-denver/hd",
+      "group": "国外"
+    },
+    {
+      "name": "AMC Eastern Feed",
+      "url": "https://tvpass.org/live/AMCEast/hd",
+      "group": "国外"
+    },
+    {
+      "name": "American Heroes Channel",
+      "url": "https://tvpass.org/live/AmericanHeroesChannel/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Animal Planet US East",
+      "url": "https://tvpass.org/live/AnimalPlanetEast/hd",
+      "group": "国外"
+    },
+    {
+      "name": "BBC America East",
+      "url": "https://tvpass.org/live/BBCAmericaEast/hd",
+      "group": "国外"
+    },
+    {
+      "name": "BBC News North America",
+      "url": "https://tvpass.org/live/BBCWorldNewsNorthAmerica/hd",
+      "group": "国外"
+    },
+    {
+      "name": "BET Eastern Feed",
+      "url": "https://tvpass.org/live/BETEast/hd",
+      "group": "国外"
+    },
+    {
+      "name": "BET Her",
+      "url": "https://tvpass.org/live/BETHerEast/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Big Ten Network",
+      "url": "https://tvpass.org/live/BTN/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Bloomberg TV USA",
+      "url": "https://tvpass.org/live/BloombergTV/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Boomerang",
+      "url": "https://tvpass.org/live/Boomerang/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Bravo USA Eastern Feed",
+      "url": "https://tvpass.org/live/BravoEast/hd",
+      "group": "国外"
+    },
+    {
+      "name": "C-SPAN",
+      "url": "https://tvpass.org/live/CSPAN/hd",
+      "group": "国外"
+    },
+    {
+      "name": "C-SPAN 2",
+      "url": "https://tvpass.org/live/CSPAN2/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Cartoon Network USA Eastern Feed",
+      "url": "https://tvpass.org/live/CartoonNetworkEast/hd",
+      "group": "国外"
+    },
+    {
+      "name": "CBS Sports Network USA",
+      "url": "https://tvpass.org/live/CBSSportsNetworkUSA/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Chicago Sports Network",
+      "url": "https://tvpass.org/live/chicago-sports-network/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Cinemax Eastern Feed",
+      "url": "https://tvpass.org/live/CinemaxEast/hd",
+      "group": "国外"
+    },
+    {
+      "name": "CMT US Eastern Feed",
+      "url": "https://tvpass.org/live/CMTEast/hd",
+      "group": "国外"
+    },
+    {
+      "name": "CNBC USA",
+      "url": "https://tvpass.org/live/CNBC/hd",
+      "group": "国外"
+    },
+    {
+      "name": "CNN US",
+      "url": "https://tvpass.org/live/CNN/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Comedy Central (US) Eastern Feed",
+      "url": "https://tvpass.org/live/ComedyCentralEast/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Crime & Investigation Network USA",
+      "url": "https://tvpass.org/live/CrimePlusInvestigation/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Destination America",
+      "url": "https://tvpass.org/live/DestinationAmerica/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Discovery Channel (US) Eastern Feed",
+      "url": "https://tvpass.org/live/DiscoveryChannelEast/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Discovery Family Channel",
+      "url": "https://tvpass.org/live/DiscoveryFamily/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Discovery Life Channel",
+      "url": "https://tvpass.org/live/DiscoveryLife/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Disney Eastern Feed",
+      "url": "https://tvpass.org/live/DisneyChannelEast/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Disney Junior USA East",
+      "url": "https://tvpass.org/live/DisneyJuniorEast/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Disney XD USA Eastern Feed",
+      "url": "https://tvpass.org/live/DisneyXDEast/hd",
+      "group": "国外"
+    },
+    {
+      "name": "E! Entertainment USA Eastern Feed",
+      "url": "https://tvpass.org/live/EEast/hd",
+      "group": "国外"
+    },
+    {
+      "name": "ESPN",
+      "url": "https://tvpass.org/live/ESPN/hd",
+      "group": "国外"
+    },
+    {
+      "name": "ESPN Deportes",
+      "url": "https://tvpass.org/live/espn-deportes/hd",
+      "group": "国外"
+    },
+    {
+      "name": "ESPN News",
+      "url": "https://tvpass.org/live/ESPNews/hd",
+      "group": "国外"
+    },
+    {
+      "name": "ESPN U",
+      "url": "https://tvpass.org/live/ESPNU/hd",
+      "group": "国外"
+    },
+    {
+      "name": "ESPN2",
+      "url": "https://tvpass.org/live/ESPN2/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Fanduel Sports Indiana",
+      "url": "https://tvpass.org/live/fanduel-sports-indiana/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Fanduel Sports Network Detroit",
+      "url": "https://tvpass.org/live/fanduel-sports-network-detroit-hd/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Fanduel Sports Network Florida",
+      "url": "https://tvpass.org/live/fanduel-sports-network-florida/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Fanduel Sports Network Great Lakes",
+      "url": "https://tvpass.org/live/fanduel-sports-network-great-lakes/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Fanduel Sports Network North",
+      "url": "https://tvpass.org/live/fanduel-sports-network-north/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Fanduel Sports Network Ohio Cleveland",
+      "url": "https://tvpass.org/live/fanduel-sports-network-ohio-cleveland/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Fanduel Sports Network Oklahoma",
+      "url": "https://tvpass.org/live/fanduel-sports-network-oklahoma/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Fanduel Sports Network San Diego",
+      "url": "https://tvpass.org/live/fanduel-sports-network-san-diego/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Fanduel Sports Network Socal",
+      "url": "https://tvpass.org/live/fanduel-sports-network-socal/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Fanduel Sports Network South Carolinas",
+      "url": "https://tvpass.org/live/fanduel-sports-network-south-carolinas/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Fanduel Sports Network South Tennessee",
+      "url": "https://tvpass.org/live/fanduel-sports-network-south-tennessee-usa/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Fanduel Sports Network West",
+      "url": "https://tvpass.org/live/fanduel-sports-network-west/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Fanduel Sports Network Wisconsin",
+      "url": "https://tvpass.org/live/fanduel-sports-network-wisconsin/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Fanduel Sports Southeast Georgia",
+      "url": "https://tvpass.org/live/fanduel-sports-southeast-georgia/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Fanduel Sports Southeast North Carolina",
+      "url": "https://tvpass.org/live/fanduel-sports-southeast-north-carolina/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Fanduel Sports Southeast South Carolina",
+      "url": "https://tvpass.org/live/fanduel-sports-southeast-south-carolina/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Fanduel Sports Southeast Tennessee Nashville",
+      "url": "https://tvpass.org/live/fanduel-sports-southeast-tennessee-nashville/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Fanduel Sports Sun",
+      "url": "https://tvpass.org/live/fanduel-sports-sun/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Fanduel Sports Tennessee East",
+      "url": "https://tvpass.org/live/fanduel-sports-tennessee-east/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Food Network USA Eastern Feed",
+      "url": "https://tvpass.org/live/FoodNetworkEast/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Fox Business",
+      "url": "https://tvpass.org/live/FoxBusiness/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Fox News",
+      "url": "https://tvpass.org/live/FoxNewsChannel/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Fox Sports 1",
+      "url": "https://tvpass.org/live/FoxSports1/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Fox Sports 2",
+      "url": "https://tvpass.org/live/FoxSports2/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Freeform East Feed",
+      "url": "https://tvpass.org/live/FreeformEast/hd",
+      "group": "国外"
+    },
+    {
+      "name": "FUSE TV Eastern feed",
+      "url": "https://tvpass.org/live/FuseEast/hd",
+      "group": "国外"
+    },
+    {
+      "name": "FX Movie Channel",
+      "url": "https://tvpass.org/live/FXMovieChannel/hd",
+      "group": "国外"
+    },
+    {
+      "name": "FX Networks East Coast",
+      "url": "https://tvpass.org/live/FXEast/hd",
+      "group": "国外"
+    },
+    {
+      "name": "FXX USA Eastern",
+      "url": "https://tvpass.org/live/FXXEast/hd",
+      "group": "国外"
+    },
+    {
+      "name": "FYI USA Eastern",
+      "url": "https://tvpass.org/live/FYIEast/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Game Show Network East",
+      "url": "https://tvpass.org/live/game-show-network-east/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Golf Channel USA",
+      "url": "https://tvpass.org/live/GolfChannel/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Hallmark Eastern Feed",
+      "url": "https://tvpass.org/live/HallmarkChannelEast/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Hallmark Family",
+      "url": "https://tvpass.org/live/HallmarkDrama/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Hallmark Mystery Eastern",
+      "url": "https://tvpass.org/live/HallmarkMoviesMysteriesEast/hd",
+      "group": "国外"
+    },
+    {
+      "name": "HBO Eastern Feed",
+      "url": "https://tvpass.org/live/HBOEast/hd",
+      "group": "国外"
+    },
+    {
+      "name": "HBO 2 Eastern Feed",
+      "url": "https://tvpass.org/live/HBO2East/hd",
+      "group": "国外"
+    },
+    {
+      "name": "HBO Comedy East",
+      "url": "https://tvpass.org/live/HBOComedyEast/hd",
+      "group": "国外"
+    },
+    {
+      "name": "HBO Family Eastern Feed",
+      "url": "https://tvpass.org/live/HBOFamilyEast/hd",
+      "group": "国外"
+    },
+    {
+      "name": "HBO Signature (HBO 3) Eastern",
+      "url": "https://tvpass.org/live/HBOSignatureEast/hd",
+      "group": "国外"
+    },
+    {
+      "name": "HBO Zone East",
+      "url": "https://tvpass.org/live/HBOZoneEast/hd",
+      "group": "国外"
+    },
+    {
+      "name": "HGTV USA Eastern Feed",
+      "url": "https://tvpass.org/live/HGTVEast/hd",
+      "group": "国外"
+    },
+    {
+      "name": "History Channel US Eastern Feed",
+      "url": "https://tvpass.org/live/HistoryEast/hd",
+      "group": "国外"
+    },
+    {
+      "name": "HLN",
+      "url": "https://tvpass.org/live/HLN/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Independent Film Channel US",
+      "url": "https://tvpass.org/live/IFCEast/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Investigation Discovery USA Eastern",
+      "url": "https://tvpass.org/live/InvestigationDiscoveryEast/hd",
+      "group": "国外"
+    },
+    {
+      "name": "ION Eastern Feed",
+      "url": "https://tvpass.org/live/IONTVEast/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Lifetime Movies East",
+      "url": "https://tvpass.org/live/LifetimeMoviesEast/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Lifetime Network US Eastern Feed",
+      "url": "https://tvpass.org/live/LifetimeEast/hd",
+      "group": "国外"
+    },
+    {
+      "name": "LOGO East",
+      "url": "https://tvpass.org/live/LogoEast/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Marquee Sports Network",
+      "url": "https://tvpass.org/live/marquee-sports-network/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Midatlantic Sports Network",
+      "url": "https://tvpass.org/live/midatlantic-sports-network/hd",
+      "group": "国外"
+    },
+    {
+      "name": "MLB Network",
+      "url": "https://tvpass.org/live/MLBNetwork/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Monumental Sports Network",
+      "url": "https://tvpass.org/live/monumental-sports-network/hd",
+      "group": "国外"
+    },
+    {
+      "name": "MoreMax Eastern",
+      "url": "https://tvpass.org/live/MoreMaxEast/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Motor Trend",
+      "url": "https://tvpass.org/live/Motortrend/hd",
+      "group": "国外"
+    },
+    {
+      "name": "MovieMax (Max 6) East",
+      "url": "https://tvpass.org/live/MovieMaxEast/hd",
+      "group": "国外"
+    },
+    {
+      "name": "MSG Madison Square Gardens",
+      "url": "https://tvpass.org/live/msg-madison-square-gardens/hd",
+      "group": "国外"
+    },
+    {
+      "name": "MSG Plus",
+      "url": "https://tvpass.org/live/msg-plus/hd",
+      "group": "国外"
+    },
+    {
+      "name": "MSNBC USA",
+      "url": "https://tvpass.org/live/MSNBC/hd",
+      "group": "国外"
+    },
+    {
+      "name": "MTV 2 East",
+      "url": "https://tvpass.org/live/mtv-2-east/hd",
+      "group": "国外"
+    },
+    {
+      "name": "MTV USA Eastern Feed",
+      "url": "https://tvpass.org/live/MTVEast/hd",
+      "group": "国外"
+    },
+    {
+      "name": "National Geographic US Eastern",
+      "url": "https://tvpass.org/live/NationalGeographicEast/hd",
+      "group": "国外"
+    },
+    {
+      "name": "National Geographic Wild",
+      "url": "https://tvpass.org/live/NationalGeographicWildEast/hd",
+      "group": "国外"
+    },
+    {
+      "name": "NBA TV USA",
+      "url": "https://tvpass.org/live/NBATV/hd",
+      "group": "国外"
+    },
+    {
+      "name": "NBC (KNBC) Los Angeles",
+      "url": "https://tvpass.org/live/nbc-knbc-los-angeles-ca/hd",
+      "group": "国外"
+    },
+    {
+      "name": "NY",
+      "url": "https://tvpass.org/live/WNBCDT1/hd",
+      "group": "国外"
+    },
+    {
+      "name": "NBC Sports Bay Area",
+      "url": "https://tvpass.org/live/nbc-sports-bay-area/hd",
+      "group": "国外"
+    },
+    {
+      "name": "NBC Sports Boston",
+      "url": "https://tvpass.org/live/nbc-sports-boston/hd",
+      "group": "国外"
+    },
+    {
+      "name": "NBC Sports California",
+      "url": "https://tvpass.org/live/nbc-sports-california/hd",
+      "group": "国外"
+    },
+    {
+      "name": "NBC Sports Philadelphia",
+      "url": "https://tvpass.org/live/nbc-sports-philadelphia/hd",
+      "group": "国外"
+    },
+    {
+      "name": "New England Sports Network",
+      "url": "https://tvpass.org/live/new-england-sports-network/hd",
+      "group": "国外"
+    },
+    {
+      "name": "NewsMax TV",
+      "url": "https://tvpass.org/live/NewsmaxTV/hd",
+      "group": "国外"
+    },
+    {
+      "name": "NFL Network",
+      "url": "https://tvpass.org/live/NFLNetwork/hd",
+      "group": "国外"
+    },
+    {
+      "name": "NFL RedZone",
+      "url": "https://tvpass.org/live/NFLRedZone/hd",
+      "group": "国外"
+    },
+    {
+      "name": "NHL Network USA",
+      "url": "https://tvpass.org/live/NHLNetwork/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Nick Jr. East",
+      "url": "https://tvpass.org/live/NickJrEast/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Nickelodeon USA East Feed",
+      "url": "https://tvpass.org/live/NickelodeonEast/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Nicktoons East",
+      "url": "https://tvpass.org/live/NicktoonsEast/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Oprah Winfrey Network USA Eastern",
+      "url": "https://tvpass.org/live/OWNEast/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Outdoor Channel US",
+      "url": "https://tvpass.org/live/OutdoorChannel/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Oxygen Eastern Feed",
+      "url": "https://tvpass.org/live/OxygenEast/hd",
+      "group": "国外"
+    },
+    {
+      "name": "ReelzChannel",
+      "url": "https://tvpass.org/live/Reelz/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Science",
+      "url": "https://tvpass.org/live/Science/hd",
+      "group": "国外"
+    },
+    {
+      "name": "SEC Network",
+      "url": "https://tvpass.org/live/SECN/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Showtime Eastern Feed",
+      "url": "https://tvpass.org/live/ShowtimeEast/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Showtime 2 Eastern",
+      "url": "https://tvpass.org/live/Showtime2East/hd",
+      "group": "国外"
+    },
+    {
+      "name": "SNY Sportsnet New York Comcast",
+      "url": "https://tvpass.org/live/sny-sportsnet-new-york-comcast/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Space City Home Network",
+      "url": "https://tvpass.org/live/space-city-home-network/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Spectrum SportsNet LA",
+      "url": "https://tvpass.org/live/spectrum-sportsnet-la/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Spectrum Sportsnet Lakers",
+      "url": "https://tvpass.org/live/spectrum-sportsnet/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Sportsnet (East)",
+      "url": "https://tvpass.org/live/sportsnet-east/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Sportsnet 360",
+      "url": "https://tvpass.org/live/sportsnet-360/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Sportsnet One",
+      "url": "https://tvpass.org/live/sportsnet-one/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Sportsnet Ontario",
+      "url": "https://tvpass.org/live/sportsnet-ontario/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Sportsnet Pacific",
+      "url": "https://tvpass.org/live/sportsnet-pacific/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Sportsnet Pittsburgh",
+      "url": "https://tvpass.org/live/sportsnet-pittsburgh/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Sportsnet West",
+      "url": "https://tvpass.org/live/sportsnet-west/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Starz Eastern",
+      "url": "https://tvpass.org/live/StarzEast/hd",
+      "group": "国外"
+    },
+    {
+      "name": "SundanceTV USA East",
+      "url": "https://tvpass.org/live/SundanceTVEast/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Syfy Eastern Feed",
+      "url": "https://tvpass.org/live/SyfyEast/hd",
+      "group": "国外"
+    },
+    {
+      "name": "TBS East",
+      "url": "https://tvpass.org/live/TBSEast/hd",
+      "group": "国外"
+    },
+    {
+      "name": "TeenNick Eastern",
+      "url": "https://tvpass.org/live/TeenNickEast/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Telemundo Eastern Feed",
+      "url": "https://tvpass.org/live/TelemundoEast/hd",
+      "group": "国外"
+    },
+    {
+      "name": "The Cooking Channel",
+      "url": "https://tvpass.org/live/CookingChannel/hd",
+      "group": "国外"
+    },
+    {
+      "name": "The Tennis Channel",
+      "url": "https://tvpass.org/live/TennisChannel/hd",
+      "group": "国外"
+    },
+    {
+      "name": "The Weather Channel",
+      "url": "https://tvpass.org/live/TheWeatherChannel/hd",
+      "group": "国外"
+    },
+    {
+      "name": "TLC USA Eastern",
+      "url": "https://tvpass.org/live/TLCEast/hd",
+      "group": "国外"
+    },
+    {
+      "name": "TMC (US) Eastern Feed",
+      "url": "https://tvpass.org/live/TheMovieChannelEast/hd",
+      "group": "国外"
+    },
+    {
+      "name": "TNT Eastern Feed",
+      "url": "https://tvpass.org/live/TNTEast/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Travel US East",
+      "url": "https://tvpass.org/live/TravelChannelEast/hd",
+      "group": "国外"
+    },
+    {
+      "name": "truTV USA Eastern",
+      "url": "https://tvpass.org/live/truTVEast/hd",
+      "group": "国外"
+    },
+    {
+      "name": "TSN1",
+      "url": "https://tvpass.org/live/tsn1/hd",
+      "group": "国外"
+    },
+    {
+      "name": "TSN2",
+      "url": "https://tvpass.org/live/tsn2/hd",
+      "group": "国外"
+    },
+    {
+      "name": "TSN3",
+      "url": "https://tvpass.org/live/tsn3/hd",
+      "group": "国外"
+    },
+    {
+      "name": "TSN4",
+      "url": "https://tvpass.org/live/tsn4/hd",
+      "group": "国外"
+    },
+    {
+      "name": "TSN5",
+      "url": "https://tvpass.org/live/tsn5/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Turner Classic Movies USA",
+      "url": "https://tvpass.org/live/TCMEast/hd",
+      "group": "国外"
+    },
+    {
+      "name": "TV Land Eastern",
+      "url": "https://tvpass.org/live/tv-land-eastern/hd",
+      "group": "国外"
+    },
+    {
+      "name": "TV One",
+      "url": "https://tvpass.org/live/TVOne/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Universal Kids",
+      "url": "https://tvpass.org/live/UniversalKidsEast/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Univision Eastern Feed",
+      "url": "https://tvpass.org/live/UnivisionEast/hd",
+      "group": "国外"
+    },
+    {
+      "name": "USA Network East Feed",
+      "url": "https://tvpass.org/live/USANetworkEast/hd",
+      "group": "国外"
+    },
+    {
+      "name": "VH1 Eastern Feed",
+      "url": "https://tvpass.org/live/VH1East/hd",
+      "group": "国外"
+    },
+    {
+      "name": "VICE",
+      "url": "https://tvpass.org/live/VICETV/hd",
+      "group": "国外"
+    },
+    {
+      "name": "WE (Women's Entertainment) Eastern",
+      "url": "https://tvpass.org/live/WeTVEast/hd",
+      "group": "国外"
+    },
+    {
+      "name": "Yes Network",
+      "url": "https://tvpass.org/live/yes-network/hd",
+      "group": "国外"
+    }
+  ]
+}
