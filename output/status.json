@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 21:15:29",
+  "updated_at": "2026-12-12 21:22:55",
   "ok": 13,
   "total": 13,
   "sites": 895,
@@ -68,14 +68,14 @@
     {
       "id": "ysc-multi",
       "name": "影视多仓(ysc)",
-      "status": "ok",
+      "status": "cached",
       "kind": "multi",
       "sites": 0,
       "channels": 0,
-      "bytes": 1493,
+      "bytes": 0,
       "url_used": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/多仓订阅.json",
-      "attempts": 1,
-      "error": ""
+      "attempts": 3,
+      "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>"
     },
     {
       "id": "xhztv-4k",

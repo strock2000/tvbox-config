@@ -802,6 +802,25 @@ def main() -> int:
         win_cfg["flags"] = merged["flags"]
     outputs[OUT_DIR / "windows.json"] = dump_json(win_cfg)
 
+    # TVBox Desktop v5 专用：它把 type 1 当成 JAR，把 type 3 当成未知，
+    # 因此把 CMS 接口映射成 type 0、远程 JS 映射成 type 4。
+    desktop_sites = []
+    for site in win_sites:
+        item = dict(site)
+        api = str(item.get("api") or "").lower()
+        if item.get("type") in (0, 1, 2):
+            item["type"] = 0
+        elif item.get("type") == 3 and ".js" in api:
+            item["type"] = 4
+        item.pop("jar", None)
+        desktop_sites.append(item)
+    desktop_cfg: dict = {"sites": desktop_sites}
+    if merged.get("lives"):
+        desktop_cfg["lives"] = merged["lives"]
+    if merged.get("parses"):
+        desktop_cfg["parses"] = merged["parses"]
+    outputs[OUT_DIR / "desktop.json"] = dump_json(desktop_cfg)
+
     # 通用播放器（iPad / Kodi / VLC）用的直播列表
     if merged.get("lives"):
         outputs[OUT_DIR / "live.m3u"] = to_m3u(merged["lives"])

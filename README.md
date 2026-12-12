@@ -38,6 +38,7 @@
 │   ├── aggregate.json             # 所有源 sites/lives 合并成一个
 │   ├── subscription.json          # 多仓订阅，App 内可切换各源
 │   ├── windows.json               # Windows 客户端专用（剔除 JAR/Python 爬虫）
+│   ├── desktop.json               # TVBox Desktop v5 专用（类型映射为 0/4）
 │   ├── live.m3u                   # 通用播放器用（iPad / Kodi / VLC）
 │   ├── live-alive.m3u             # 只含存活频道的 m3u
 │   ├── live-alive.json            # 存活检测后的配置（probe_live.py 生成）
@@ -110,7 +111,7 @@ TVBox / 影视仓 一般每次启动都会重新拉取配置地址，所以仓�
   - 探测步骤失败不影响聚合结果发布（`continue-on-error`）
 
 <!-- STATUS_START -->
-> 🔄 最近更新：2026-12-12 21:15:29（北京时间） · 成功 **13/13** 个源
+> 🔄 最近更新：2026-12-12 21:22:55（北京时间） · 成功 **13/13** 个源
 
 | 配置源 | 状态 | 数量 | 说明 |
 | --- | --- | --- | --- |
@@ -119,7 +120,7 @@ TVBox / 影视仓 一般每次启动都会重新拉取配置地址，所以仓�
 | 国外电视台 | ✅ ok | 703 频道 |  |
 | 港澳台 | ✅ ok | 149 频道 |  |
 | 移动IPv6源 | ✅ ok | 47 频道 |  |
-| 影视多仓(ysc) | ✅ ok | — |  |
+| 影视多仓(ysc) | 📦 cached | — | 本次未抓到，沿用上次结果 |
 | 4K小盒子 | ✅ ok | 53 |  |
 | 凤凰卫视 | ✅ ok | 6 频道 |  |
 | 肥猫单仓 | ✅ ok | 40 |  |
