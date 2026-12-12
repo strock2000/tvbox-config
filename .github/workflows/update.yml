@@ -1,0 +1,59 @@
+name: Auto Update TVBox Configs
+
+# 触发方式：
+#  1. 定时：每天 02:00 / 14:00 UTC（北京时间 10:00 / 22:00）
+#  2. 手动：仓库 Actions 页 → Run workflow
+#  3. 改动 config/ 或 scripts/ 时自动跑一次
+on:
+  schedule:
+    - cron: "0 2,14 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "config/**"
+      - "scripts/**"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tvbox-config-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Update configs
+        run: |
+          python scripts/update.py \
+            --repo "${{ github.repository }}" \
+            --branch "${{ github.ref_name }}"
+
+      - name: Commit & push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A output README.md
+          if git diff --cached --quiet; then
+            echo "no changes"
+            exit 0
+          fi
+          git commit -m "chore: auto update $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          git push
+
+      # 提交之后再判定，这样「全挂」的红表也能被记录下来
+      - name: Check source health
+        run: python scripts/check_status.py

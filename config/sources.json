@@ -1,0 +1,17 @@
+[
+  {
+    "id": "example-a",
+    "name": "示例源 A（请替换）",
+    "urls": [
+      "https://example.com/your-config.json",
+      "https://example.com/your-config-backup.json"
+    ]
+  },
+  {
+    "id": "example-b",
+    "name": "示例源 B（多仓订阅，请替换）",
+    "urls": [
+      "https://example.com/multi-repo-subscription.json"
+    ]
+  }
+]
