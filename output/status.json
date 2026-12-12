@@ -1,0 +1,31 @@
+{
+  "updated_at": "2026-12-12 19:05:55",
+  "ok": 0,
+  "total": 2,
+  "sites": 0,
+  "sources": [
+    {
+      "id": "example-a",
+      "name": "示例源 A（请替换）",
+      "status": "failed",
+      "kind": "",
+      "sites": 0,
+      "bytes": 0,
+      "url_used": "https://example.com/your-config-backup.json",
+      "attempts": 2,
+      "error": "HTTP 404"
+    },
+    {
+      "id": "example-b",
+      "name": "示例源 B（多仓订阅，请替换）",
+      "status": "failed",
+      "kind": "",
+      "sites": 0,
+      "bytes": 0,
+      "url_used": "https://example.com/multi-repo-subscription.json",
+      "attempts": 1,
+      "error": "HTTP 404"
+    }
+  ],
+  "warnings": []
+}
