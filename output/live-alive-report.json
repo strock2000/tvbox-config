@@ -1,8 +1,8 @@
 {
   "input": "output/aggregate.json",
   "total": 3596,
-  "alive": 1533,
-  "dead": 2063,
+  "alive": 1523,
+  "dead": 2073,
   "groups": {
     "广东": {
       "total": 58,
@@ -10,15 +10,15 @@
     },
     "国内": {
       "total": 1353,
-      "alive": 603
+      "alive": 591
     },
     "国外": {
       "total": 702,
-      "alive": 403
+      "alive": 404
     },
     "港澳台": {
       "total": 145,
-      "alive": 103
+      "alive": 102
     },
     "移动": {
       "total": 36,
@@ -42,15 +42,15 @@
     },
     "📡卫视频道": {
       "total": 162,
-      "alive": 137
+      "alive": 139
     },
     "☘️广东频道": {
       "total": 52,
-      "alive": 14
+      "alive": 13
     },
     "☘️浙江频道": {
       "total": 110,
-      "alive": 25
+      "alive": 24
     },
     "☘️北京频道": {
       "total": 18,
@@ -58,7 +58,7 @@
     },
     "☘️上海频道": {
       "total": 47,
-      "alive": 5
+      "alive": 6
     },
     "☘️重庆频道": {
       "total": 3,
@@ -138,7 +138,7 @@
     },
     "☘️吉林频道": {
       "total": 2,
-      "alive": 0
+      "alive": 1
     },
     "☘️内蒙古频道": {
       "total": 2,

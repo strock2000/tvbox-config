@@ -10886,18 +10886,8 @@
       "group": "国内"
     },
     {
-      "name": "黑龙江鹤岗新闻综合",
-      "url": "http://live.hznet.tv:1935/live/live2/500K/tzwj_video.m3u8",
-      "group": "国内"
-    },
-    {
       "name": "黑龙江七台河新闻综合",
       "url": "http://live.qthnews.org.cn:1935/live/live1/800k/tzwj_video.m3u8",
-      "group": "国内"
-    },
-    {
-      "name": "湖北荆门公共频道",
-      "url": "http://stream.jmtv.com.cn/ngpd/sd/live.m3u8",
       "group": "国内"
     },
     {
@@ -11281,6 +11271,11 @@
       "group": "国内"
     },
     {
+      "name": "江苏武进生活",
+      "url": "http://live.wjyanghu.com/live/CH2.m3u8",
+      "group": "国内"
+    },
+    {
       "name": "江苏武进生活频道",
       "url": "https://live.wjyanghu.com/live/CH2.m3u8?zjiangsd",
       "group": "国内"
@@ -11328,6 +11323,11 @@
     {
       "name": "江苏镇江社会民生",
       "url": "http://zjtv-wshls.homecdn.com/live/2aa16.m3u8",
+      "group": "国内"
+    },
+    {
+      "name": "江苏镇江新闻综合",
+      "url": "http://cm-wshls.homecdn.com/live/2aa50.m3u8",
       "group": "国内"
     },
     {
@@ -11458,16 +11458,6 @@
     {
       "name": "内蒙古兴安盟新闻综合",
       "url": "http://play1-qk.nmtv.cn/live/1735546886977046.m3u8",
-      "group": "国内"
-    },
-    {
-      "name": "山东菏泽经济生活",
-      "url": "http://live.hznet.tv:1935/live/live2/500K/tzwj_video.m3u8?shandd",
-      "group": "国内"
-    },
-    {
-      "name": "山东菏泽新闻综合频道",
-      "url": "http://live.hznet.tv:1935/live/live1/500K/tzwj_video.m3u8",
       "group": "国内"
     },
     {
@@ -11648,11 +11638,6 @@
     {
       "name": "天津津南一套",
       "url": "http://play.jinnantv.top/live/JNTV1.m3u8?ztianjd",
-      "group": "国内"
-    },
-    {
-      "name": "武进生活",
-      "url": "https://live.wjyanghu.com/live/CH2.m3u8",
       "group": "国内"
     },
     {
@@ -12076,8 +12061,8 @@
       "group": "国内"
     },
     {
-      "name": "重庆合川综合",
-      "url": "https://yypull.cbg.cn/applive/hechuantv1/playlist.m3u8",
+      "name": "重庆精彩导视",
+      "url": "http://zbxclive.cbg.cn:1935/app_2/ls_105.stream/playlist.m3u8",
       "group": "国内"
     },
     {
@@ -12301,16 +12286,6 @@
       "group": "国内"
     },
     {
-      "name": "江苏南京新闻综合",
-      "url": "http://nklive.nbs.cn/hls/d511bc9d-a694-4453-b3a2-4fc842cc97a1/index.m3u8",
-      "group": "国内"
-    },
-    {
-      "name": "江苏南京少儿",
-      "url": "http://nklive.nbs.cn/hls/e0981f3f-1a20-4a59-b8d1-17feb83a4610/index.m3u8",
-      "group": "国内"
-    },
-    {
       "name": "黑龙江哈尔滨新闻综合",
       "url": "https://stream.hrbtv.net/xwzh/sd/live.m3u8",
       "group": "国内"
@@ -12516,11 +12491,6 @@
       "group": "国内"
     },
     {
-      "name": "南京教科",
-      "url": "http://nklive.nbs.cn/hls/75b3c462-b831-4de7-a34b-5d3221db2069/index.m3u8",
-      "group": "国内"
-    },
-    {
       "name": "南宁都市生活",
       "url": "http://615bbf179ba53515dccad7b1da5d1ad9.livehwc3.cn/hls.nntv.cn/nnlive/WLSH_24.m3u8?sub_m3u8=true&edge_slice=true&user_session_id=2598844eaee8a4265e706fc14b3fc11d",
       "group": "国内"
@@ -12553,11 +12523,6 @@
     {
       "name": "安顺新闻",
       "url": "http://hplayer1.juyun.tv/camera/154379194.m3u8",
-      "group": "国内"
-    },
-    {
-      "name": "定襄综合",
-      "url": "http://lbyzztfe.live.sxmty.com/live/hls/645ff4c60e0a49f0a203abbd73dd8be9/0720e665f10f48e98c9639f4f492fb4a-1.m3u8?zshanxd",
       "group": "国内"
     },
     {
@@ -12698,21 +12663,6 @@
     {
       "name": "海宁新闻综合",
       "url": "https://p2hs.vzan.com/slowlive/317913155078575177/live.m3u8",
-      "group": "国内"
-    },
-    {
-      "name": "湖州公共民生",
-      "url": "http://hzcm-live.media.hugd.com/1e6b554b9ab74513958c0e1ffe664d22/9acaa7634309494cb29a85eb12136607.m3u8?auth_key=2272900830-9a2389b8bf4e49d580d4ad807423d326-0-ea78a5c7a678c436263582d368f5009e",
-      "group": "国内"
-    },
-    {
-      "name": "湖州文化娱乐",
-      "url": "http://hzcm-live.media.hugd.com/613c47f0ab0d4eaa98b21378d0db6ded/0051d31c9dd543a7825eea4e49675b2a.m3u8?auth_key=2277598059-0a5ebfa1c0dc4671b42a60810fc37039-0-fa625b7d1feab612062453c12e3c8887",
-      "group": "国内"
-    },
-    {
-      "name": "湖州新闻综合",
-      "url": "http://hzcm-live.media.hugd.com/3f5fa7d64c7c46a38c6bd8ad35e836cc/65128273761b4731ae53729ea6dcf932.m3u8?auth_key=2277598215-9d21c15111244bea8d298c361d31a72e-0-d031198f58d44b0e91ba2e3f3b188865",
       "group": "国内"
     },
     {
@@ -13061,11 +13011,6 @@
       "group": "国内"
     },
     {
-      "name": "江苏靖江新闻综合",
-      "url": "http://visit.jjbctv.com:1935/live/xwzhmb/playlist.m3u8?zjiangsd",
-      "group": "国内"
-    },
-    {
       "name": "四川德格综合频道",
       "url": "http://dgfile.ganzitv.com:80/nmip-media/channellive/channel101955/playlist.m3u8",
       "group": "国内"
@@ -13131,16 +13076,6 @@
       "group": "国内"
     },
     {
-      "name": "山西古县综合",
-      "url": "https://l2fpdktp.live.sxmty.com:443/live/hls/e4c3b363cc4549788e2d983f403e07db/d99ce1eb686e41b9afc888110bd95aa7.m3u8",
-      "group": "国内"
-    },
-    {
-      "name": "山西古县综合",
-      "url": "https://l2fpdktp.live.sxmty.com/live/hls/e4c3b363cc4549788e2d983f403e07db/d99ce1eb686e41b9afc888110bd95aa7.m3u8?zshanxd",
-      "group": "国内"
-    },
-    {
       "name": "山西闻喜综合频道",
       "url": "https://www.wxhcgbds.com:8081/channelTv/WXTV_1.flv",
       "group": "国内"
@@ -13148,6 +13083,11 @@
     {
       "name": "山西阳曲综合",
       "url": "https://83awgyp5.live.sxmty.com/live/hls/6f6f4b36f9bd42628b718b595ba507ed/724b7e8907a8414d873eb2a2f69bfa18.m3u8?zshanxd",
+      "group": "国内"
+    },
+    {
+      "name": "山西平遥新闻综合",
+      "url": "https://tntgjhjb.live.sxmty.com/live/hls/3a4585ac11ec4e1bb07b419101b370c3/baf63e2b313440c2a25d7859f9b73b05-1.m3u8?zshanxd",
       "group": "国内"
     },
     {
@@ -13901,11 +13841,6 @@
       "group": "国外"
     },
     {
-      "name": "Дом кино Премиум",
-      "url": "http://msk3.peers.tv/streaming/dom_kino_premium/16/gvh1w/playlist.m3u8",
-      "group": "国外"
-    },
-    {
       "name": "Евразия (Орск)",
       "url": "http://infochhdcdn.trkeurasia.ru/orsk-infochhd/infochhd/playlist.m3u8",
       "group": "国外"
@@ -14106,11 +14041,6 @@
       "group": "国外"
     },
     {
-      "name": "СК1",
-      "url": "http://cdn10.live-tv.od.ua:8081/sk1zt/sk1zt720p/playlist.m3u8",
-      "group": "国外"
-    },
-    {
       "name": "Союз",
       "url": "http://hls-tvsoyuz.cdnvideo.ru/tvsoyuz/soyuz/playlist.m3u8",
       "group": "国外"
@@ -14158,6 +14088,16 @@
     {
       "name": "Хузур ТВ",
       "url": "https://hls-mycdn08724960135.cdnvideo.ru/mycdn08724960135/stream1/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Шансон ТВ (512p)",
+      "url": "http://hls.shansontv.cdnvideo.ru/shansontv/shansontv.sdp/playlist.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "Шансон ТВ",
+      "url": "https://hls-shansontv.cdnvideo.ru/shansontv/smil:shansontv.smil/playlist.m3u8",
       "group": "国外"
     },
     {
@@ -14343,6 +14283,11 @@
     {
       "name": "俄罗斯Astrakhan 24 (Opt-2)",
       "url": "http://streaming.astrakhan.ru/astrakhan24/index.m3u8",
+      "group": "国外"
+    },
+    {
+      "name": "俄罗斯Shanson TV (Opt-1)",
+      "url": "http://hls.shansontv.cdnvideo.ru/shansontv/smil:shansontv.smil/playlist.m3u8",
       "group": "国外"
     },
     {
@@ -14566,6 +14511,11 @@
       "group": "国外"
     },
     {
+      "name": "墨西哥 TELERITMO",
+      "url": "http://mdstrm.com/live-stream-playlist/57b4dc126338448314449d0c.m3u8?tecnotv.info?.m3u",
+      "group": "国外"
+    },
+    {
       "name": "彭博财经(美)Bloomberg TV",
       "url": "http://liveproduseast.akamaized.net/us/Channel-USTV-AWS-virginia-1/Source-USTV-1000-1_live.m3u8",
       "group": "国外"
@@ -14658,11 +14608,6 @@
     {
       "name": "伊拉克 Dijlah",
       "url": "http://91.134.145.75:10001/Dijlah/index.m3u8",
-      "group": "国外"
-    },
-    {
-      "name": "伊朗 Payam Javan TV",
-      "url": "https://uni01rtmp.tulix.tv/kensecure/pjtv.stream/chunklist_w1355976606.m3u8",
       "group": "国外"
     },
     {
@@ -14916,6 +14861,11 @@
       "group": "国外"
     },
     {
+      "name": "[墨西哥]Teleritmo",
+      "url": "http://mdstrm.com/live-stream-playlist/57b4dc126338448314449d0c.m3u8",
+      "group": "国外"
+    },
+    {
       "name": "[墨西哥]TVP",
       "url": "https://5ca3e84a76d30.streamlock.net/gpacifico4/smil:mazatlan.smil/chunklist_w747018279_b1428000_sleng.m3u8",
       "group": "国外"
@@ -15048,11 +14998,6 @@
     {
       "name": "[西班牙]Trece TV",
       "url": "https://play.cdn.enetres.net/091DB7AFBD77442B9BA2F141DCC182F5021/021/playlist.m3u8",
-      "group": "国外"
-    },
-    {
-      "name": "[希腊]EGNATIA TV (576p)",
-      "url": "https://video.streams.ovh:1936/egnatiatv/egnatiatv/index.m3u8",
       "group": "国外"
     },
     {
@@ -15641,11 +15586,6 @@
       "group": "港澳台"
     },
     {
-      "name": "TVB 翡翠台4K",
-      "url": "https://o11.163189.xyz/stream/tvb/fct4k/",
-      "group": "港澳台"
-    },
-    {
       "name": "TVB 翡翠台",
       "url": "https://o11.163189.xyz/stream/tvb/fct/",
       "group": "港澳台"
@@ -15870,6 +15810,11 @@
       "group": "📺央视频道"
     },
     {
+      "name": "CCTV-5+",
+      "url": "http://223.78.65.165:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0",
+      "group": "📺央视频道"
+    },
+    {
       "name": "CCTV-6",
       "url": "http://69.30.245.50/live/cctv6.m3u8",
       "group": "📺央视频道"
@@ -15947,11 +15892,6 @@
     {
       "name": "CCTV-9",
       "url": "http://192.151.150.154/live/cctv9hd.m3u8",
-      "group": "📺央视频道"
-    },
-    {
-      "name": "CCTV-9",
-      "url": "http://198.204.228.26/live/cctv9hd.m3u8",
       "group": "📺央视频道"
     },
     {
@@ -16596,6 +16536,11 @@
     },
     {
       "name": "河北卫视",
+      "url": "http://204.12.221.218:8181/3m1080p/hews.m3u8",
+      "group": "📡卫视频道"
+    },
+    {
+      "name": "河北卫视",
       "url": "https://event.pull.hebtv.com/live/live101.m3u8",
       "group": "📡卫视频道"
     },
@@ -16607,6 +16552,11 @@
     {
       "name": "河南卫视",
       "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hawshd",
+      "group": "📡卫视频道"
+    },
+    {
+      "name": "河南卫视",
+      "url": "http://173.208.212.130:8181/720p/haws.m3u8",
       "group": "📡卫视频道"
     },
     {
@@ -17060,11 +17010,6 @@
       "group": "☘️广东频道"
     },
     {
-      "name": "广州综合",
-      "url": "http://r.jdshipin.com/iR6Gq",
-      "group": "☘️广东频道"
-    },
-    {
       "name": "浙江钱江",
       "url": "https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8?",
       "group": "☘️浙江频道"
@@ -17150,11 +17095,6 @@
       "group": "☘️浙江频道"
     },
     {
-      "name": "开化国家公园",
-      "url": "http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8?zzhed#http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8zzhed#http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8",
-      "group": "☘️浙江频道"
-    },
-    {
       "name": "庆元综合",
       "url": "http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8?zzhed?",
       "group": "☘️浙江频道"
@@ -17193,6 +17133,11 @@
       "name": "北京科教",
       "url": "http://120.76.248.139/live/bfgd/4200000113.m3u8",
       "group": "☘️北京频道"
+    },
+    {
+      "name": "七彩戏剧",
+      "url": "http://t.061899.xyz/tl/tl.php?id=qcxj",
+      "group": "☘️上海频道"
     },
     {
       "name": "上海外语",
@@ -17463,6 +17408,11 @@
       "name": "亳州农村",
       "url": "http://zbbf2.ahbztv.com/live/418.m3u8?zanhd",
       "group": "☘️安徽频道"
+    },
+    {
+      "name": "延边卫视",
+      "url": "https://srs.iyb983.cn/video/CYS/index.m3u8",
+      "group": "☘️吉林频道"
     },
     {
       "name": "黑龙江少儿",
