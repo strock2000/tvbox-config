@@ -41,7 +41,8 @@ jobs:
         run: |
           python scripts/update.py \
             --repo "${{ github.repository }}" \
-            --branch "${{ github.ref_name }}"
+            --branch "${{ github.ref_name }}" \
+            --rank
 
       # 存活探测：只保留能拉的频道。
       # GitHub 出口 IP 与国内不同，某些源可能误判为失败，因此：

@@ -32,6 +32,8 @@ from urllib.error import HTTPError, URLError
 from urllib.parse import quote, unquote, urlsplit, urlunsplit
 from urllib.request import Request, url2pathname, urlopen
 
+from ranking import rank_sites
+
 ROOT = Path(__file__).resolve().parent.parent
 CONFIG_PATH = ROOT / "config" / "sources.json"
 OUT_DIR = ROOT / "output"
@@ -708,6 +710,7 @@ def main() -> int:
     parser.add_argument("--raw-base", default="", help="覆盖 raw 地址前缀，便于本地调试")
     parser.add_argument("--check", action="store_true", help="只检查，不写文件")
     parser.add_argument("--jobs", type=int, default=4, help="并发下载数")
+    parser.add_argument("--rank", action="store_true", help="按实测速度与内容量给站点排序")
     args = parser.parse_args()
 
     if args.raw_base:
@@ -787,12 +790,23 @@ def main() -> int:
         return 0
 
     merged = merger.build()
+    ranked = False
+    if args.rank and merged.get("sites"):
+        # 按实测速度 + 总片数 + 分类数动态排序
+        ordered, rank_report = rank_sites(merged["sites"])
+        merged["sites"] = ordered
+        outputs[OUT_DIR / "site-ranking.json"] = dump_json(rank_report)
+        ranked = True
+    elif merged.get("sites"):
+        # 没开 --rank 时退化为静态优先（光速/红牛/量子…）
+        merged["sites"].sort(key=windows_sort_key)
     if merged.get("sites") or merged.get("lives"):
         outputs[OUT_DIR / "aggregate.json"] = dump_json(merged)
 
     # Windows 客户端专用：剔除 JAR / Python 爬虫，避免一进点播就提示"不支持"
     win_sites = [site for site in merged.get("sites", []) if is_windows_compatible(site)]
-    win_sites.sort(key=windows_sort_key)
+    if not ranked:
+        win_sites.sort(key=windows_sort_key)
     win_cfg: dict = {"sites": win_sites}
     if merged.get("lives"):
         win_cfg["lives"] = merged["lives"]
@@ -820,6 +834,17 @@ def main() -> int:
     if merged.get("parses"):
         desktop_cfg["parses"] = merged["parses"]
     outputs[OUT_DIR / "desktop.json"] = dump_json(desktop_cfg)
+
+    # 电视端精简版：老电视/电视盒子性能弱、网络慢，完整配置太大容易加载超时
+    lite_groups = {"国内", "凤凰", "港澳台", "📡卫视频道", "🌊港·澳·台", "🏛经典剧场"}
+    lite_lives = [c for c in merged.get("lives", []) if c.get("group") in lite_groups][:800]
+    lite_cfg: dict = {
+        "sites": [s for s in merged.get("sites", []) if s.get("type") in (0, 1)][:120],
+        "lives": lite_lives,
+    }
+    if merged.get("parses"):
+        lite_cfg["parses"] = merged["parses"]
+    outputs[OUT_DIR / "lite.json"] = dump_json(lite_cfg)
 
     # 通用播放器（iPad / Kodi / VLC）用的直播列表
     if merged.get("lives"):
