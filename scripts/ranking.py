@@ -19,6 +19,40 @@ from urllib.error import HTTPError, URLError
 UA = "Mozilla/5.0 (Linux; Android 12) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36"
 
 
+TIME_FORMATS = ("%Y-%m-%d %H:%M:%S", "%Y-%m-%d %H:%M", "%Y-%m-%d", "%Y/%m/%d %H:%M:%S", "%Y/%m/%d")
+
+
+def parse_time(value: str) -> int:
+    """把 vod_time 之类的字符串解析成时间戳，失败返回 0。"""
+    if not value:
+        return 0
+    text = str(value).strip()[:19]
+    for fmt in TIME_FORMATS:
+        try:
+            return int(time.mktime(time.strptime(text, fmt)))
+        except ValueError:
+            continue
+    return 0
+
+
+def fetch_latest(site: dict, timeout: int = 8) -> tuple[int, str]:
+    """取该站点最新一页，返回（最新影片时间戳, 原始字符串）。"""
+    api = str(site.get("api") or "").strip().rstrip("/")
+    try:
+        req = urllib.request.Request(api + "?ac=detail&pg=1", headers={"User-Agent": UA, "Accept": "application/json"})
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            data = json.loads(resp.read(400_000).decode("utf-8", errors="replace"))
+        items = data.get("list") or []
+        best_ts, best_raw = 0, ""
+        for item in items:
+            ts = parse_time(item.get("vod_time") or "")
+            if ts > best_ts:
+                best_ts, best_raw = ts, str(item.get("vod_time"))
+        return best_ts, best_raw
+    except (HTTPError, URLError, ValueError, OSError, json.JSONDecodeError):
+        return 0, ""
+
+
 def is_probeable(site: dict) -> bool:
     api = str(site.get("api") or "").strip()
     return site.get("type") in (0, 1, 2) and api.lower().startswith(("http://", "https://"))
@@ -38,7 +72,10 @@ def probe(site: dict, timeout: int = 8) -> dict:
             raise ValueError("非对象")
         total = int(data.get("total") or 0)
         classes = data.get("class") or data.get("classes") or []
+        latest_ts, latest_raw = fetch_latest(site, timeout)
         return {
+            "latest_ts": latest_ts,
+            "latest": latest_raw,
             "key": site.get("key"),
             "name": site.get("name"),
             "ok": True,
@@ -84,16 +121,12 @@ def rank_sites(sites: list[dict], timeout: int = 8, workers: int = 12, verbose: 
         by_key[str(metric["key"])] = metric
 
     probed_ok = [m for m in metrics if m["ok"]]
-    best = sorted(probed_ok, key=lambda m: (-m["score"], m["ms"]))[:5]
-    for row in best:
-        if verbose:
-            print(f"   {row['name']:<22} {row['score']:>5} 分  {row['videos']:>7} 部  "
-                  f"{row['classes']:>3} 类  {row['ms']:>5} ms", flush=True)
 
     def order_key(site: dict):
         metric = by_key.get(str(site.get("key")))
         if metric and metric["ok"]:
-            return (0, -metric["score"], metric["ms"])
+            # 最新更新时间优先，同一天再按综合分
+            return (0, -int(metric.get("latest_ts") or 0), -metric["score"])
         if is_probeable(site):
             return (2, 0, 0)                     # 探测失败
         # 爬虫类站点：无法实测，按已知分类数排，稳定兜底
@@ -101,12 +134,23 @@ def rank_sites(sites: list[dict], timeout: int = 8, workers: int = 12, verbose: 
         return (1, -len(categories), 0)
 
     ordered = sorted(sites, key=order_key)
+    position = {str(site.get("key")): idx for idx, site in enumerate(ordered)}
+    if verbose:
+        shown = 0
+        for site in ordered:
+            metric = by_key.get(str(site.get("key")))
+            if not metric or not metric["ok"] or shown >= 8:
+                continue
+            shown += 1
+            print(f"   {metric['name']:<22} 更新于 {metric.get('latest') or '-':<20} "
+                  f"{metric['score']:>5} 分  {metric['videos']:>7} 部", flush=True)
     report = {
         "probed_at": time.strftime("%Y-%m-%d %H:%M:%S"),
         "probed": len(targets),
         "reachable": len(probed_ok),
         "ranking": sorted(
-            (m for m in metrics if m["ok"]), key=lambda m: -m["score"]
+            (m for m in metrics if m["ok"]),
+            key=lambda m: (-int(m.get("latest_ts") or 0), -m["score"]),
         ),
         "failed": [m for m in metrics if not m["ok"]],
     }
