@@ -230,6 +230,22 @@ def is_windows_compatible(site: dict) -> bool:
     return False
 
 
+WIN_PREFERRED = ("光速", "红牛", "量子", "索尼", "爱坤", "豪华")
+
+
+def windows_sort_key(site: dict):
+    """Windows 配置的站点排序：CMS 接口优先、常用站点靠前、直播类靠后。"""
+    name = str(site.get("name") or "")
+    site_type = site.get("type")
+    is_live = 1 if "直播" in name else 0
+    type_rank = 0 if site_type in (0, 1) else 1
+    preferred = next(
+        (idx for idx, keyword in enumerate(WIN_PREFERRED) if keyword in name),
+        len(WIN_PREFERRED),
+    )
+    return (is_live, type_rank, preferred, name)
+
+
 def classify(cfg: dict) -> str:
     """single = 单仓配置；multi = 多仓订阅；unknown = 不认识。
 
@@ -744,6 +760,7 @@ def main() -> int:
 
     # Windows 客户端专用：剔除 JAR / Python 爬虫，避免一进点播就提示"不支持"
     win_sites = [site for site in merged.get("sites", []) if is_windows_compatible(site)]
+    win_sites.sort(key=windows_sort_key)
     win_cfg: dict = {"sites": win_sites}
     if merged.get("lives"):
         win_cfg["lives"] = merged["lives"]
