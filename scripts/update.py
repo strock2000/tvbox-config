@@ -207,6 +207,29 @@ def parse_config(text: str):
     return None, last_err
 
 
+def is_windows_compatible(site: dict) -> bool:
+    """判断站点能否在 Windows 客户端（Windows 版 TVBox）上运行。
+
+    Windows 端不支持 Android/JVM 的 JAR 爬虫、Python 爬虫，因此：
+      - type 0/1/2 + http(s) API        -> 普通 CMS 接口，支持
+      - type 3 + http(s) 的 .js 地址     -> 远程 JS 爬虫（Jint 执行），支持
+      - type 3 + csp_... / py_...       -> JAR/Python 爬虫，不支持
+    """
+    api = str(site.get("api") or "").strip()
+    if not api:
+        return False
+    site_type = site.get("type")
+    low = api.lower()
+
+    if low.startswith("csp_") or low.startswith("py_"):
+        return False
+    if site_type in (0, 1, 2) and low.startswith(("http://", "https://")):
+        return True
+    if site_type == 3 and low.startswith(("http://", "https://")):
+        return ".js" in low
+    return False
+
+
 def classify(cfg: dict) -> str:
     """single = 单仓配置；multi = 多仓订阅；unknown = 不认识。
 
@@ -718,6 +741,21 @@ def main() -> int:
     merged = merger.build()
     if merged.get("sites") or merged.get("lives"):
         outputs[OUT_DIR / "aggregate.json"] = dump_json(merged)
+
+    # Windows 客户端专用：剔除 JAR / Python 爬虫，避免一进点播就提示"不支持"
+    win_sites = [site for site in merged.get("sites", []) if is_windows_compatible(site)]
+    win_cfg: dict = {"sites": win_sites}
+    if merged.get("lives"):
+        win_cfg["lives"] = merged["lives"]
+    if merged.get("parses"):
+        win_cfg["parses"] = merged["parses"]
+    if merged.get("flags"):
+        win_cfg["flags"] = merged["flags"]
+    outputs[OUT_DIR / "windows.json"] = dump_json(win_cfg)
+    log(
+        f"Windows 兼容站点 {len(win_sites)}/{len(merged.get('sites', []))}，"
+        f"已写入 output/windows.json"
+    )
     if multi_urls:
         outputs[OUT_DIR / "subscription.json"] = dump_json({"urls": sorted(set(multi_urls))})
 

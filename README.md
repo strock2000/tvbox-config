@@ -37,6 +37,7 @@
 ├── output/                        # 自动生成的产物（文件名保持纯英文）
 │   ├── aggregate.json             # 所有源 sites/lives 合并成一个
 │   ├── subscription.json          # 多仓订阅，App 内可切换各源
+│   ├── windows.json               # Windows 客户端专用（剔除 JAR/Python 爬虫）
 │   ├── live-alive.json            # 存活检测后的配置（probe_live.py 生成）
 │   ├── live-alive-report.json     # 存活检测报告
 │   ├── status.json                # 机器可读状态
@@ -103,7 +104,7 @@ TVBox / 影视仓 一般每次启动都会重新拉取配置地址，所以仓�
 - 内容没变化时不会产生空提交；`scripts/check_status.py` 会在所有源都失败时让这次运行变红
 
 <!-- STATUS_START -->
-> 🔄 最近更新：2026-12-12 20:44:53（北京时间） · 成功 **8/8** 个源
+> 🔄 最近更新：2026-12-12 20:46:33（北京时间） · 成功 **8/8** 个源
 
 | 配置源 | 状态 | 数量 | 说明 |
 | --- | --- | --- | --- |
