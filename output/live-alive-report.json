@@ -1,8 +1,8 @@
 {
   "input": "output/aggregate.json",
   "total": 3596,
-  "alive": 1465,
-  "dead": 2131,
+  "alive": 1532,
+  "dead": 2064,
   "groups": {
     "广东": {
       "total": 58,
@@ -10,15 +10,15 @@
     },
     "国内": {
       "total": 1353,
-      "alive": 599
+      "alive": 598
     },
     "国外": {
       "total": 702,
-      "alive": 385
+      "alive": 406
     },
     "港澳台": {
       "total": 145,
-      "alive": 68
+      "alive": 103
     },
     "移动": {
       "total": 36,
@@ -30,11 +30,11 @@
     },
     "凤凰": {
       "total": 3,
-      "alive": 1
+      "alive": 3
     },
     "📺央视频道": {
       "total": 108,
-      "alive": 76
+      "alive": 77
     },
     "💰央视付费频道": {
       "total": 43,
@@ -42,15 +42,15 @@
     },
     "📡卫视频道": {
       "total": 162,
-      "alive": 138
+      "alive": 137
     },
     "☘️广东频道": {
       "total": 52,
-      "alive": 13
+      "alive": 14
     },
     "☘️浙江频道": {
       "total": 110,
-      "alive": 25
+      "alive": 23
     },
     "☘️北京频道": {
       "total": 18,
@@ -90,7 +90,7 @@
     },
     "☘️四川频道": {
       "total": 28,
-      "alive": 2
+      "alive": 3
     },
     "☘️陕西频道": {
       "total": 12,
@@ -158,15 +158,15 @@
     },
     "🌊港·澳·台": {
       "total": 41,
-      "alive": 15
+      "alive": 19
     },
     "🎬电影频道": {
       "total": 61,
-      "alive": 11
+      "alive": 12
     },
     "🏀体育频道": {
       "total": 51,
-      "alive": 7
+      "alive": 12
     },
     "🪁动画频道": {
       "total": 41,
